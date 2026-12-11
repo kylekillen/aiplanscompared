@@ -1,0 +1,32 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# build output (regenerate with `make`)
+site/build/
+site/audio-cache/
+
+# source documents fetched by `make sources` (copyrighted; links and hashes are in sources/MANIFEST.json)
+sources/*
+!sources/MANIFEST.json
+!sources/read_checks.json
+!sources/fetch_sources.py
+!sources/README.md
+planA.txt
+planA.html
+
+# the Plan A authors' explorer output: not redistributed until the authors agree (paper/data/DATA-SOURCES.md, section 1);
+# get it with tools/fetch_explorer.py
+paper/data/explorer_planA_dump.json
+paper/data/explorer_sigma_sweep.json
+paper/data/explorer_sigma_detail.json
+
+# raw data fetched by paper/data/fetch_data.py beyond the files the model reads
+paper/data/raw/*
+!paper/data/raw/owid_income-share-distribution-before-tax-wid.csv
+!paper/data/raw/owid_income-share-distribution-after-tax-wid.csv
+!paper/data/raw/owid_gini-coefficient-before-tax-wid.csv
+!paper/data/raw/owid_rich_richest_0_1pct_share.csv
+!paper/data/raw/dfa-networth-levels.csv

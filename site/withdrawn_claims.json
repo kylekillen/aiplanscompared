@@ -1,0 +1,190 @@
+[
+ {
+  "id": "reproduces-permit-revenue",
+  "pattern": "reproduces their permit revenue|confirmed the authors' revenue",
+  "anchor_in_record": "independent model reproduces their permit revenue"
+ },
+ {
+  "id": "most-equal-on-record",
+  "pattern": "most equal",
+  "anchor_in_record": "Most equal in the 112-year record"
+ },
+ {
+  "id": "million-one-in-a-hundred",
+  "pattern": "one time in a hundred|a million dollars|million-dollar",
+  "anchor_in_record": "a million showed up one time in a hundred"
+ },
+ {
+  "id": "loosening-raises-cheque",
+  "pattern": "always raises the (cheque|check|dividend)|every loosening raises",
+  "anchor_in_record": "Every loosening raises the dividend"
+ },
+ {
+  "id": "supermajority",
+  "pattern": "supermajority",
+  "anchor_in_record": "protect the share with a supermajority"
+ },
+ {
+  "id": "beats-every-rival",
+  "pattern": "beats every (single )?rival",
+  "anchor_in_record": "it beats every single rival"
+ },
+ {
+  "id": "planA-plus-three-things",
+  "pattern": "Plan A with three things|within a point of the best",
+  "anchor_in_record": "The best plan I could build is Plan A with three things bolted on."
+ },
+ {
+  "id": "tax-costs-nothing",
+  "pattern": "costs the economy nothing",
+  "anchor_in_record": "Its tax costs the economy nothing while the cap binds."
+ },
+ {
+  "id": "win-count-28-32",
+  "pattern": "twenty-eight to thirty-two|28 to 32",
+  "anchor_in_record": "twenty-eight to thirty-two of thirty-two"
+ },
+ {
+  "id": "win-count-17-32",
+  "pattern": "seventeen to thirty-two|17 to 32",
+  "anchor_in_record": "seventeen to thirty-two"
+ },
+ {
+  "id": "both-leak-equally",
+  "pattern": "leak,? about equally",
+  "anchor_in_record": "both leak about equally"
+ },
+ {
+  "id": "destination-levy-leaked-least",
+  "pattern": "leaked least|leaks least",
+  "anchor_in_record": "leaked least in every test"
+ },
+ {
+  "id": "easy-to-collect",
+  "pattern": "easy to collect",
+  "anchor_in_record": "call either tax easy to collect"
+ },
+ {
+  "id": "planA-best-income-plan",
+  "pattern": "best (income )?plan is Plan A|Plan A is the best",
+  "anchor_in_record": "Do not say Plan A is the best income plan"
+ },
+ {
+  "id": "deepmind-favourite-is-ubs",
+  "pattern": "DeepMind's (favourite|favorite|preferred) policy,? (free|universal) basic services",
+  "anchor_in_record": "DeepMind's favourite policy, free basic services, is not in the comparison"
+ },
+ {
+  "id": "odds-from-next-best-plan",
+  "pattern": "lifts the odds of avoiding an AI takeover from",
+  "anchor_in_record": "a cap lifts the odds of avoiding an AI takeover from about 50% to about 72%"
+ },
+ {
+  "id": "ubs-most-durable-in-all-three",
+  "pattern": "most durable policy across all three",
+  "anchor_in_record": "DeepMind's panel scores it the most durable policy across all three of its scenarios"
+ },
+ {
+  "id": "low-end-levy-cut",
+  "pattern": "levy cut to a third",
+  "anchor_in_record": "The low end is the levy cut to a third by a later Congress"
+ },
+ {
+  "id": "firmest-legal-ground",
+  "pattern": "firmest legal ground",
+  "anchor_in_record": "it stands on the firmest legal ground of any plan here"
+ },
+ {
+  "id": "openai-gesture",
+  "pattern": "\\ba gesture\\b",
+  "anchor_in_record": "A gesture. Even every lab giving everything would not match the other plans"
+ },
+ {
+  "id": "openai-not-match-other-plans",
+  "pattern": "would not match the other plans",
+  "anchor_in_record": "A gesture. Even every lab giving everything would not match the other plans"
+ },
+ {
+  "id": "garman-too-small-to-matter",
+  "pattern": "too small a size to matter",
+  "anchor_in_record": "at too small a size to matter by its own arithmetic"
+ },
+ {
+  "id": "pick-does-acceptably",
+  "pattern": "does acceptably in all",
+  "anchor_in_record": "The pick is the plan that does acceptably in all of them"
+ },
+ {
+  "id": "ubs-near-bottom-feasibility",
+  "pattern": "near the bottom on feasibility",
+  "anchor_in_record": "The same panel ranks it near the bottom on feasibility"
+ },
+ {
+  "id": "removed-variant-label",
+  "scope": "everywhere",
+  "pattern": "\\byour (own )?(version|bridge|plan)\\b",
+  "anchor_in_record": "The review covers only plans publicly offered by professionals and organizations."
+ },
+ {
+  "id": "removed-standalone-bridge-page",
+  "scope": "everywhere",
+  "pattern": "plans/bridge\\.(md|html)|Wage-replacement bridge \\(",
+  "anchor_in_record": "The review covers only plans publicly offered by professionals and organizations."
+ },
+ {
+  "id": "removed-dozen-count",
+  "scope": "everywhere",
+  "pattern": "a dozen serious answers",
+  "anchor_in_record": "The review covers only plans publicly offered by professionals and organizations."
+ },
+ {
+  "id": "tested-best-label",
+  "pattern": "tested best",
+  "anchor_in_record": "Withdrawn label: Tested best"
+ },
+ {
+  "id": "few-percent-of-income",
+  "pattern": "few percent of income",
+  "anchor_in_record": "a few percent of income either way is a small matter"
+ },
+ {
+  "id": "pace-authors-expect",
+  "pattern": "pace the Plan A authors expect|world its authors expect|Plan A's authors expect",
+  "anchor_in_record": "This is the pace the Plan A authors expect"
+ },
+ {
+  "id": "milder-version-same-error",
+  "pattern": "milder version of the same error",
+  "anchor_in_record": "The authors' own model has a milder version of the same error"
+ },
+ {
+  "id": "only-a-cap-does-anything",
+  "pattern": "Only a plan with a cap does anything",
+  "anchor_in_record": "Only a plan with a cap does anything about that"
+ },
+ {
+  "id": "composite-by-another-name",
+  "pattern": "by another name",
+  "anchor_in_record": "which would make it the composite by another name"
+ },
+ {
+  "id": "pays-for-itself-nothing-more",
+  "pattern": "pays for itself and nothing more",
+  "anchor_in_record": "Bought late, it pays for itself and nothing more"
+ },
+ {
+  "id": "topped-up-to-it",
+  "pattern": "topped up to it",
+  "anchor_in_record": "gets topped up to it"
+ },
+ {
+  "id": "size-its-proposer-gave",
+  "pattern": "At the size its proposer gave it",
+  "anchor_in_record": "At the size its proposer gave it"
+ },
+ {
+  "id": "no-land-taxed-directly",
+  "pattern": "no land is taxed directly",
+  "anchor_in_record": "no land is taxed directly"
+ }
+]

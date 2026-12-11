@@ -1,0 +1,54 @@
+name: Challenge an assumption
+description: A model constant or result looks wrong and you have evidence for a different value.
+title: "[Assumption] "
+labels: ["assumption"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Constants live in the SA dict (paper/code/site_arm.py, paper/code/round2_arm.py), the CP dict (paper/code/compare.py) and the DEF dict (paper/code/planA.py). Each is tagged READ, DERIVED or ASSUMED. To see what a change moves, follow "Change an assumption and see what moves" in README.md.
+  - type: input
+    id: constant
+    attributes:
+      label: Constant or results.json key
+      placeholder: e.g. SA["BRIDGE_RHO"] or site/parameters/BRIDGE_RHO
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current value
+    validations:
+      required: true
+  - type: dropdown
+    id: tag
+    attributes:
+      label: Current tag
+      options:
+        - ASSUMED
+        - READ
+        - DERIVED
+        - Not tagged
+    validations:
+      required: true
+  - type: input
+    id: proposed
+    attributes:
+      label: Proposed value (or range)
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links with page or section and a quote. Explain how the evidence maps onto this constant.
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: What moves (optional)
+      description: If you ran the model, paste the relevant output of tools/diff_results.py.
+      render: text
+    validations:
+      required: false

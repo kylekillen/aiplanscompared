@@ -1,0 +1,20 @@
+# AI Transition Plans, Reviewed
+
+> A Python model of household income under eleven published plans for an AI transition (plus no plan), across five growth scenarios and eight example households, with a static site generated from one results file. No plan does best everywhere. The review's own choice (the composite design: a tax on capital income, a tax on land and resource rents, an equal check to every adult and a wage bridge) is a judgment, not a test result. The growth worlds are scenarios, not forecasts, and many parameters are assumed.
+
+Every figure has a key path in paper/results.json and is tagged READ (from a source), DERIVED (computed) or ASSUMED (our choice). Run `make` to rebuild everything; code is MIT, text and data CC BY 4.0.
+
+## Docs
+
+- [README.md](README.md): what this is, the finding and its caveats, quick start, how to change an assumption
+- [AGENTS.md](AGENTS.md): commands, where parameters live, what not to edit, PR checklist
+- [paper/TECHNICAL.md](paper/TECHNICAL.md): the technical write-up of the model
+
+## Data
+
+- [paper/results.json](paper/results.json): the single results file; every figure on the site is a key in it
+
+## Optional
+
+- [CONTRIBUTING.md](CONTRIBUTING.md): how changes are reviewed and what is declined
+- [LICENSING.md](LICENSING.md): which license covers which file

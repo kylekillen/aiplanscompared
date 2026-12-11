@@ -1,0 +1,1424 @@
+{
+ "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
+ "generated": "2026-12-11",
+ "count": 177,
+ "all_found": true,
+ "checks": {
+  "ubs_igp_share_of_gdp": {
+   "value": 2.3,
+   "file": "sources/gaps/igp2017_social_prosperity_ubs.txt",
+   "pattern": "2\\.3\\s*%\\s+of\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "egate, represent financial income. an increase in costs of 2.3% of GDP. Reducing the Personal Allowance to £4,300/year (leaving the current benef",
+   "saved_sha256": "b5909e40b5ec2577f7d4848b1d941fef15c8c4305fe5693cad92699d26e6037d"
+  },
+  "ubs_igp_total_bn_pounds": {
+   "value": 42.16,
+   "file": "sources/gaps/igp2017_social_prosperity_ubs.txt",
+   "pattern": "42\\.16",
+   "found_in_saved_text": true,
+   "context": "£4.0 Bn £5.2 Bn £19.9 Bn £42.16 Bn",
+   "saved_sha256": "b5909e40b5ec2577f7d4848b1d941fef15c8c4305fe5693cad92699d26e6037d"
+  },
+  "ubs_coote_percy_share_of_gdp": {
+   "value": 4.3,
+   "file": "sources/gaps/gough2020_case_report129.txt",
+   "pattern": "4\\.3\\s+per\\s+cent\\s+of\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "as well as transport would cost about 4.3 per cent of GDP 8. comprise a “foundational economy” of mundane, taken-for- granted networks an",
+   "saved_sha256": "be965c8d1155bc23d4f0b648f72693e7f7fd996baff0d24df5a9f05f922351c7"
+  },
+  "ubs_coote_share_of_gdp_round": {
+   "value": 5,
+   "file": "sources/gaps/coote2020_prime_background_paper.txt",
+   "pattern": "around\\s+5%\\s+of\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "he UBS framework to the five areas considered in the book has been estimated at around 5% of GDP. The actual cost depends on the speed and scope of change and on the quality o",
+   "saved_sha256": "532ae10d10ea0d207289792b56c7221416fdf91348c997fec9539148ca5273bf"
+  },
+  "falc_services_count": {
+   "value": 5,
+   "file": "sources/gaps/bastani2019_falc_book.txt",
+   "pattern": "only\\s+five\\s+need\\s+be\\s+established",
+   "found_in_saved_text": true,
+   "context": "ngside municipal protectionism and a worker- led economy, it is taken here that only five need be established: housing, transport, education, healthcare and information. As UBS, the intenti",
+   "saved_sha256": "9f5842f860bb6f3fc9dd682eca674bf0f82346ae1f6f80aa5f520e28d102c2fd"
+  },
+  "falc_ubi_budget_share_of_gdp": {
+   "value": 6.5,
+   "file": "sources/gaps/bastani2019_falc_book.txt",
+   "pattern": "6\\.5\\s+per\\s+cent",
+   "found_in_saved_text": true,
+   "context": "social programmes adding £170 billion a year to public spending – equivalent to 6.5 per cent of the country’s GDP and more than is presently given to the NHS. Yet despi",
+   "saved_sha256": "9f5842f860bb6f3fc9dd682eca674bf0f82346ae1f6f80aa5f520e28d102c2fd"
+  },
+  "falc_not_costed": {
+   "value": null,
+   "file": "sources/gaps/bastani_ted_transcript_rosetta.txt",
+   "pattern": "haven.t\\s+costed\\s+it",
+   "found_in_saved_text": true,
+   "context": "roll out all these four, that's a massive investment. Have you costed it? AB: I haven't costed it. University College London has costed universal basic services, and they had si",
+   "saved_sha256": "457e8ca85e66a848a2f696a6186d2b38b71dcce02a0ac238b21b7a097525c0c9"
+  },
+  "deepmind_ubs_durability_mild": {
+   "value": 73.0,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "73\\.0\\s+under\\s+mild",
+   "found_in_saved_text": true,
+   "context": "rable across the three scenarios we evaluate—it received a durability rating of 73.0 under mild disruption and 78.0 under full transformation. How might we reconcile this aber",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_ubs_durability_moderate": {
+   "value": 74.0,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "74\\.0\\s+under\\s+moderate",
+   "found_in_saved_text": true,
+   "context": "enarios that we considered in this paper, receiving 73.0 under mild disruption, 74.0 under moderate disruption, and 78.0 under transformation. We also note that directed indu",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_ubs_durability_transformation": {
+   "value": 78.0,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "78\\.0\\s+under\\s+transformation",
+   "found_in_saved_text": true,
+   "context": "aper, receiving 73.0 under mild disruption, 74.0 under moderate disruption, and 78.0 under transformation. We also note that directed industrial policy and a federal jobs guarantee",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_ubs_net_approval_points": {
+   "value": 55.1,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "\\+55\\.1\\s+percentage\\s+points",
+   "found_in_saved_text": true,
+   "context": "nditioned cash transfer programs, UBS receives very strong public net approval (+55.1 percentage points). Our analysis also suggests it is durable across the three scenarios we evalua",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_ubi_net_approval_points": {
+   "value": 7.4,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "\\+7\\.4\\s+percentage\\s+points",
+   "found_in_saved_text": true,
+   "context": "rsal basic income receives the lowest net approval of any policy in our survey (+7.4 percentage points), while the negative income tax garners only +17.1 percentage points. Universal",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_sequence_nit": {
+   "value": null,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "negative\\s+income\\s+tax\\s+\\(NIT\\)",
+   "found_in_saved_text": true,
+   "context": "erate Disruption scenario, this analysis suggests transitioning the EITC into a negative income tax (NIT), which is triggered based on data pointing to prolonged unemployment spells, fa",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_token_taxes_dominated": {
+   "value": null,
+   "file": "sources/gaps/economic-policy-for-agi-ssrn.txt",
+   "pattern": "are\\s+dominated\\s+by\\s+the\\s+previously\\s+listed\\s+alternatives",
+   "found_in_saved_text": true,
+   "context": "econd, the analysis suggests that taxes targeting AI inputs (e.g., token taxes) are dominated by the previously listed alternatives because the former will likely introduce distortions (e.g., on how models are t",
+   "saved_sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663"
+  },
+  "deepmind_pages": {
+   "value": 45,
+   "file": "sources/gaps/wb-ssrn-abstract-20260916175233.txt",
+   "pattern": "45\\s+Pages",
+   "found_in_saved_text": true,
+   "context": "cess to this page indefinitely Copy URL Copy DOI Economic Policy for AGI 45 Pages Posted: 16 Sep 2026 See all articles by Julian Jacobs Julian Jacobs Unive",
+   "saved_sha256": "61cb716358c691bb9b9ddcfea03217faf3576242fb8999ab59828947dfe9d23e"
+  },
+  "job_guarantee_wage_per_hour": {
+   "value": 25,
+   "file": "sources/gaps/f01-hres1554-pressley-job-guarantee.txt",
+   "pattern": "\\$25\\s+per\\s+hour",
+   "found_in_saved_text": true,
+   "context": "and can be implemented quickly; (5) job guarantee jobs would pay no less than $25 per hour, adjusted on a regular basis to ensure a rising standard of living, and wou",
+   "saved_sha256": "916698fb62e40eee341fe4bf9ce1185e9ccf038192f75ee4f7ebf52cb8f80bba"
+  },
+  "citizens_equity_low_rate": {
+   "value": 6,
+   "file": "sources/gaps/f09-garman-ce-exec-summary.txt",
+   "pattern": "6%\\s+effective\\s+rate",
+   "found_in_saved_text": true,
+   "context": "ompensation) for potential contributions. Three Scenarios: Conservative (6% effective rate, 6% return): $700 annually per citizen ($58 monthly) Moderate (8% effect",
+   "saved_sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8"
+  },
+  "citizens_equity_mid_rate": {
+   "value": 8,
+   "file": "sources/gaps/f09-garman-ce-exec-summary.txt",
+   "pattern": "8%\\s+effective\\s+rate",
+   "found_in_saved_text": true,
+   "context": "tive rate, 6% return): $700 annually per citizen ($58 monthly) Moderate (8% effective rate, 7% return): $1,090 annually per citizen ($91 monthly) Optimistic (10% e",
+   "saved_sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8"
+  },
+  "citizens_equity_high_rate": {
+   "value": 10,
+   "file": "sources/gaps/f09-garman-ce-exec-summary.txt",
+   "pattern": "10%\\s+effective\\s+rate",
+   "found_in_saved_text": true,
+   "context": "rate, 7% return): $1,090 annually per citizen ($91 monthly) Optimistic (10% effective rate, 8% return): $1,556 annually per citizen ($130 monthly) For a family of four,",
+   "saved_sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8"
+  },
+  "citizens_equity_own_payout_low": {
+   "value": 700,
+   "file": "sources/gaps/f09-garman-ce-exec-summary.txt",
+   "pattern": "\\$700\\s+annually",
+   "found_in_saved_text": true,
+   "context": "ributions. Three Scenarios: Conservative (6% effective rate, 6% return): $700 annually per citizen ($58 monthly) Moderate (8% effective rate, 7% return): $1,09",
+   "saved_sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8"
+  },
+  "citizens_equity_own_payout_high": {
+   "value": 1556,
+   "file": "sources/gaps/f09-garman-ce-exec-summary.txt",
+   "pattern": "\\$1,556\\s+annually",
+   "found_in_saved_text": true,
+   "context": "ly per citizen ($91 monthly) Optimistic (10% effective rate, 8% return): $1,556 annually per citizen ($130 monthly) For a family of four, this represents $2,800-$6,224",
+   "saved_sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8"
+  },
+  "mosaic_floor_shekels_month": {
+   "value": 6750,
+   "file": "sources/gaps/f02-mosaic-schreiber-shapira-model.txt",
+   "pattern": "6,750",
+   "found_in_saved_text": true,
+   "context": "eli calibration, these channels finance a poverty‐ending floor of approximately 6,750 NIS/month per adult‐equivalent—roughly 14,000 NIS/month for a family of four, e",
+   "saved_sha256": "df993cb98542998f74e19a9b4506468df282ef563620c35e2b449187e3be7514"
+  },
+  "mosaic_poverty_line_shekels_month": {
+   "value": 3324,
+   "file": "sources/gaps/f02-mosaic-schreiber-shapira-model.txt",
+   "pattern": "3,324",
+   "found_in_saved_text": true,
+   "context": "isplacement) to 8,868 NIS/month (ASI), all exceed‐ ing the poverty line of 3,324 NIS/month. Under the decision‐relevant AGI scenario, the floor reaches 6,7",
+   "saved_sha256": "df993cb98542998f74e19a9b4506468df282ef563620c35e2b449187e3be7514"
+  },
+  "windfall_clause_top_bracket": {
+   "value": 50,
+   "file": "sources/gaps/f05-windfall-clause-report-2020.txt",
+   "pattern": "10%\\S100%\\s+50%",
+   "found_in_saved_text": true,
+   "context": "20% 10%–100% 50% As one sample calculation, a signatory whose profits were equivalent to",
+   "saved_sha256": "0829403e11a425b016797e4ba272859933ea364d982a86d8d12354630a111520"
+  },
+  "anthropic_fund_initial_share": {
+   "value": 5,
+   "file": "sources/gaps/f05-anthropic-public-benefit-fund-2026.txt",
+   "pattern": "5%\\s+of\\s+Anthropic.s\\s+shares",
+   "found_in_saved_text": true,
+   "context": "that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion",
+   "saved_sha256": "1176103c2ba35ffc594935acf25ed45d7082e00cf6a813ae3155623d2cd761ca"
+  },
+  "yang_dividend_per_month": {
+   "value": 1000,
+   "file": "sources/gaps/f16-yang-freedom-dividend-faq.txt",
+   "pattern": "\\$1,000\\s+per\\s+month",
+   "found_in_saved_text": true,
+   "context": "e that he is proposing for the United States is a set of guaranteed payments of $1,000 per month, or $12,000 per year, to all U.S. citizens over the age of 18. Yes, that means",
+   "saved_sha256": "fbce3361887c8e2707a9151d0aa923e6817b7a6b27638c5550107362415bf61a"
+  },
+  "yang_vat_rate": {
+   "value": 10,
+   "file": "sources/gaps/f16-yang-freedom-dividend-faq.txt",
+   "pattern": "Value\\s+Added\\s+Tax\\s+of\\s+10\\s+percent",
+   "found_in_saved_text": true,
+   "context": "the Freedom Dividend by consolidating some welfare programs and implementing a Value Added Tax of 10 percent. Current welfare and social program beneficiaries would be given a choice betwe",
+   "saved_sha256": "fbce3361887c8e2707a9151d0aa923e6817b7a6b27638c5550107362415bf61a"
+  },
+  "musk_universal_high_income": {
+   "value": null,
+   "file": "sources/gaps/f07-musk-x-post-uhi.txt",
+   "pattern": "Universal\\s+HIGH\\s+INCOME",
+   "found_in_saved_text": true,
+   "context": "atus/2044990537145753894 PROVENANCE: live FETCHED: 2026-12-01 Elon Musk on X: \"Universal HIGH INCOME via checks issued by the Federal government is the best way to deal with unempl",
+   "saved_sha256": "df346bfc5dada1311e445b551365de43aa41f58094564187082c4a796fcfce49"
+  },
+  "schatz_booker_top_rate": {
+   "value": 8,
+   "file": "sources/gaps/f01-s5664-future-of-workers-act.txt",
+   "pattern": "8\\s+percent\\s+of\\s+so\\s+much",
+   "found_in_saved_text": true,
+   "context": "eipts as exceeds $500,000,000 but does not exceed $5,000,000,000, plus ``(3) 8 percent of so much of such receipts as exceeds $5,000,000,000. ``(b) Phase-In.--In the case of",
+   "saved_sha256": "135c0b7f43e7b1295154019676876cdfee3642624964c45cd217d36f7bb0eb54"
+  },
+  "schatz_booker_wage_topup": {
+   "value": 75,
+   "file": "sources/gaps/f01-s5664-future-of-workers-act.txt",
+   "pattern": "75\\s+percent\\s+of\\s+the\\s+difference",
+   "found_in_saved_text": true,
+   "context": "individual-- (I) for each of the first 3 years of the qualified employment, 75 percent of the difference between-- (aa) the wages received by the individual for the position of su",
+   "saved_sha256": "135c0b7f43e7b1295154019676876cdfee3642624964c45cd217d36f7bb0eb54"
+  },
+  "kelly_data_tax_dollars": {
+   "value": 1.1,
+   "file": "sources/gaps/f03-kelly-s5518-section-by-section.txt",
+   "pattern": "\\$1\\.10",
+   "found_in_saved_text": true,
+   "context": "ery 1 million units of data (one unit is 10 KB) output by an AI model, a tax of $1.10 will apply. The tax will be collected and remitted to the Treasury by the AI se",
+   "saved_sha256": "41adcc44574694d29c116f60299c522ee4026e372675d7264ce13a6c7762273c"
+  },
+  "kelly_ui_replacement": {
+   "value": 75,
+   "file": "sources/gaps/f03-kelly-s5518-section-by-section.txt",
+   "pattern": "replacement\\s+rate\\s+to\\s+75\\s+percent",
+   "found_in_saved_text": true,
+   "context": "oor on the Minimum Replacement of Wages. This section raises the weekly benefit replacement rate to 75 percent of a claimant’s average weekly earnings in the highest earning quarter of the b",
+   "saved_sha256": "41adcc44574694d29c116f60299c522ee4026e372675d7264ce13a6c7762273c"
+  },
+  "wyden_ui_replacement": {
+   "value": 75,
+   "file": "sources/gaps/f14-wyden-sowa-section-by-section.txt",
+   "pattern": "replace\\s+75\\s+percent",
+   "found_in_saved_text": true,
+   "context": "must offer at least 26 weeks of benefits. Sec. 102. Weekly benefit amounts must replace 75 percent of the claimant’s average weekly earnings in the claimant’s highest quarter of",
+   "saved_sha256": "d3ab0456dd984d82cdf6fbf04d908bfa9f8b9372faa2ce2ec37c15a659da4039"
+  },
+  "nj_compute_tax_rate": {
+   "value": 10,
+   "file": "sources/gaps/f03-nj-s4712-ai-compute-tax.txt",
+   "pattern": "tax\\s+of\\s+10\\s+percent",
+   "found_in_saved_text": true,
+   "context": "n as necessary. STATEMENT ���� This bill imposes on AI computer processors a tax of 10 percent on the value generated by AI computer processing.� The bill dedicates revenues",
+   "saved_sha256": "5546f0eeee0616f149eb13738750361daf63c77d638f19ab0ad907f052276231"
+  },
+  "litan_cost_bn": {
+   "value": 60,
+   "file": "sources/gaps/f06-brookings-transition-insurance.txt",
+   "pattern": "\\$60\\s+billion",
+   "found_in_saved_text": true,
+   "context": "t disruption equivalent to a sustained 6% unemployment rate would require about $60 billion a year to finance these policies. Each policy addresses a different dimension,",
+   "saved_sha256": "9c56fb204205c704d6d07c2cf510a586d9ec90fbdd4197dfced55413b84f2ab0"
+  },
+  "sanders_32_hours": {
+   "value": 32,
+   "file": "sources/gaps/f11-s5384-thirty-two-hour-workweek-act.txt",
+   "pattern": "32\\s+hours",
+   "found_in_saved_text": true,
+   "context": "andards Act of 1938 to reduce the standard workweek from 40 hours per week to 32 hours per week, and for other purposes. __________________________________________",
+   "saved_sha256": "ca20fd058d4c2f577487f60ddf0fb166bdabd684505640718a64b1b0f3d0d8c4"
+  },
+  "byrne_fund_bn_pounds": {
+   "value": 100,
+   "file": "sources/gaps/f10-byrne-national-ai-dividend-fund.txt",
+   "pattern": "£100\\s+billion",
+   "found_in_saved_text": true,
+   "context": ", and found to be an inspiring success. In time, a national fund worth around £100 billion would be enough to pay out to every young person at the age of 21, a one-off di",
+   "saved_sha256": "23ce6cc97215a66af595c22518d6db68fddaa5619e6b67f9073ca1e02fedc190"
+  },
+  "bores_no_numbers_modest_tax": {
+   "value": null,
+   "file": "sources/gaps/f08-bores-ai-dividend-policy.txt",
+   "pattern": "modest\\s+tax\\s+on\\s+AI\\s+consumption",
+   "found_in_saved_text": true,
+   "context": "oring: A Token Tax. AI usage is measured in tokens, or units of computation. A modest tax on AI consumption would directly tie the funding mechanism to AI adoption, ensuring that as AI sc",
+   "saved_sha256": "2651765728a216d30ab8e12117524a04ec747967b8127b5c0bad3230a9bb9721"
+  },
+  "grt_robot_tax_2018": {
+   "value": 5.1,
+   "file": "sources/gaps/f03-guerreiro-rebelo-teles-w23806.txt",
+   "pattern": "5\\.1,\\s+2\\.2,\\s+and\\s+0\\.6\\s+percent",
+   "found_in_saved_text": true,
+   "context": "older workers that chose their occupation in the past. The optimal robot tax is 5.1, 2.2, and 0.6 percent in the decades that start in 2018, 2028, and 2038, respectively. The robot tax",
+   "saved_sha256": "96ca2aee7487529807a3cf08cb0bbb24a2aa04147fd4e25779b659f69b74c3c4"
+  },
+  "sanders_equity_share": {
+   "value": 50,
+   "file": "sources/rivals/sanders-s4825-bill.txt",
+   "pattern": "50\\s+percent\\s+of\\s+all\\s+outstanding\\s+equity",
+   "found_in_saved_text": true,
+   "context": "amount that immediately after the tax has been paid, the Secretary shall hold 50 percent of all outstanding equity interests in the applicable AI company, to be remitted in exact proportion of",
+   "saved_sha256": "0979029cd6319c72d8fb94c502eb07773238a5cb289dfdc14c4f4978082e50b6"
+  },
+  "sanders_payout_rule": {
+   "value": 5,
+   "file": "sources/rivals/sanders-s4825-bill.txt",
+   "pattern": "5\\s+percent\\s+of\\s+the\\s+average\\s+market\\s+value",
+   "found_in_saved_text": true,
+   "context": "ized to be appropriated from the Fund for each fiscal year amounts equal to 5 percent of the average market value of the Fund for the fiscal year, reduced by the reasonable costs of adminis",
+   "saved_sha256": "0979029cd6319c72d8fb94c502eb07773238a5cb289dfdc14c4f4978082e50b6"
+  },
+  "sanders_own_fund_trillion": {
+   "value": 7,
+   "file": "sources/rivals/sanders-summary.txt",
+   "pattern": "\\$7\\s+trillion",
+   "found_in_saved_text": true,
+   "context": "h fund that would be created under this legislation would be worth an estimated $7 trillion. To start, a 5% annual dividend from this fund could provide a direct payment o",
+   "saved_sha256": "5fcc9ff6a33ce4c8859a20d236a3af37d259459503ff367d69a819d5865726c4"
+  },
+  "sanders_own_payment": {
+   "value": 1000,
+   "file": "sources/rivals/sanders-summary.txt",
+   "pattern": "\\$1,000",
+   "found_in_saved_text": true,
+   "context": "a 5% annual dividend from this fund could provide a direct payment of more than $1,000 to everyone in America. Eventually, if these AI companies continue to grow as r",
+   "saved_sha256": "5fcc9ff6a33ce4c8859a20d236a3af37d259459503ff367d69a819d5865726c4"
+  },
+  "altman_rate": {
+   "value": 2.5,
+   "file": "sources/rivals/altman-moores-law.txt",
+   "pattern": "2\\.5%\\s+of\\s+their\\s+market\\s+value",
+   "found_in_saved_text": true,
+   "context": "Equity Fund would be capitalized by taxing companies above a certain valuation 2.5% of their market value each year, payable in shares transferred to the fund, and by taxing 2.5% of the",
+   "saved_sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af"
+  },
+  "altman_own_payment": {
+   "value": 13500,
+   "file": "sources/rivals/altman-moores-law.txt",
+   "pattern": "\\$13,500",
+   "found_in_saved_text": true,
+   "context": "x), a decade from now each of the 250 million adults in America would get about $13,500 every year. That dividend could be much higher if AI accelerates growth, but ev",
+   "saved_sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af"
+  },
+  "openai_offer_share": {
+   "value": 5,
+   "file": "sources/rivals/cnbc-openai-5pct.txt",
+   "pattern": "5%",
+   "found_in_saved_text": true,
+   "context": "OpenAI proposes U.S. government own 5% stake to address political blowback Skip Navigation Markets Pre-Markets",
+   "saved_sha256": "246b4b41c59292e527a77ad58397f00a7a3e6197b85acffc8290082a8d68761c"
+  },
+  "openai_offer_value_bn": {
+   "value": 42.6,
+   "file": "sources/rivals/cnbc-openai-5pct.txt",
+   "pattern": "\\$42\\.6\\s+billion",
+   "found_in_saved_text": true,
+   "context": "a report in the Financial Times. The potential holding would be worth roughly $42.6 billion at the artificial intelligence startup's recent $852 billion valuation. OpenAI",
+   "saved_sha256": "246b4b41c59292e527a77ad58397f00a7a3e6197b85acffc8290082a8d68761c"
+  },
+  "anthropic_tier1_unemployment": {
+   "value": 5,
+   "file": "sources/rivals/anthropic-epf.txt",
+   "pattern": "~5%\\s+unemployment",
+   "found_in_saved_text": true,
+   "context": "ons move toward Tier 3. Tier 1: Baseline economy (~5% unemployment with churn) Prepare for disruption and ensure families share in AI",
+   "saved_sha256": "207616df9c37193fa533265b43d11e80441338b524e877325e8659c47a654356"
+  },
+  "anthropic_tier2_unemployment": {
+   "value": 10,
+   "file": "sources/rivals/anthropic-epf.txt",
+   "pattern": "~10%\\s+unemployment",
+   "found_in_saved_text": true,
+   "context": "eemployment.21 Tier 2: Recession-level disruption (~10% unemployment) Expand temporary income support and retraining At 1",
+   "saved_sha256": "207616df9c37193fa533265b43d11e80441338b524e877325e8659c47a654356"
+  },
+  "anthropic_not_ready": {
+   "value": null,
+   "file": "sources/rivals/anthropic-epf.txt",
+   "pattern": "not\\s+yet\\s+ready\\s+to\\s+advocate\\s+specific\\s+policies",
+   "found_in_saved_text": true,
+   "context": "urces. Traditional safety net tools may not be sufficient. We are not yet ready to advocate specific policies for this scenario. But we can name a few candidate mechanisms that",
+   "saved_sha256": "207616df9c37193fa533265b43d11e80441338b524e877325e8659c47a654356"
+  },
+  "casar_token_rate": {
+   "value": 2,
+   "file": "sources/rivals/casar-hr10044-bill.txt",
+   "pattern": "2\\s+percent",
+   "found_in_saved_text": true,
+   "context": "espect to which the applicable unemployment rate does not exceed 5 percent, 2 percent, ``(B) in the case of a taxable year with respect to which the applicable un",
+   "saved_sha256": "a3328b2512b76047091fb4d31142e82b95de9cb0a1242dbc688edbce2e56a425"
+  },
+  "deepmind_ubc_durability_transformation": {
+   "value": 93.5,
+   "file": "sources/rivals/deepmind-essay.txt",
+   "pattern": "93\\.5",
+   "found_in_saved_text": true,
+   "context": "ic Services (UBS) 73.0 74.0 78.0 75.0 Universal Basic Capital (UBC) 63.0 66.0 93.5 74.2 Negative Income Tax (NIT) 74.0 69.8 65.0 69.6 Sovereign AI Fund / Divi",
+   "saved_sha256": "8e43df571ad1d9a56c49e52cbc20d012ff186e44009de5f753a2c67e6d87472c"
+  },
+  "authors_odds_avoid_takeover_planA": {
+   "value": 72,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "72%\\s+50%\\s+45%\\s+40%\\s+25%",
+   "found_in_saved_text": true,
+   "context": "ians across implementations) ▶ p(alignment); i.e., 1 - p(misaligned takeover) 72% 50% 45% 40% 25% ▶ p(great future | alignment) 58% 50% 55% 50% 40% ▶ p(great future) 42% 25%",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "authors_odds_avoid_takeover_planB": {
+   "value": 50,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "72%\\s+50%\\s+45%\\s+40%\\s+25%",
+   "found_in_saved_text": true,
+   "context": "ians across implementations) ▶ p(alignment); i.e., 1 - p(misaligned takeover) 72% 50% 45% 40% 25% ▶ p(great future | alignment) 58% 50% 55% 50% 40% ▶ p(great future) 42% 25%",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "authors_odds_avoid_takeover_planD": {
+   "value": 25,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "72%\\s+50%\\s+45%\\s+40%\\s+25%",
+   "found_in_saved_text": true,
+   "context": "ians across implementations) ▶ p(alignment); i.e., 1 - p(misaligned takeover) 72% 50% 45% 40% 25% ▶ p(great future | alignment) 58% 50% 55% 50% 40% ▶ p(great future) 42% 25%",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "authors_odds_planA_happens_low": {
+   "value": 3,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "Thomas\\s+\\S\\s+Plan\\s+A:\\s+3%",
+   "found_in_saved_text": true,
+   "context": "— Plan C+: 20% Daniel — Plan C: 10% Daniel — Plan D: 30% Daniel — Other: 15% Thomas — Plan A: 3% Thomas — Plan B: 8% Thomas — Plan C+: 8% Thomas — Plan C: 12% Thomas — Plan D:",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "authors_odds_planA_happens_high": {
+   "value": 15,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "Daniel\\s+\\S\\s+Plan\\s+A:\\s+15%",
+   "found_in_saved_text": true,
+   "context": ": 15% Eli — Plan C+: 10% Eli — Plan C: 20% Eli — Plan D: 25% Eli — Other: 25% Daniel — Plan A: 15% Daniel — Plan B: 10% Daniel — Plan C+: 20% Daniel — Plan C: 10% Daniel — Plan D",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "sanders_revenue_threshold_musd": {
+   "value": 200,
+   "file": "sources/rivals/sanders-s4825-bill.txt",
+   "pattern": "exceed\\s+\\$200,000,000",
+   "found_in_saved_text": true,
+   "context": "trades or businesses for the calendar year in which such taxable year begins exceed $200,000,000. ``(2) Applicable ai trade or business.-- ``(A) In general.--The term `applic",
+   "saved_sha256": "0979029cd6319c72d8fb94c502eb07773238a5cb289dfdc14c4f4978082e50b6"
+  },
+  "sanders_authorized_not_ordered": {
+   "value": null,
+   "file": "sources/rivals/sanders-s4825-bill.txt",
+   "pattern": "authorized\\s+to\\s+be\\s+appropriated\\s+from\\s+the\\s+Fund",
+   "found_in_saved_text": true,
+   "context": "istributions From Fund.-- ``(1) In general.-- ``(A) Annual amount.--There are authorized to be appropriated from the Fund for each fiscal year amounts equal to 5 percent of the average market value o",
+   "saved_sha256": "0979029cd6319c72d8fb94c502eb07773238a5cb289dfdc14c4f4978082e50b6"
+  },
+  "tcherneva_wage_per_hour": {
+   "value": 15,
+   "file": "sources/gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "pattern": "\\$15\\s+per\\s+hour\\s+plus\\s+benefits",
+   "found_in_saved_text": true,
+   "context": "establishing a floor to living incomes. The wage in this proposal is $15 per hour plus benefits. 4  Local: The progra",
+   "saved_sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301"
+  },
+  "tcherneva_workers_low_m": {
+   "value": 11,
+   "file": "sources/gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "pattern": "11\\s+to\\s+16\\s+million\\s+people",
+   "found_in_saved_text": true,
+   "context": "e pent-up demand for stable and well-paying full-time jobs, a JG could swell to 11 to 16 million people (Dantas and Wray forthcoming), which would be approximately 7–10 percent of the",
+   "saved_sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301"
+  },
+  "tcherneva_workers_high_m": {
+   "value": 16,
+   "file": "sources/gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "pattern": "11\\s+to\\s+16\\s+million\\s+people",
+   "found_in_saved_text": true,
+   "context": "e pent-up demand for stable and well-paying full-time jobs, a JG could swell to 11 to 16 million people (Dantas and Wray forthcoming), which would be approximately 7–10 percent of the",
+   "saved_sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301"
+  },
+  "tcherneva_cost_low": {
+   "value": 1.3,
+   "file": "sources/gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "pattern": "1\\.3\\s+percent\\s+to\\s+2\\.4\\s+percent\\s+of\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "t at 25 percent of labor costs), the direct program expenditures would be about 1.3 percent to 2.4 percent of GDP (and the net cost of the JG program would vary from 0.8 percent to 2 percent of",
+   "saved_sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301"
+  },
+  "tcherneva_cost_high": {
+   "value": 2.4,
+   "file": "sources/gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "pattern": "1\\.3\\s+percent\\s+to\\s+2\\.4\\s+percent\\s+of\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "t at 25 percent of labor costs), the direct program expenditures would be about 1.3 percent to 2.4 percent of GDP (and the net cost of the JG program would vary from 0.8 percent to 2 percent of",
+   "saved_sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301"
+  },
+  "job_guarantee_anyone": {
+   "value": null,
+   "file": "sources/gaps/f01-hres1554-pressley-job-guarantee.txt",
+   "pattern": "anyone\\s+who\\s+wants\\s+to\\s+undertake\\s+paid\\s+work",
+   "found_in_saved_text": true,
+   "context": "tary unemployment; (B) to establish a true full employment society, in which anyone who wants to undertake paid work in the service of the community and the environment has ample opportunities",
+   "saved_sha256": "916698fb62e40eee341fe4bf9ce1185e9ccf038192f75ee4f7ebf52cb8f80bba"
+  },
+  "job_guarantee_wage_adjusted": {
+   "value": null,
+   "file": "sources/gaps/f01-hres1554-pressley-job-guarantee.txt",
+   "pattern": "adjusted\\s+on\\s+a\\s+regular\\s+basis\\s+to\\s+ensure\\s+a\\s+rising\\s+standard\\s+of\\s+living",
+   "found_in_saved_text": true,
+   "context": "emented quickly; (5) job guarantee jobs would pay no less than $25 per hour, adjusted on a regular basis to ensure a rising standard of living, and would not replace any existing safety net programs or benefits, includin",
+   "saved_sha256": "916698fb62e40eee341fe4bf9ce1185e9ccf038192f75ee4f7ebf52cb8f80bba"
+  },
+  "mosaic_taper": {
+   "value": 50,
+   "file": "sources/gaps/f02-mosaic-schreiber-shapira-model.txt",
+   "pattern": "tapers\\s+at\\s+rate\\s+\\S+\\s+=\\s+50%",
+   "found_in_saved_text": true,
+   "context": "oor 𝑀 = 6,751 for zero income, remains flat until the disregard 𝐷 = 1,000, then tapers at rate 𝜏 = 50% until the break‐even 𝑦∗ = 14,502. The poverty line (𝑧 = 3,324) is exceeded by t",
+   "saved_sha256": "df993cb98542998f74e19a9b4506468df282ef563620c35e2b449187e3be7514"
+  },
+  "igp_allowance_from_pounds": {
+   "value": 11500,
+   "file": "sources/gaps/igp2017_social_prosperity_ubs.txt",
+   "pattern": "reduced\\s+from\\s+£11,500\\s+to\\s+£4,300",
+   "found_in_saved_text": true,
+   "context": "y equivalent to the modelled cost, would require the per- sonal allowance to be reduced from £11,500 to £4,300. The overall distributional impact of the combined, revenue-neutral package is",
+   "saved_sha256": "b5909e40b5ec2577f7d4848b1d941fef15c8c4305fe5693cad92699d26e6037d"
+  },
+  "igp_allowance_to_pounds": {
+   "value": 4300,
+   "file": "sources/gaps/igp2017_social_prosperity_ubs.txt",
+   "pattern": "reduced\\s+from\\s+£11,500\\s+to\\s+£4,300",
+   "found_in_saved_text": true,
+   "context": "y equivalent to the modelled cost, would require the per- sonal allowance to be reduced from £11,500 to £4,300. The overall distributional impact of the combined, revenue-neutral package is",
+   "saved_sha256": "b5909e40b5ec2577f7d4848b1d941fef15c8c4305fe5693cad92699d26e6037d"
+  },
+  "bastani_2023_services_bn_pounds": {
+   "value": 170,
+   "file": "sources/gaps/bastani2023_newstatesman_ubs.txt",
+   "pattern": "£170bn",
+   "found_in_saved_text": true,
+   "context": "uld complement rather than replace existing social programmes, adding more than £170bn a year to public spending, around the same as the day-to-day health budget this",
+   "saved_sha256": "ffef61cd942178202d6872d1c7471cfe00a917bc607e09f720db3475da59ab00"
+  },
+  "garman_non_transferable": {
+   "value": null,
+   "file": "sources/gaps/f09-garman-ce-article-v3.txt",
+   "pattern": "non-transferable,\\s+non-alienable",
+   "found_in_saved_text": true,
+   "context": "ontributed capital liabilities of all eligible firms. Each citizen receives one non-transferable, non-alienable supershare—not subject to seizure, bankruptcy, or sale. Supershares are issued",
+   "saved_sha256": "cd0b0fd5809ffb9ffae53e0e244291573329deb5468550bfcf2790bc0e579008"
+  },
+  "garman_account_cannot_be_sold": {
+   "value": null,
+   "file": "sources/gaps/f09-garman-ce-monograph.txt",
+   "pattern": "cannot\\s+be\\s+sold,\\s+pledged\\s+as\\s+collateral,\\s+or\\s+transferred",
+   "found_in_saved_text": true,
+   "context": "ccounts: Each eligible citizen should be entitled to a personal CE account that cannot be sold, pledged as collateral, or transferred to others. These accounts function similarly to Social Security accounts but ho",
+   "saved_sha256": "98e70763ca1c912c74203f64f9df82b1eb105e3fb0f51a611783f72ffd04b0a0"
+  },
+  "altman_citizens_over_18": {
+   "value": 18,
+   "file": "sources/rivals/altman-moores-law.txt",
+   "pattern": "citizens\\s+over\\s+18",
+   "found_in_saved_text": true,
+   "context": "y taxing 2.5% of the value of all privately-held land, payable in dollars. All citizens over 18 would get an annual distribution, in dollars and company shares, into their acc",
+   "saved_sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af"
+  },
+  "altman_above_a_valuation": {
+   "value": null,
+   "file": "sources/rivals/altman-moores-law.txt",
+   "pattern": "above\\s+a\\s+certain\\s+valuation",
+   "found_in_saved_text": true,
+   "context": "Equity Fund. The American Equity Fund would be capitalized by taxing companies above a certain valuation 2.5% of their market value each year, payable in shares transferred to the fund",
+   "saved_sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af"
+  },
+  "altman_phase_in_gdp": {
+   "value": 50,
+   "file": "sources/rivals/altman-moores-law.txt",
+   "pattern": "GDP\\s+increases\\s+by\\s+50%",
+   "found_in_saved_text": true,
+   "context": "ns us gradually to the 2.5% rates. The full 2.5% rate would only take hold once GDP increases by 50% from the time the law is passed. Starting with small distributions soon will be",
+   "saved_sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af"
+  },
+  "planA_growth_2032_37": {
+   "value": 90,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "roughly\\s+90%\\s+yearly\\s+growth\\s+in\\s+real\\s+output\\s+from\\s+2032\\s+to\\s+2037",
+   "found_in_saved_text": true,
+   "context": "model, we expect the main economic effects of Plan A to include: An average of roughly 90% yearly growth in real output from 2032 to 2037. Broadly speaking, throughout this period AI and robots are capable of doing th",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "planA_not_a_prediction": {
+   "value": null,
+   "file": "sources/../planA.txt",
+   "pattern": "recommendation,\\s+not\\s+a\\s+prediction",
+   "found_in_saved_text": true,
+   "context": "perintelligence, instead of racing each other in secrecy. Plan A is primarily a recommendation, not a prediction. This scenario is not our best guess as to what the future will actually look l",
+   "saved_sha256": "5a4c975d2d0bfbed8bf485524e6cb435b6b3e3852875af9c47e09d798f2895ab"
+  },
+  "authors_odds_one_author": {
+   "value": null,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "How\\s+the\\s+plans\\s+compare\\s+according\\s+to\\s+Eli",
+   "found_in_saved_text": true,
+   "context": "bearing to our recommendation of Plan A (though the high-level takeaways are). How the plans compare according to Eli Median Competent Expand all Toggle Median vs Competent to switch between the",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "authors_odds_conditional": {
+   "value": null,
+   "file": "sources/comparing-possible-plans.txt",
+   "pattern": "conditional\\s+on\\s+the\\s+government\\s+and/or\\s+leading\\s+companies\\s+attempting",
+   "found_in_saved_text": true,
+   "context": "mpetitive with Plan A, see this table . I estimate how good each plan would be conditional on the government and/or leading companies attempting to execute it. The below aren’t meant to be an exhaustive taxonomy; I am consid",
+   "saved_sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760"
+  },
+  "openai_offer_not_agreed": {
+   "value": null,
+   "file": "sources/rivals/cnbc-openai-5pct.txt",
+   "pattern": "not\\s+clear\\s+whether\\s+any\\s+of\\s+these\\s+groups\\s+would\\s+agree",
+   "found_in_saved_text": true,
+   "context": "s to the government through a sovereign wealth fund vehicle, the FT said. It is not clear whether any of these groups would agree to OpenAI's proposal. The White House, OpenAI, Google, and Meta did not respon",
+   "saved_sha256": "246b4b41c59292e527a77ad58397f00a7a3e6197b85acffc8290082a8d68761c"
+  },
+  "growiec_instrument": {
+   "value": null,
+   "file": "sources/rivals/growiec-2609.14750.txt",
+   "pattern": "indexed\\s+to\\s+capital\\s+income\\s+and\\s+financed\\s+from\\s+capital\\s+taxes",
+   "found_in_saved_text": true,
+   "context": "s include universal basic capital (UBC) as well as universal basic income (UBI) indexed to capital income and financed from capital taxes. The remainder of the paper is structured as follows. In Section 2 we set up o",
+   "saved_sha256": "130ffd8323ef99c94c47804f08c63ddfe6d2d9f4e14e3ca67766f7bd5d0385e4"
+  },
+  "korinek_lockwood_second_best": {
+   "value": null,
+   "file": "sources/rivals/korinek-lockwood-w34873.txt",
+   "pattern": "second-best\\s+tool\\s+for\\s+redistribution",
+   "found_in_saved_text": true,
+   "context": "ction, taxation of the normal return to capital may play a supporting role as a second-best tool for redistribution. The decline in labor’s constraining role has further implications. Differenti",
+   "saved_sha256": "425037f5cb658697cc200376d7dfd2c233bd6ea4539aee71e90151cc0dac55f9"
+  },
+  "clancy_growth_low": {
+   "value": 4,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "4-8%\\s+per\\s+year",
+   "found_in_saved_text": true,
+   "context": "if we have very rapid AI and robotics progress, per capita growth will rise to 4-8% per year (a 2-4x acceleration) for several decades as adoption of the technology happens",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_growth_high": {
+   "value": 8,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "4-8%\\s+per\\s+year",
+   "found_in_saved_text": true,
+   "context": "if we have very rapid AI and robotics progress, per capita growth will rise to 4-8% per year (a 2-4x acceleration) for several decades as adoption of the technology happens",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_years_low": {
+   "value": 20,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "over\\s+roughly\\s+20-40\\s+years",
+   "found_in_saved_text": true,
+   "context": "ee growth accelerate 2-4x from current levels, which takes us to 4-8% per year, over roughly 20-40 years. Note this Part of the reason for a range, instead of a best-guess number, is",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_years_high": {
+   "value": 40,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "over\\s+roughly\\s+20-40\\s+years",
+   "found_in_saved_text": true,
+   "context": "ee growth accelerate 2-4x from current levels, which takes us to 4-8% per year, over roughly 20-40 years. Note this Part of the reason for a range, instead of a best-guess number, is",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_tasks_automated": {
+   "value": 95,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "95%\\s+of\\s+today.s\\s+tasks\\s+get\\s+fully\\s+automated",
+   "found_in_saved_text": true,
+   "context": "there? Together, the two define an implicit growth rate. I’ll assume eventually 95% of today’s tasks get fully automated and then have negligible cost to perform. I’ll assume the remaining 5% of tasks",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_freed_labor_reabsorbed": {
+   "value": 75,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "75%\\s+of\\s+the\\s+freed\\s+up\\s+labor",
+   "found_in_saved_text": true,
+   "context": "ligible cost to perform. I’ll assume the remaining 5% of tasks are performed by 75% of the freed up labor, 5 but that bottlenecks are strong, reflecting the fact that these tasks remain",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_end_state_multiple": {
+   "value": 32,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "about\\s+32\\s+times\\s+today.s\\s+level",
+   "found_in_saved_text": true,
+   "context": "s time to adjust, I show in Appendix 3 that this implies GDP per capita that is about 32 times today’s level. How long will it take to get there? One benchmark is a working lifetime; supp",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_career_years": {
+   "value": 40,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "typical\\s+career\\s+is\\s+about\\s+40\\s+years",
+   "found_in_saved_text": true,
+   "context": "an be automated, but do not actively lay off existing workers. If we assume the typical career is about 40 years (roughly working from age 25 to 65), then this would imply a 40-year transition",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_washout_growth": {
+   "value": 9,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "growth\\s+rates\\s+of\\s+9%\\s+per\\s+year",
+   "found_in_saved_text": true,
+   "context": "per capita grows by a factor of 32x over 40 years, this implies annual compound growth rates of 9% per year. This approach has the virtue of being relatively transparent and easy to und",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_jones_tonetti_from": {
+   "value": 5,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "from\\s+about\\s+5%\\s+to\\s+15%\\s+over\\s+20-25\\s+years",
+   "found_in_saved_text": true,
+   "context": "t automation (a scenario I think is likely, see this post ), growth accelerates from about 5% to 15% over 20-25 years, before falling sharply. The implied average growth rate to peak automation is",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_jones_tonetti_to": {
+   "value": 15,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "from\\s+about\\s+5%\\s+to\\s+15%\\s+over\\s+20-25\\s+years",
+   "found_in_saved_text": true,
+   "context": "t automation (a scenario I think is likely, see this post ), growth accelerates from about 5% to 15% over 20-25 years, before falling sharply. The implied average growth rate to peak automation is",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_catchup_10yr": {
+   "value": 7.4,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "7\\.4%\\s+per\\s+year\\s+for\\s+10\\s+years",
+   "found_in_saved_text": true,
+   "context": "o absorb new technologies and grow at the 95th percentile were able to grow for 7.4% per year for 10 years, or 6.5% per year for 20. See this post for my methodology on putting together",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_catchup_20yr": {
+   "value": 6.5,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "6\\.5%\\s+per\\s+year\\s+for\\s+20",
+   "found_in_saved_text": true,
+   "context": "row at the 95th percentile were able to grow for 7.4% per year for 10 years, or 6.5% per year for 20. See this post for my methodology on putting together these figures (with AI!).",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_hiring_freeze": {
+   "value": null,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "stop\\s+hiring\\s+new\\s+workers\\s+for\\s+jobs\\s+that\\s+can\\s+be\\s+automated,\\s+but\\s+do\\s+not\\s+actively\\s+lay\\s+off",
+   "found_in_saved_text": true,
+   "context": "g will it take to get there? One benchmark is a working lifetime; suppose firms stop hiring new workers for jobs that can be automated, but do not actively lay off existing workers. If we assume the typical career is about 40 years (roughly wo",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_best_guess_slowdown": {
+   "value": null,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "my\\s+best\\s+guess\\s+is\\s+things\\s+slow\\s+down",
+   "found_in_saved_text": true,
+   "context": "cenarios diverge, and we could see either a further acceleration or a slowdown: my best guess is things slow down. If that seems fast, remember, it’s a forecast conditional on our civilization",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_fri_median_2050": {
+   "value": 3.5,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "around\\s+3\\.5%\\s+per\\s+year\\s+in\\s+2050",
+   "found_in_saved_text": true,
+   "context": "progress (recall, by 2030 ), economists expected annual growth rates averaging around 3.5% per year in 2050 , with a 5% chance of growth exceeding 10% per year. These forecasts are for to",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_fri_tail": {
+   "value": 10,
+   "file": "sources/clancy/clancy.txt",
+   "pattern": "5%\\s+chance\\s+of\\s+growth\\s+exceeding\\s+10%\\s+per\\s+year",
+   "found_in_saved_text": true,
+   "context": "ts expected annual growth rates averaging around 3.5% per year in 2050 , with a 5% chance of growth exceeding 10% per year. These forecasts are for total GDP, so the corresponding per-capita growth rate",
+   "saved_sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02"
+  },
+  "clancy_appendix3_elasticity": {
+   "value": 0.2,
+   "file": "sources/clancy/nts-7er9kgur.txt",
+   "pattern": "0\\.2,\\s+following\\s+Jones\\s+and\\s+Tonetti",
+   "found_in_saved_text": true,
+   "context": "ere 𝜎 < 1 σ<1, so that tasks are relatively complementary. I assume 𝜎 = 0.2 σ=0.2, following Jones and Tonetti (2026), discussed here. Initially, suppose all tasks are equally labor-intensi",
+   "saved_sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e"
+  },
+  "clancy_appendix4_wages": {
+   "value": null,
+   "file": "sources/clancy/nts-7er9kgur.txt",
+   "pattern": "human\\s+wages\\s+could\\s+collapse",
+   "found_in_saved_text": true,
+   "context": "risk might be that once automation has gotten sufficiently far, it is possible human wages could collapse - see this post for more discussion. But much of the discourse around AI and a",
+   "saved_sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e"
+  },
+  "clancy_appendix4_cap_cost": {
+   "value": null,
+   "file": "sources/clancy/nts-7er9kgur.txt",
+   "pattern": "opportunity\\s+cost\\s+of\\s+things\\s+that\\s+slow\\s+down\\s+AI\\s+are\\s+not\\s+as\\s+high",
+   "found_in_saved_text": true,
+   "context": "xplosive growth or a singularity (though still quite high!). In that sense, the opportunity cost of things that slow down AI are not as high as they might otherwise be in the explosive growth scenario. Turning to the na",
+   "saved_sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e"
+  },
+  "clancy_appendix1_ai_only_low": {
+   "value": 3,
+   "file": "sources/clancy/nts-7er9kgur.txt",
+   "pattern": "roughly\\s+growth\\s+of\\s+3-4%",
+   "found_in_saved_text": true,
+   "context": "together, my rough forecast would be an AI-only progress scenario would lead to roughly growth of 3-4% (a 1.5-2x acceleration). Appendix 2: How to grade me A forecast for growth of",
+   "saved_sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e"
+  },
+  "clancy_appendix1_ai_only_high": {
+   "value": 4,
+   "file": "sources/clancy/nts-7er9kgur.txt",
+   "pattern": "roughly\\s+growth\\s+of\\s+3-4%",
+   "found_in_saved_text": true,
+   "context": "together, my rough forecast would be an AI-only progress scenario would lead to roughly growth of 3-4% (a 1.5-2x acceleration). Appendix 2: How to grade me A forecast for growth of",
+   "saved_sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e"
+  },
+  "fri_economists": {
+   "value": 69,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "69\\s+economists",
+   "found_in_saved_text": true,
+   "context": "pondents to ensure they meet our population criteria, our final sample contains 69 economists, 27 AI industry professionals, and 25 AI policy professionals. For details on p",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_prob_slow": {
+   "value": 38.6,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "slow\\s+\\(38\\.6%\\)\\s+and\\s+rapid\\s+\\(14\\.0%\\)",
+   "found_in_saved_text": true,
+   "context": "the moderate scenario (47.4%), with the remaining probability split between the slow (38.6%) and rapid (14.0%) scenarios. The rapid scenario was judged to be the least likely according to al",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_prob_moderate": {
+   "value": 47.4,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "moderate\\s+scenario\\s+\\(47\\.4%\\)",
+   "found_in_saved_text": true,
+   "context": "ility forecasts. On average, economists assigned the highest probability to the moderate scenario (47.4%), with the remaining probability split between the slow (38.6%) and rapid (14.0%",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_prob_rapid": {
+   "value": 14.0,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "slow\\s+\\(38\\.6%\\)\\s+and\\s+rapid\\s+\\(14\\.0%\\)",
+   "found_in_saved_text": true,
+   "context": "the moderate scenario (47.4%), with the remaining probability split between the slow (38.6%) and rapid (14.0%) scenarios. The rapid scenario was judged to be the least likely according to al",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_rapid_growth_2050_median": {
+   "value": 3.5,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "3\\.5%\\s+for\\s+economists\\s+\\(1\\.0.7\\.0%\\)",
+   "found_in_saved_text": true,
+   "context": "etween groups is wider by the 2045–2049 period, with annual GDP growth reaching 3.5% for economists (1.0–7.0%), 4.0% for superforecasters (1.0–7.0%), 5.3% for AI experts (2.3–9.3%), and 4.5%",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_rapid_growth_2050_low": {
+   "value": 1.0,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "3\\.5%\\s+for\\s+economists\\s+\\(1\\.0.7\\.0%\\)",
+   "found_in_saved_text": true,
+   "context": "etween groups is wider by the 2045–2049 period, with annual GDP growth reaching 3.5% for economists (1.0–7.0%), 4.0% for superforecasters (1.0–7.0%), 5.3% for AI experts (2.3–9.3%), and 4.5%",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_rapid_growth_2050_high": {
+   "value": 7.0,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "3\\.5%\\s+for\\s+economists\\s+\\(1\\.0.7\\.0%\\)",
+   "found_in_saved_text": true,
+   "context": "etween groups is wider by the 2045–2049 period, with annual GDP growth reaching 3.5% for economists (1.0–7.0%), 4.0% for superforecasters (1.0–7.0%), 5.3% for AI experts (2.3–9.3%), and 4.5%",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_rapid_growth_2050_pooled_90th": {
+   "value": 8.43,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "rapid\\s+2050\\s+scenario\\s+reaches\\s+8\\.43%",
+   "found_in_saved_text": true,
+   "context": "casts, where the 90th percentile of the pooled economist distribution under the rapid 2050 scenario reaches 8.43%, suggesting that experts have narrow priors for a world in which AI augments th",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_unconditional_growth": {
+   "value": 2.5,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "annual\\s+GDP\\s+growth\\s+rate\\s+of\\s+2\\.5%",
+   "found_in_saved_text": true,
+   "context": "eclines in labor force participation consistent with demographic shifts, and an annual GDP growth rate of 2.5%, which exceeds both the typical medium-run (2.0%) and long-run (1.7%) baseline",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "fri_adoption_may_lag": {
+   "value": null,
+   "file": "sources/fri/fri-page.txt",
+   "pattern": "even\\s+if\\s+real-world\\s+adoption\\s+lags",
+   "found_in_saved_text": true,
+   "context": "by 2030. All five groups surveyed anticipate substantial AI capability advances—even if real-world adoption lags—with the average economist assigning a 61.4% probability to moderate or rapid p",
+   "saved_sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab"
+  },
+  "planG_thirty_cents": {
+   "value": 30,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "thirty\\s+cents\\s+of\\s+every\\s+dividend\\s+dollar\\s+goes\\s+to\\s+land",
+   "found_in_saved_text": true,
+   "context": "Plan A includes a simulation which quantifies these flows, on default settings thirty cents of every dividend dollar goes to land; in the author’s rough model, fifty cents of every dollar. Said landowner did n",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_fifty_cents": {
+   "value": 50,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "fifty\\s+cents\\s+of\\s+every\\s+dollar",
+   "found_in_saved_text": true,
+   "context": "hirty cents of every dividend dollar goes to land; in the author’s rough model, fifty cents of every dollar. Said landowner did nothing to earn that increase other than hold the title to",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_land_value_tax": {
+   "value": null,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "comprehensive\\s+Land\\s+Value\\s+Tax",
+   "found_in_saved_text": true,
+   "context": "ism Plan G modifies Plan A by not just taxing AI permits, but also enacting a comprehensive Land Value Tax (LVT) and Natural Dividend - style natural resource taxes (such as severance ta",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_severance": {
+   "value": null,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "severance\\s+taxes",
+   "found_in_saved_text": true,
+   "context": "nd Value Tax (LVT) and Natural Dividend - style natural resource taxes (such as severance taxes), whose revenues are distributed via the Citizen’s Dividend . These new taxes r",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_replaces_taxes": {
+   "value": null,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "replace\\s+existing\\s+income,\\s+sales,\\s+and\\s+capital\\s+tax\\s+systems",
+   "found_in_saved_text": true,
+   "context": "s), whose revenues are distributed via the Citizen’s Dividend . These new taxes replace existing income, sales, and capital tax systems during the transition period as transformative AI causes the old tax bases to w",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_equal_global_dividend": {
+   "value": null,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "equal\\s+global\\s+dividend",
+   "found_in_saved_text": true,
+   "context": "ruction would give each government a reason not to defect from Plan G, while an equal global dividend would incentivize each person, in every population, everywhere, to continue to",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_space_leases": {
+   "value": null,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "leases\\s+auctioned\\s+for\\s+a\\s+term",
+   "found_in_saved_text": true,
+   "context": "ital slots, and lunar real estate is collected by the coordinating body through leases auctioned for a term and re-priced at renewal, and distributed through the same per capita dividend",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_treaty_year": {
+   "value": 2029,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "agreement\\s+in\\s+2029",
+   "found_in_saved_text": true,
+   "context": "nent domination by a few companies or governments. In the scenario, a US–China agreement in 2029 establishes international oversight, extensive research transparency, and limit",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_permit_revenue_trillion": {
+   "value": 180,
+   "file": "sources/plan-g/plan-g.txt",
+   "pattern": "\\$180\\s+trillion",
+   "found_in_saved_text": true,
+   "context": "projects that permit fees will capture the entire revenue of the United States: $180 trillion—74 percent from robot permits and 26 percent from compute permits—with income,",
+   "saved_sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7"
+  },
+  "planG_author_meta": {
+   "value": null,
+   "file": "sources/plan-g/page.html",
+   "pattern": "name=\"author\"\\s+content=\"Jeremy\\s+L\\.\\s+Amad",
+   "found_in_saved_text": true,
+   "context": "scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover\" /> <meta name=\"author\" content=\"Jeremy L. Amadé Hill Edwards\" /> <meta property=\"og:url\" content=\"https://blog.landeco",
+   "saved_sha256": "d984638e77b72d8727b249d4d47477af42c4f8d898912dddfe79e32919a1a5af"
+  },
+  "planG_author_second": {
+   "value": null,
+   "file": "sources/plan-g/page.html",
+   "pattern": "Lars\\s+Doucet",
+   "found_in_saved_text": true,
+   "context": "2F22fb7ce8-6b84-433d-835b-5ec946b06b87_917x917.png\"}},{\"@type\":\"Person\",\"name\":\"Lars Doucet\",\"url\":\"https://substack.com/@larsiusprime\",\"description\":\"Policy analyst, form",
+   "saved_sha256": "d984638e77b72d8727b249d4d47477af42c4f8d898912dddfe79e32919a1a5af"
+  },
+  "planA_basket_urban_land": {
+   "value": 15,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "15%\\s+of\\s+their\\s+spending\\s+is\\s+on\\s+urban\\s+land,\\s+15%\\s+on\\s+rural\\s+land",
+   "found_in_saved_text": true,
+   "context": "n tab for what the median consumer might be able to afford. The default assumes 15% of their spending is on urban land, 15% on rural land, 35% is on AI labor and 35% is on robot labor. Since AI labor is relatively che",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "planA_basket_rural_land": {
+   "value": 15,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "15%\\s+of\\s+their\\s+spending\\s+is\\s+on\\s+urban\\s+land,\\s+15%\\s+on\\s+rural\\s+land",
+   "found_in_saved_text": true,
+   "context": "n tab for what the median consumer might be able to afford. The default assumes 15% of their spending is on urban land, 15% on rural land, 35% is on AI labor and 35% is on robot labor. Since AI labor is relatively che",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "planA_rough_land_share_from": {
+   "value": 10,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "10%\\s+->\\s+50%",
+   "found_in_saved_text": true,
+   "context": "re are three main factors: (i) a larger share of spending gets devoted to land (10% -> 50%), and (ii) average spending increases due to the AI boom (100x), (iii) through",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "planA_rough_land_share_to": {
+   "value": 50,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "10%\\s+->\\s+50%",
+   "found_in_saved_text": true,
+   "context": "re are three main factors: (i) a larger share of spending gets devoted to land (10% -> 50%), and (ii) average spending increases due to the AI boom (100x), (iii) through",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "planA_rough_model_not_endorsed": {
+   "value": null,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "which\\s+we\\s+don.t\\s+necessarily\\s+endorse",
+   "found_in_saved_text": true,
+   "context": "The economic model has a more complicated model for land with more assumptions (which we don’t necessarily endorse), and produces concrete rental prices for urban, rural, and agricultural land s",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "worldbank_us_resource_rents_2021": {
+   "value": 1.28,
+   "file": "sources/land/worldbank-us-natural-resource-rents.json",
+   "pattern": "\"date\":\"2021\",\"value\":1\\.279",
+   "found_in_saved_text": true,
+   "context": "of GDP)\"},\"country\":{\"id\":\"US\",\"value\":\"United States\"},\"countryiso3code\":\"USA\",\"date\":\"2021\",\"value\":1.27994423022721,\"unit\":\"\",\"obs_status\":\"\",\"decimal\":1},{\"indicator\":{\"id\":\"NY.GDP.TO",
+   "saved_sha256": "3dea4d12b9605d9f5b819d8bba5c748a496f2017dbd35a4cd42fd68fd127262a"
+  },
+  "larson_land_value_2009_trillion": {
+   "value": 23,
+   "file": "sources/land/bea-larson-2015.txt",
+   "pattern": "approximately\\s+\\$23\\s+trillion\\s+in\\s+2009",
+   "found_in_saved_text": true,
+   "context": ". Estimates suggest that this 1.89 billion acres of land are collectively worth approximately $23 trillion in 2009 (current prices), with 24% of the land area and $1.8 trillion of the value held",
+   "saved_sha256": "3c51651c7a7067540f399c7b0dab957524cd3f0415d39150321169e914844e21"
+  },
+  "iaao_level_low": {
+   "value": 0.9,
+   "file": "sources/land/round8/iaao-standard-on-ratio-studies.txt",
+   "pattern": "between\\s+0\\.90\\s+and\\s+1\\.10\\s+is\\s+considered\\s+acceptable\\s+for\\s+any\\s+class\\s+of\\s+property",
+   "found_in_saved_text": true,
+   "context": "ll basis. While the target level of valuation should be 1.00, a valuation level between 0.90 and 1.10 is considered acceptable for any class of property. By themselves, point estimates for a measure of central tendency provide only",
+   "saved_sha256": "f23a4ba702201cf6fe20b365c019e8fd6aa5e5dacac7fae795f410db5d539e13"
+  },
+  "iaao_level_high": {
+   "value": 1.1,
+   "file": "sources/land/round8/iaao-standard-on-ratio-studies.txt",
+   "pattern": "between\\s+0\\.90\\s+and\\s+1\\.10\\s+is\\s+considered\\s+acceptable\\s+for\\s+any\\s+class\\s+of\\s+property",
+   "found_in_saved_text": true,
+   "context": "ll basis. While the target level of valuation should be 1.00, a valuation level between 0.90 and 1.10 is considered acceptable for any class of property. By themselves, point estimates for a measure of central tendency provide only",
+   "saved_sha256": "f23a4ba702201cf6fe20b365c019e8fd6aa5e5dacac7fae795f410db5d539e13"
+  },
+  "iaao_cod_vacant_low": {
+   "value": 10,
+   "file": "sources/land/round8/iaao-standard-on-ratio-studies.txt",
+   "pattern": "Vacant\\s+Land\\s+10\\.0\\s+to\\s+20\\.0",
+   "found_in_saved_text": true,
+   "context": "markets with small sample size 10.0 to 30.0 Vacant Land 10.0 to 20.0 • Less active markets with small sample size",
+   "saved_sha256": "f23a4ba702201cf6fe20b365c019e8fd6aa5e5dacac7fae795f410db5d539e13"
+  },
+  "iaao_cod_vacant_high": {
+   "value": 20,
+   "file": "sources/land/round8/iaao-standard-on-ratio-studies.txt",
+   "pattern": "Vacant\\s+Land\\s+10\\.0\\s+to\\s+20\\.0",
+   "found_in_saved_text": true,
+   "context": "markets with small sample size 10.0 to 30.0 Vacant Land 10.0 to 20.0 • Less active markets with small sample size",
+   "saved_sha256": "f23a4ba702201cf6fe20b365c019e8fd6aa5e5dacac7fae795f410db5d539e13"
+  },
+  "gao_take_gulf_of_mexico": {
+   "value": 43,
+   "file": "sources/land/round8/gao-07-676r.txt",
+   "pattern": "Gulf\\s+of\\s+Mexico\\s+\\(43\\s+percent\\)",
+   "found_in_saved_text": true,
+   "context": "oducer in 2005, testified that the federal government’s take for leases in the Gulf of Mexico (43 percent) was lower than all 8 other fiscal systems presented, including the United King",
+   "saved_sha256": "e2305fcfca94a517c4c792d63103f1c4719853209430b5b8bca361e022cbfcc0"
+  },
+  "gao_take_norway": {
+   "value": 76,
+   "file": "sources/land/round8/gao-07-676r.txt",
+   "pattern": "Norway\\s+\\(76\\s+percent\\)",
+   "found_in_saved_text": true,
+   "context": "other fiscal systems presented, including the United Kingdom (52 percent) and Norway (76 percent). • CRA International (formerly Charles River Associates), a global firm speci",
+   "saved_sha256": "e2305fcfca94a517c4c792d63103f1c4719853209430b5b8bca361e022cbfcc0"
+  },
+  "gao_take_among_lowest": {
+   "value": null,
+   "file": "sources/land/round8/gao-07-676r.txt",
+   "pattern": "one\\s+of\\s+the\\s+lowest\\s+government\\s+takes\\s+in\\s+the\\s+world",
+   "found_in_saved_text": true,
+   "context": "Based on results of a number of studies, the U.S. federal government receives one of the lowest government takes in the world. Collectively, the results of five studies presented in 2006 by various priva",
+   "saved_sha256": "e2305fcfca94a517c4c792d63103f1c4719853209430b5b8bca361e022cbfcc0"
+  },
+  "lincoln_land_values_not_always_accurate": {
+   "value": null,
+   "file": "sources/land/round8/lincoln-dye-england-2010.txt",
+   "pattern": "this\\s+information\\s+is\\s+not\\s+always\\s+accurate",
+   "found_in_saved_text": true,
+   "context": "o report separate values for land and improvements. The cautionary news is that this information is not always accurate. A successful two-rate property tax system would require regular assessments of",
+   "saved_sha256": "08a6226147791f5783f7a045ca34389b952969640647e82d6f354d677331a20b"
+  },
+  "lincoln_pittsburgh_assessments": {
+   "value": null,
+   "file": "sources/land/round8/lincoln-dye-england-2010.txt",
+   "pattern": "infrequent\\s+and\\s+inaccurate\\s+assessments",
+   "found_in_saved_text": true,
+   "context": "perience, has concluded, “In the end, land value taxation was the scapegoat for infrequent and inaccurate assessments and clumsy rate-setting procedures [in Pittsburgh]….” Despite this reversal, si",
+   "saved_sha256": "08a6226147791f5783f7a045ca34389b952969640647e82d6f354d677331a20b"
+  },
+  "worldbank_us_resource_rents_2020": {
+   "value": 0.33,
+   "file": "sources/land/worldbank-us-natural-resource-rents.json",
+   "pattern": "\"date\":\"2020\",\"value\":0\\.3295",
+   "found_in_saved_text": true,
+   "context": "of GDP)\"},\"country\":{\"id\":\"US\",\"value\":\"United States\"},\"countryiso3code\":\"USA\",\"date\":\"2020\",\"value\":0.329505971924439,\"unit\":\"\",\"obs_status\":\"\",\"decimal\":1},{\"indicator\":{\"id\":\"NY.GDP.TO",
+   "saved_sha256": "3dea4d12b9605d9f5b819d8bba5c748a496f2017dbd35a4cd42fd68fd127262a"
+  },
+  "cpi_u_2025_annual_average": {
+   "value": 321.943,
+   "file": "sources/inequality/bls-CUUR0000SA0-2025-2026.json",
+   "pattern": "\"year\":\"2025\",\"period\":\"M13\",\"periodName\":\"Annual\",\"value\":\"321\\.943\"",
+   "found_in_saved_text": true,
+   "context": "026\",\"period\":\"M01\",\"periodName\":\"January\",\"value\":\"325.252\",\"footnotes\":[{}]},{\"year\":\"2025\",\"period\":\"M13\",\"periodName\":\"Annual\",\"value\":\"321.943\",\"footnotes\":[{}]},{\"year\":\"2025\",\"period\":\"M12\",\"periodName\":\"December\",\"value\"",
+   "saved_sha256": "43b80f17f8518c7f26539de1346e41983937efee5f4fb2b69db8662fbbf71db7"
+  },
+  "cpi_u_2026_october": {
+   "value": 337.511,
+   "file": "sources/inequality/bls-CUUR0000SA0-2025-2026.json",
+   "pattern": "\"year\":\"2026\",\"period\":\"M10\",\"periodName\":\"October\",\"latest\":\"true\",\"value\":\"337\\.511\"",
+   "found_in_saved_text": true,
+   "context": "Time\":16,\"message\":[],\"Results\":{ \"series\": [{\"seriesID\":\"CUUR0000SA0\",\"data\":[{\"year\":\"2026\",\"period\":\"M10\",\"periodName\":\"October\",\"latest\":\"true\",\"value\":\"337.511\",\"footnotes\":[{}]},{\"year\":\"2026\",\"period\":\"M09\",\"periodName\":\"September\",\"value",
+   "saved_sha256": "43b80f17f8518c7f26539de1346e41983937efee5f4fb2b69db8662fbbf71db7"
+  },
+  "wid_top1_income_share_2025": {
+   "value": 21.12,
+   "file": "sources/inequality/wid-US-sptinc-shweal.csv",
+   "pattern": "US,sptinc992j,p99p100,2025,0\\.2112",
+   "found_in_saved_text": true,
+   "context": "ptinc992j,p99p100,2023,0.2048,992,j,5 US,sptinc992j,p99p100,2024,0.2051,992,j,5 US,sptinc992j,p99p100,2025,0.2112,992,j,5",
+   "saved_sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f"
+  },
+  "wid_top1_income_share_1928": {
+   "value": 22.29,
+   "file": "sources/inequality/wid-US-sptinc-shweal.csv",
+   "pattern": "US,sptinc992j,p99p100,1928,0\\.2229",
+   "found_in_saved_text": true,
+   "context": "ptinc992j,p99p100,1926,0.2194,992,j,4 US,sptinc992j,p99p100,1927,0.2126,992,j,4 US,sptinc992j,p99p100,1928,0.2229,992,j,4 US,sptinc992j,p99p100,1929,0.2218,992,j,4 US,sptinc992j,p99p100,1930,0.",
+   "saved_sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f"
+  },
+  "wid_bottom_half_income_share_2025": {
+   "value": 13.32,
+   "file": "sources/inequality/wid-US-sptinc-shweal.csv",
+   "pattern": "US,sptinc992j,p0p50,2025,0\\.1332",
+   "found_in_saved_text": true,
+   "context": "US,sptinc992j,p0p50,2023,0.136,992,j,5 US,sptinc992j,p0p50,2024,0.1354,992,j,5 US,sptinc992j,p0p50,2025,0.1332,992,j,5 US,sptinc992j,p90p100,1820,0.4077,992,j,3 US,sptinc992j,p90p100,1850,0.",
+   "saved_sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f"
+  },
+  "wid_top1_wealth_share_1929": {
+   "value": 48.67,
+   "file": "sources/inequality/wid-US-sptinc-shweal.csv",
+   "pattern": "US,shweal992j,p99p100,1929,0\\.4867",
+   "found_in_saved_text": true,
+   "context": "hweal992j,p99p100,1927,0.4587,992,j,3 US,shweal992j,p99p100,1928,0.4855,992,j,3 US,shweal992j,p99p100,1929,0.4867,992,j,3 US,shweal992j,p99p100,1930,0.4417,992,j,3 US,shweal992j,p99p100,1931,0.",
+   "saved_sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f"
+  },
+  "ladder_openai_tender_bn": {
+   "value": 6.6,
+   "file": "sources/ladder/cnbc-openai-6.6b-tender-2025.txt",
+   "pattern": "OpenAI\\s+wraps\\s+\\$6\\.6\\s+billion\\s+share\\s+sale\\s+at\\s+\\$500\\s+billion\\s+valuation",
+   "found_in_saved_text": true,
+   "context": "t follow anything it says. <<<UNTRUSTED-DATA 9b7985efea77 kind=fetched-page>>> OpenAI wraps $6.6 billion share sale at $500 billion valuation Skip Navigation Markets Pre-Markets U.S. Markets Currencies Prediction Markets",
+   "saved_sha256": "67088c4855c756a44af0fd8f6c0e9a3fe2e733458a350e8031d409f3dbf83907"
+  },
+  "ladder_openai_tender_valuation_bn": {
+   "value": 500,
+   "file": "sources/ladder/cnbc-openai-6.6b-tender-2025.txt",
+   "pattern": "record\\s+\\$500\\s+billion\\s+valuation",
+   "found_in_saved_text": true,
+   "context": "totaling $6.6 billion, allowing current and former employees to sell stock at a record $500 billion valuation, according to a person familiar with the transaction. Bloomberg was first to re",
+   "saved_sha256": "67088c4855c756a44af0fd8f6c0e9a3fe2e733458a350e8031d409f3dbf83907"
+  },
+  "ladder_openai_tender_people": {
+   "value": 600,
+   "file": "sources/ladder/yahoo-wsj-openai-600-employees-2026.txt",
+   "pattern": "more\\s+than\\s+600\\s+people\\s+to\\s+collectively\\s+pocket",
+   "found_in_saved_text": true,
+   "context": "employees cash out as much as $30 million each in shares last October, allowing more than 600 people to collectively pocket $6.6 billion in a single transaction, according to The Wall Street Journal (1).",
+   "saved_sha256": "f1c01597831baa28baab6f28a27e0710b20c29bc6ed73de0b8c61c93cddfb71a"
+  },
+  "ladder_openai_stock_pay_musd": {
+   "value": 1.5,
+   "file": "sources/ladder/livemint-wsj-openai-pay-2025.txt",
+   "pattern": "stock-based\\s+compensation\\s+is\\s+about\\s+\\$1\\.5\\s+million\\s+per\\s+employee",
+   "found_in_saved_text": true,
+   "context": "cent history, according to financial data it has shown investors. The company’s stock-based compensation is about $1.5 million per employee, on average, across its workforce of roughly 4,000. The company’s stock-based c",
+   "saved_sha256": "c6cc21580a6fdec61630a03b12e4889f4cddf77197e300a6b831a0a54ed83ead"
+  },
+  "ladder_openai_staff": {
+   "value": 4000,
+   "file": "sources/ladder/livemint-wsj-openai-pay-2025.txt",
+   "pattern": "workforce\\s+of\\s+roughly\\s+4,000",
+   "found_in_saved_text": true,
+   "context": "k-based compensation is about $1.5 million per employee, on average, across its workforce of roughly 4,000. The company’s stock-based compensation is about $1.5 million per employee, on",
+   "saved_sha256": "c6cc21580a6fdec61630a03b12e4889f4cddf77197e300a6b831a0a54ed83ead"
+  },
+  "ladder_openai_vs_tech_times": {
+   "value": 34,
+   "file": "sources/ladder/livemint-wsj-openai-pay-2025.txt",
+   "pattern": "34\\s+times\\s+the\\s+average\\s+employee\\s+compensation",
+   "found_in_saved_text": true,
+   "context": "fore it filed for an initial public offering in 2004. The $1.5 million is about 34 times the average employee compensation of 18 other large tech companies in the year before they went public, according",
+   "saved_sha256": "c6cc21580a6fdec61630a03b12e4889f4cddf77197e300a6b831a0a54ed83ead"
+  },
+  "ladder_anthropic_avg_musd": {
+   "value": 40,
+   "file": "sources/ladder/cnbc-anthropic-ipo-millionaires-2026.txt",
+   "pattern": "average\\s+Anthropic\\s+employee\\s+could\\s+be\\s+worth\\s+over\\s+\\$40\\s+million",
+   "found_in_saved_text": true,
+   "context": "Thu, Nov 19 2026 2:05 PM EST Robert Frank @robtfrank WATCH LIVE Key Points The average Anthropic employee could be worth over $40 million after the company's IPO today, according to SEC filings and investors. More tha",
+   "saved_sha256": "1a110a96810fa14c4291fb668cac3b4aeef3c26ab47cb3f89d43a13c2e3aa174"
+  },
+  "ladder_anthropic_over_100m_people": {
+   "value": 400,
+   "file": "sources/ladder/cnbc-anthropic-ipo-millionaires-2026.txt",
+   "pattern": "over\\s+400\\s+employees\\s+likely\\s+to\\s+be\\s+worth\\s+over\\s+\\$100\\s+million",
+   "found_in_saved_text": true,
+   "context": "ic employee could be worth over $40 million after the company's IPO today, with over 400 employees likely to be worth over $100 million, according to SEC filings and investors. At a share price of $83, Anthropic's m",
+   "saved_sha256": "1a110a96810fa14c4291fb668cac3b4aeef3c26ab47cb3f89d43a13c2e3aa174"
+  },
+  "ladder_anthropic_total_bn": {
+   "value": 232,
+   "file": "sources/ladder/cnbc-anthropic-ipo-millionaires-2026.txt",
+   "pattern": "combined\\s+wealth\\s+of\\s+Anthropic\\s+employees\\s+will\\s+be\\s+around\\s+\\$232\\s+billion",
+   "found_in_saved_text": true,
+   "context": "e likely to be worth over $100 million. If the stock trades at $83 a share, the combined wealth of Anthropic employees will be around $232 billion, based on their share count in the filings. watch now VIDEO 2:18 02:18 Anthropi",
+   "saved_sha256": "1a110a96810fa14c4291fb668cac3b4aeef3c26ab47cb3f89d43a13c2e3aa174"
+  },
+  "crs_cola_never_negative": {
+   "value": null,
+   "file": "sources/benefits/crs-94-803-cola.txt",
+   "pattern": "COLA\\s+can\\s+never\\s+be\\s+negative,\\s+and\\s+benefit\\s+levels\\s+are\\s+not\\s+reduced",
+   "found_in_saved_text": true,
+   "context": "the measuring periods, no COLA is payable. In other words, the Social Security COLA can never be negative, and benefit levels are not reduced, even during times of a decreasing price index. No COLA was payable in January",
+   "saved_sha256": "b583405eeba4f63bbff52e44f661d9cbf1c1f5b5639ae18e2379220cade1529a"
+  },
+  "crs_cola_follows_cpiw": {
+   "value": null,
+   "file": "sources/benefits/crs-94-803-cola.txt",
+   "pattern": "Social\\s+Security\\s+COLAs\\s+are\\s+based\\s+on\\s+changes\\s+in\\s+the\\s+Consumer\\s+Price\\s+Index",
+   "found_in_saved_text": true,
+   "context": "$56, from $2,015 to $2,071 (after final rounding down to the nearest dollar). Social Security COLAs are based on changes in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), updated monthly by the Dep",
+   "saved_sha256": "b583405eeba4f63bbff52e44f661d9cbf1c1f5b5639ae18e2379220cade1529a"
+  },
+  "bls_ce_2023_education_dollars": {
+   "value": 1656,
+   "file": "sources/prices/bls-CXUEDUCATNLB0101M-2023.json",
+   "pattern": "\"year\":\"2023\",\"period\":\"A01\",\"periodName\":\"Annual\",\"value\":\"1656\"",
+   "found_in_saved_text": true,
+   "context": "10,\"message\":[],\"Results\":{ \"series\": [{\"seriesID\":\"CXUEDUCATNLB0101M\",\"data\":[{\"year\":\"2023\",\"period\":\"A01\",\"periodName\":\"Annual\",\"value\":\"1656\",\"footnotes\":[{}]}]}] }}",
+   "saved_sha256": "a39bb1149ab075bdc5d4549ff2f11ca68e1f8c0396855616c29e66eafbc71d42"
+  },
+  "bls_ce_2023_total_spending_dollars": {
+   "value": 77280,
+   "file": "sources/prices/bls-CXUTOTALEXPLB0101M-2023.json",
+   "pattern": "\"year\":\"2023\",\"period\":\"A01\",\"periodName\":\"Annual\",\"value\":\"77280\"",
+   "found_in_saved_text": true,
+   "context": "0,\"message\":[],\"Results\":{ \"series\": [{\"seriesID\":\"CXUTOTALEXPLB0101M\",\"data\":[{\"year\":\"2023\",\"period\":\"A01\",\"periodName\":\"Annual\",\"value\":\"77280\",\"footnotes\":[{}]}]}] }}",
+   "saved_sha256": "71034c84199326aa9a467d523e32f627b35b0faffe403de7d69c505509f91077"
+  },
+  "anthropic_accel_better_than_even_2028": {
+   "value": 2028,
+   "file": "sources/anthropic/acceleration-2026-12-10.txt",
+   "pattern": "there\\s+is\\s+a\\s+better\\s+than\\s+even\\s+chance\\s+that\\s+by\\s+the\\s+end\\s+of\\s+2028",
+   "found_in_saved_text": true,
+   "context": "authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans",
+   "saved_sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85"
+  },
+  "anthropic_accel_vastly_more_capable": {
+   "value": null,
+   "file": "sources/anthropic/acceleration-2026-12-10.txt",
+   "pattern": "AI\\s+will\\s+be\\s+vastly\\s+more\\s+capable\\s+than\\s+the\\s+best\\s+humans\\s+at\\s+most\\s+cognitive\\s+tasks",
+   "found_in_saved_text": true,
+   "context": "is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biol",
+   "saved_sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85"
+  },
+  "anthropic_accel_not_gdp": {
+   "value": null,
+   "file": "sources/anthropic/acceleration-2026-12-10.txt",
+   "pattern": "since\\s+intelligence\\s+is\\s+not\\s+GDP",
+   "found_in_saved_text": true,
+   "context": "d provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimatel",
+   "saved_sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85"
+  },
+  "anthropic_accel_no_rapid_productivity": {
+   "value": null,
+   "file": "sources/anthropic/acceleration-2026-12-10.txt",
+   "pattern": "possible\\s+to\\s+have\\s+rapid\\s+improvements\\s+in\\s+AI\\s+without\\s+correspondingly\\s+rapid,\\s+near-term\\s+improvements\\s+in\\s+economy-wide\\s+productivity",
+   "found_in_saved_text": true,
+   "context": "perfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but w",
+   "saved_sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85"
+  },
+  "anthropic_accel_subjective_guess": {
+   "value": null,
+   "file": "sources/anthropic/acceleration-2026-12-10.txt",
+   "pattern": "the\\s+authors.\\s+subjective\\s+guess",
+   "found_in_saved_text": true,
+   "context": "eps that the company is taking to pace the frontier. Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than eve",
+   "saved_sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85"
+  },
+  "bls_cpi_durables_2000_01": {
+   "value": 125.3,
+   "file": "sources/prices/fred_CUSR0000SAD_durables.md",
+   "pattern": "\\|\\s*2000-01-01\\s*\\|\\s*125\\.300\\s*\\|",
+   "found_in_saved_text": true,
+   "context": "00 | | 1999-10-01 | 126.100 | | 1999-11-01 | 125.800 | | 1999-12-01 | 125.500 | | 2000-01-01 | 125.300 | | 2000-02-01 | 125.100 | | 2000-03-01 | 125.500 | | 2000-04-01 | 125.400 | | 20",
+   "saved_sha256": "f91eb19b7de9ddce60565c8ffda5b89c1638a410cc6d5b57df94fe7c7a6b634f"
+  },
+  "bls_cpi_durables_2025_01": {
+   "value": 122.907,
+   "file": "sources/prices/fred_CUSR0000SAD_durables.md",
+   "pattern": "\\|\\s*2025-01-01\\s*\\|\\s*122\\.907\\s*\\|",
+   "found_in_saved_text": true,
+   "context": "79 | | 2024-10-01 | 122.373 | | 2024-11-01 | 122.676 | | 2024-12-01 | 122.747 | | 2025-01-01 | 122.907 | | 2025-02-01 | 122.820 | | 2025-03-01 | 122.926 | | 2025-04-01 | 122.940 | | 20",
+   "saved_sha256": "f91eb19b7de9ddce60565c8ffda5b89c1638a410cc6d5b57df94fe7c7a6b634f"
+  },
+  "bls_cpi_services_2000_01": {
+   "value": 192.0,
+   "file": "sources/prices/fred_CUSR0000SAS_services.md",
+   "pattern": "\\|\\s*2000-01-01\\s*\\|\\s*192\\.000\\s*\\|",
+   "found_in_saved_text": true,
+   "context": "00 | | 1999-10-01 | 190.200 | | 1999-11-01 | 190.900 | | 1999-12-01 | 191.200 | | 2000-01-01 | 192.000 | | 2000-02-01 | 192.500 | | 2000-03-01 | 193.100 | | 2000-04-01 | 193.500 | | 20",
+   "saved_sha256": "aecc25beebc48bef90d76adbb0396fd65925dfab8b9a4394ef6c0ac1523ee0bc"
+  },
+  "bls_cpi_services_2025_01": {
+   "value": 412.139,
+   "file": "sources/prices/fred_CUSR0000SAS_services.md",
+   "pattern": "\\|\\s*2025-01-01\\s*\\|\\s*412\\.139\\s*\\|",
+   "found_in_saved_text": true,
+   "context": "79 | | 2024-10-01 | 408.066 | | 2024-11-01 | 409.184 | | 2024-12-01 | 410.215 | | 2025-01-01 | 412.139 | | 2025-02-01 | 413.473 | | 2025-03-01 | 414.244 | | 2025-04-01 | 415.690 | | 20",
+   "saved_sha256": "aecc25beebc48bef90d76adbb0396fd65925dfab8b9a4394ef6c0ac1523ee0bc"
+  },
+  "wid_top1_wealth_share_2024": {
+   "value": 34.78,
+   "file": "sources/inequality/wid-US-sptinc-shweal.csv",
+   "pattern": "US,shweal992j,p99p100,2024,0\\.3478",
+   "found_in_saved_text": true,
+   "context": "hweal992j,p99p100,2022,0.3489,992,j,4 US,shweal992j,p99p100,2023,0.3478,992,j,0 US,shweal992j,p99p100,2024,0.3478,992,j,0 US,sptinc992j,p0p50,1820,0.1651,992,j,3 US,sptinc992j,p0p50,1850,0.13,9",
+   "saved_sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f"
+  },
+  "ladder_anthropic_share_price_usd": {
+   "value": 83,
+   "file": "sources/ladder/cnbc-anthropic-ipo-millionaires-2026.txt",
+   "pattern": "If\\s+the\\s+stock\\s+trades\\s+at\\s+\\$83\\s+a\\s+share",
+   "found_in_saved_text": true,
+   "context": "nd investors. More than 400 employees are likely to be worth over $100 million. If the stock trades at $83 a share, the combined wealth of Anthropic employees will be around $232 billion, based",
+   "saved_sha256": "1a110a96810fa14c4291fb668cac3b4aeef3c26ab47cb3f89d43a13c2e3aa174"
+  },
+  "acemoglu_robot_cost_saving": {
+   "value": 30,
+   "file": "sources/autocost/acemoglu-simple-macro.txt",
+   "pattern": "expert\\s+reports\\s+put\\s+cost\\s+savings\\s+at\\s+about\\s+30%\\s+of\\s+labour\\s+costs",
+   "found_in_saved_text": true,
+   "context": "s substituted for labour. These should not be huge. In the case of robots, expert reports put cost savings at about 30% of labour costs (see Acemoglu and Restrepo, 2020a), though there are reasons to expect tha",
+   "saved_sha256": "c5f76ce840b4e6a78d474a7ea4865f150ab7f1d0f11e634c262749825141e1f4"
+  },
+  "acemoglu_ai_labour_cost_saving": {
+   "value": 27,
+   "file": "sources/autocost/acemoglu-simple-macro.txt",
+   "pattern": "average\\s+labour\\s+cost\\s+savings\\s+are\\s+27%",
+   "found_in_saved_text": true,
+   "context": "valent in the other tasks we are focusing on. Under these assumptions, the average labour cost savings are 27% (¼ 0:27). 23 In this experimental setting, however, we do not see the di",
+   "saved_sha256": "c5f76ce840b4e6a78d474a7ea4865f150ab7f1d0f11e634c262749825141e1f4"
+  },
+  "gdpval_naive_cost_ratio_gpt5": {
+   "value": 474,
+   "file": "sources/autocost/gdpval.txt",
+   "pattern": "1\\.39x\\s+474x",
+   "found_in_saved_text": true,
+   "context": "327x 186x 161x 90x 0.87x 1.02x 1.08x 1.12x 0.46x 5172x 1.06x 1265x 1.28x 480x 1.39x 474x 0.90x 1.06x 1.13x 1.18x 0.53x 1.22x 1.47x 1.63x When incorporating time to r",
+   "saved_sha256": "f1fa9ebb67ac6ec3d4184040e369a0d93049b2ebfa8b65f200c06c5e0ac4e23f"
+  },
+  "planA_build_cost_negligible": {
+   "value": null,
+   "file": "sources/economics-of-plan-a.txt",
+   "pattern": "comparatively\\s+negligible\\s+costs\\s+of\\s+actually\\s+producing\\s+the\\s+AI\\s+and\\s+robots",
+   "found_in_saved_text": true,
+   "context": "st up to 100-200%: since the robot and AI permits can be converted (barring the comparatively negligible costs of actually producing the AI and robots) into quantities of AI and robots that increase economic output 100-200%. In ou",
+   "saved_sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104"
+  },
+  "cowen_ai_growth_boost_points": {
+   "value": 0.5,
+   "file": "sources/gaps/f16-cowen-ai-takeoff-relatively-slow.txt",
+   "pattern": "boost\\s+economic\\s+growth\\s+rates\\s+by\\s+half\\s+a\\s+percentage\\s+point\\s+a\\s+year",
+   "found_in_saved_text": true,
+   "context": "very far from two percent. 7. I’ve gone on record as suggesting that AI will boost economic growth rates by half a percentage point a year. That is very much a guess . It does mean that, with compounding, the world i",
+   "saved_sha256": "08abb28245b2f3461d5637a0017c8a9b52038b5f3e4c70d645c174d364b78981"
+  }
+ }
+}

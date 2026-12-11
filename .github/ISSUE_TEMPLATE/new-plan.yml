@@ -1,0 +1,44 @@
+name: Propose a plan we missed
+description: A published plan for incomes in an AI transition that the review did not test.
+title: "[New plan] "
+labels: ["new-plan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We test plans that someone has put their name to in public and that give enough detail to model. Numbers matter most: rates, amounts, who pays, who receives and when.
+  - type: input
+    id: proposer
+    attributes:
+      label: Proposer
+      description: Person or organization that published the plan.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it was published, and when
+      placeholder: e.g. bill number, paper, essay; month and year
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does, in numbers
+      description: What is taxed or collected and at what rate; what is paid, to whom, how much and from when; any triggers or phase-ins. Mark anything the plan leaves unspecified.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links, with page or section and a quote for each number above.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the review
+      description: Optional. How it differs from the plans already tested.
+    validations:
+      required: false

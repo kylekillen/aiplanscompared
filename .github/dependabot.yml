@@ -1,0 +1,9 @@
+version: 2
+updates:
+  # Keeps the pinned action SHAs in .github/workflows/ current.
+  # Python dependencies are pinned by hand in requirements.txt and changed only
+  # through a reviewed pull request, because a version change can move results.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

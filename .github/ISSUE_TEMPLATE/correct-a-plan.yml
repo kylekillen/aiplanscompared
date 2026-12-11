@@ -1,0 +1,64 @@
+name: Correct how a plan is described
+description: The site misstates what a published plan proposes.
+title: "[Plan correction] "
+labels: ["plan-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please quote the plan's own words. If you wrote the plan, say so; we will weigh that.
+  - type: input
+    id: plan
+    attributes:
+      label: Plan
+      description: Which plan, as named on the site.
+      placeholder: e.g. Altman's American Equity Fund
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page (and results.json key, if you have it)
+      placeholder: e.g. plans/altman.md, site/outcomes/altman/...
+    validations:
+      required: false
+  - type: textarea
+    id: site-says
+    attributes:
+      label: What the site says
+      description: Quote the sentence or figure on the site.
+    validations:
+      required: true
+  - type: textarea
+    id: plan-says
+    attributes:
+      label: What the plan says
+      description: What the plan actually proposes, in its own terms.
+    validations:
+      required: true
+  - type: input
+    id: source-link
+    attributes:
+      label: Source link
+      description: Link to the plan document. Add a page or section number if it is long.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: source-quote
+    attributes:
+      label: Quote from the source
+      description: The exact passage that supports your correction, with page or section.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: author
+    attributes:
+      label: Are you an author of this plan?
+      options:
+        - "No"
+        - "Yes"
+        - "I work with the authors"
+    validations:
+      required: true

@@ -1,0 +1,12 @@
+{
+ "_note": "Terms removed from the review at the owner's direction. They are stored as sha256 hashes so this list does not repeat them. Scheme (site/forbidden.py): lowercase the text, split it into word tokens with re.findall(r\"[a-z]+\"), and flag any single token whose sha256 hex digest is in 'tokens' and any adjacent pair of tokens joined by one space ('a b') whose digest is in 'pairs'. verify_site_data.py runs this on the content, site-data.json, every text file in site/build and the technical write-up and changelog; the repository's tests run it on every tracked file.",
+ "tokens": [
+  "52b21d0fdbb7b0ac6f6c2809434369052ff86b3ca4905dcd721ca1fe60a570a3",
+  "72cf4dcb82e67b0f575aff315f51441344eefd8757957b9ca23087e149a5960d",
+  "bb44bf07cf9a2db0554bba63a03d822c927deae77df101874496df5a6a3e896d"
+ ],
+ "pairs": [
+  "57956bcd3651fb8ba44d8de33de337addbdd32044242d9a01adc84282c6a5770",
+  "a3e373a73b934444d4593b79bd634b38ebef93d7f4ac525a52d80a6105ee116c"
+ ]
+}

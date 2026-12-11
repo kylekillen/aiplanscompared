@@ -1,0 +1,183 @@
+# Changelog
+
+Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
+
+## December 11, 2026: Corrections before launch: how the fund in Sanders' AI Sovereign Wealth Fund Act pays out, and five attributions
+
+Version 1.4.
+
+**What changed.** The Sanders page now says plainly how we run the bill's payout: Congress releases the bill's amount each year, but never more than the fund's shares earn that year, because the bill says no payout may require selling the shares. That limit is our reading, not the bill's words, and it was already in every figure; only the description was wrong. The page on how we tested now names Jacobs and Imas, not DeepMind, in the heading over their paper's recommendations, gives Tyler Cowen's half point a year, the growth our little-happens world adds for AI, as his own suggestion, with his caution that it is "very much a guess" and a link to the post, says what Casar's bill spends its tax on (a trust fund for grants that create jobs), and credits the shorter work week bill to Senator Sanders alone. The composite page and the home page no longer say that Growiec, Prettner and Szkróbka rank giving everyone a share of ownership above the tax-and-check design; their survey names both among the policies that keep working and notes that only ownership changes who owns capital. No figure moved.
+
+**Why.** A check of every claim we make about named people and bills, done before writing to the authors, found these.
+
+**Prompted by.** Our own pre-launch check.
+
+**Pages touched.** [the home page](index.md), [the Sanders bill](plans/sanders.md), [the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)](plans/composite.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
+## December 11, 2026: When jobs go and no boom comes, running the machines costs money
+
+Version 1.3.
+
+**What changed.** In the hard case where people lose their jobs early and the boom never comes, the last release gave every dollar the lost jobs earned to the companies that replaced the workers, as if the machines ran for free. Now part of it pays for computing, power and upkeep and goes to the firms that sell them, which we assume hire no one new, and to the owners of energy and land; only the rest is profit. We tried a cost from almost nothing to most of the wage. Because output stays the same, owners as a group get the same, so the change moves money between owners: plans that take a share of what AI companies earn, or tax land and energy, collect more in this case. The leading plans keep their order, and the composite design stays ahead of Altman's American Equity Fund for the adult in the middle. Only that case moved. In the main worlds the work machines take over is already paid to the owners of the machines, though what it costs to build and power them is not charged there; the technical write-up says so.
+
+**Why.** The owner of this site pointed out that lost wages are not pure profit: running machines costs money.
+
+**Prompted by.** The owner of this site.
+
+**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A (AI Futures Project)](plans/planA.md), [Plan G (Progress and Poverty)](plans/planG.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [Universal Basic Services (UCL Institute for Global Prosperity)](plans/ubs.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-ten-when-jobs-go-and-no-boom-comes).
+
+## December 11, 2026: When jobs go and no boom comes, the lost wages go to the companies that replaced the workers
+
+Version 1.2.
+
+**What changed.** In the hard case where people lose their jobs early and the boom never comes, the model used to keep the wages of the world where little happens and share them out among the people still working, so the pay of each worker left rose to cover the lost jobs and the share of income paid as wages never fell. Now the people who lose their jobs take their wages with them and those still working earn what they would if little happened. We assume output stays the same, so what the lost jobs earned goes to the companies that replaced the workers, and through them to their owners; that is the version most favorable to owners and to plans paid out of what capital earns. Only that case moved. The worst year of the young worker who loses a first job and of the adult with no work or savings barely moves; the adult in the middle is worse off around the middle of the next decade under every plan, at least at the low end of the range, and better off by its end under every plan but the job guarantee; savers and the richest gain; public debt is higher under every plan. The composite design still protects people who lose their jobs about twice as well as Altman's fund in their worst year and stays ahead of it for the adult in the middle, by less than before. What we got wrong and the technical write-up have the details, including what changes if the saving goes to AI companies instead.
+
+**Why.** Our own referee found it while testing a plan that an AI model drew up: in that case a tax tied to the share of income paid as wages could never be triggered, because the model held that share fixed.
+
+**Prompted by.** Hostile referees: AI agents directed by the owner of this site, each told to break the work.
+
+**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Citizens' Equity](plans/citizens-equity.md), [the Public Wealth Fund](plans/wealth-fund.md), [OpenAI's equity proposal](plans/openai-gift.md), [Plan A](plans/planA.md), [Plan G](plans/planG.md), [the triggered tiers](plans/tiers.md), [universal basic services](plans/ubs.md), [Bastani's program](plans/falc.md), [the negative income tax](plans/nit.md), [the job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-ten-when-jobs-go-and-no-boom-comes).
+
+## December 11, 2026: Prices: benefits and floors that keep up, what the richest buy, cheaper machine-made goods, and whether degrees still pay
+
+Version 1.1.
+
+**What changed.** Two changes to every figure. Social Security, today's safety net and every fixed-dollar floor a plan sets now rise each year with the prices of goods, services and housing and are never cut, as Social Security is by law; before, the model held their dollar amounts fixed while housing got dearer, which made the retiree and the adult with no work or savings look worse off than they should. With no plan, an adult on the safety net now ends close to today's standard of living in most worlds, though well below it in the explosive world, where the things everyone competes for soar in price; the retiree is better off than today in the faster worlds. The top one percent and top tenth of a percent are now measured against the prices of what they buy, two fifths of it things whose price rises with everyone's income; their gains are much smaller than we showed, most of all in the explosive world. The page on how we tested also has new sections: what happens if goods and services get cheaper still than our main runs assume, and what the model can and cannot say about whether degrees keep their pay advantage and who pays for elite schooling. Cheaper goods lift nearly every household; the plan that comes out ahead for a household stays ahead except where two plans were nearly tied, and in most worlds plans that slow growth gain less. The same page now cites economists writing for Anthropic on how soon AI could surpass people at most mental work, with their own warning that intelligence is not GDP.
+
+**Why.** The owner of this site asked whether the model ignores the spending power that cheap machine-made goods bring, and who pays for expensive credentials when machines do most of the work. Checking that question turned up the two problems we fixed. A reader sent the Anthropic paper through the feedback form.
+
+**Prompted by.** The owner of this site; [Anthropic, Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities).
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
+## December 11, 2026: What if one task cannot easily stand in for another?
+
+Version 1.0.
+
+**What changed.** The page on how we tested has a new section that reruns every plan in the fast, very fast and explosive worlds with tasks that substitute poorly for one another, the same technology otherwise. Growth falls in the fast and explosive worlds, the explosive world still grows very fast, and wages there rise to about half of income. Machines then earn almost nothing, so the permits in Plan A raise almost nothing and that plan leaves every household about where no plan would; the cap stops costing almost any output, so the composite with a cap comes within a few percent of the composite design. The composite design stays at or near the top for the middle adult. The technical write-up has the full tables and explains why the machine share falls to almost zero. This entry changed no earlier figure; the model gained these outputs.
+
+**Why.** Matt Clancy argued that it now seems plausible tasks are harder to substitute for one another than economists expected, while saying lower values make explosive growth less likely without ruling it out. The worlds that end in 2040 use a higher value.
+
+**Prompted by.** [Matt Clancy, How easy is it to do x instead of y?](https://mattsclancy.substack.com/p/how-easy-is-it-to-do-x-instead-of).
+
+**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
+## December 8, 2026: Are you better off, and by how much, in today's dollars; why no plan moves anyone up
+
+Version 0.9.
+
+**What changed.** The home page now opens with a plain answer: for four households, what a year's income would feel like in today's dollars with no plan and under our choice, in each growth world, followed by one paragraph on why the composite is our choice, including where it does worse. A new section early on the home page sets out, plan by plan, that no plan gives anyone a way to move up through its payments, how unequal the country becomes under each plan against today and the Gilded Age, and the reporting on pay and shares at the AI companies. Every plan page has a new section on what the money would feel like and what it buys: goods and services, ordinary housing, and ranked things such as the house in the good school district. The switcher shows the same figures in dollars. The page on how we tested opens with the method. No earlier figure changed; the model gained these outputs.
+
+**Why.** Readers could not tell from the site whether people come out better off, or by how much, and the site never said plainly that every plan leaves people where they stand.
+
+**Prompted by.** The owner of this site.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [the composite design](plans/composite.md), this page.
+
+## December 8, 2026: The example households now own what real people like them own; new firms take over gradually
+
+Version 0.8.
+
+**What changed.** The professional who loses the job, the young worker and the retiree now hold the savings the Federal Reserve's latest survey of household finances finds for people of their age and income: for the professional, a net worth in the seven figures, mostly retirement accounts and a house. A home people live in counts as earning the rent it saves them, and that income moves with what land earns. Every wealth group's savings are split the same way, homes against everything else. In runs where new firms take over from today's owners, the shift now starts at nothing and grows as machines take on more of the work, and it reaches only what companies earn, not houses or land. Every figure on the site was re-run. The professional now keeps a real part of the old income with no plan, and ends above it in the very fast world; for this household Altman's fund is ahead of our composite in the two fastest worlds by the end, and the composite leaves them below no plan in the very fast world. The retiree no longer falls below today's income, and the richest group's gains in the world where little happens are far smaller. The home page, the page on how we tested, the technical write-up and what we got wrong say what changed.
+
+**Why.** A professional on that salary with no savings at all is not a typical person, and the assumption made that household look far worse off than it would be. The takeover by new firms had been applied in full from the first year, before anything in the economy had changed.
+
+**Prompted by.** The owner of this site.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), [for experts](for-experts.md), this page.
+
+## December 8, 2026: Universal basic compute described as an announcement; the count of plans taken from the list
+
+Version 0.7.
+
+**What changed.** The page on how we tested listed universal basic compute with a UNICEF prototype. What exists is an announcement: in August UNICEF Digital Inclusion, the Connect and Compute Foundation and Self Labs said they would work with governments to prototype national programs. The entry now says that, links the announcement, and says we found no sign of a launch. The home page said eleven plans had enough detail to test; the count is now taken from the list of plans the site tests, which gives twelve, so it cannot fall out of step again.
+
+**Why.** We had described a plan to build a prototype as if the prototype existed. The count on the home page was typed by hand and went stale when Plan G was added.
+
+**Prompted by.** Our own check of the sources and of the home page; The owner of this site.
+
+**Pages touched.** [how we tested](how-we-tested.md), [the home page](index.md), this page.
+
+## December 8, 2026: One current account on every page; the history moves here
+
+Version 0.6.
+
+**What changed.** Passages that told the story of our own revisions inside the main read were rewritten to state the current finding and method plainly, with every caveat and figure kept. The history now lives on this page. The listen audio's long sections were split into parts of a few minutes each, without re-recording. A version of the site for AI models and other software was added: a plain-text guide, a markdown copy of every page, and the data behind the tables as files.
+
+**Why.** A reader arriving cold should get the current finding, not a list of corrections; anyone who wants the history can read it here. Short audio parts lose less when a phone's connection drops.
+
+**Prompted by.** The owner of this site.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [for experts](for-experts.md), [feedback](feedback.md), [the composite design](plans/composite.md), [the composite with a cap](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [Plan G](plans/planG.md), this page.
+
+## December 7, 2026: A listen button on every page
+
+Version 0.5.
+
+**What changed.** Every page can be played aloud, section by section, in a synthetic voice, at speeds up to double, and the whole site can be played straight through in reading order.
+
+**Why.** Many readers listen rather than read, often on a phone.
+
+**Prompted by.** The owner of this site.
+
+**Pages touched.** [the home page](index.md).
+
+## December 7, 2026: The land figure corrected, and a tax on land and resource rents added to the design we would choose
+
+Version 0.4.
+
+**What changed.** Every tax in the model now reaches only the part of what land, energy and materials earn that published accounts measure. Before, taxes collected from the model's larger figure, which flattered Altman's fund and the composite design. The composite design now carries a tax on land and resource rents. With it, the composite design and Altman's fund are mixed in the very fast world by 2040; without it, Altman's fund stays ahead there. The pages used to give, as a reason to prefer the composite design, that it raised no question about taxing land directly; with its land part it raises that question too, and the reason was dropped. The figures before and after are on the page called what we got wrong.
+
+**Why.** Testing Plan G exposed the larger land figure. A land and resource tax run alone kept pace with both leading designs, and the owner of this site decided the composite design should carry one.
+
+**Prompted by.** [Jeremy L. Amadé Hill Edwards and Lars Doucet, Plan G: Avoiding Permanent Techno Feudalism](https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno).
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [for experts](for-experts.md), [the composite design](plans/composite.md), [the composite with a cap](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [Plan G](plans/planG.md), [what we got wrong](what-we-got-wrong.md).
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-eight-the-land-figure).
+
+## December 7, 2026: A fifth world, slow adoption, and one more plan tested
+
+Version 0.3.
+
+**What changed.** Added the slow adoption world, run to 2060; a run of its end state, in which wages survive; a second way jobs go, in which firms stop hiring instead of laying people off; and an eighth household, a 22-year-old who never gets a first job. Plan G became a tested plan. The economists' survey Clancy cites went onto the methods page as evidence on how likely each world is. What it showed: the wage bridge in the composite design does not reach a person who was never hired, and over a long horizon Altman's fund pulls ahead because it keeps growing.
+
+**Why.** Clancy gave evidence that firms adopt machines far more slowly than machines improve, which our two fastest worlds assume away. Plan G's authors proposed a plan with a stated mechanism, so it earned the same test as the others.
+
+**Prompted by.** [Matt Clancy, How fast can a rich country grow?](https://mattsclancy.substack.com/p/how-fast-can-a-rich-country-grow); [Jeremy L. Amadé Hill Edwards and Lars Doucet, Plan G: Avoiding Permanent Techno Feudalism](https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno).
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [Plan G](plans/planG.md), [Plan A](plans/planA.md), [the composite design](plans/composite.md), [what we got wrong](what-we-got-wrong.md).
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-seven-two-outside-pieces).
+
+## December 6, 2026: Changes after a review from outside
+
+Version 0.2.
+
+**What changed.** The labels that said the test had picked a winner now say "our choice", and the rule behind the choice is written down. Nothing is ranked on safety. Wording about named plans was checked against the saved sources and corrected on several plan pages. Today's safety net is no longer paid on top of a plan's payment for the adult with no assets, which lowered that adult's figures under every plan that pays a check.
+
+**Why.** An AI model from another company, OpenAI, was given the full text of the site and asked whether it was fit to send to the plans' authors. Its answer was no, not as it stood.
+
+**Prompted by.** An outside review by an AI model from OpenAI.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [for experts](for-experts.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [the Public Wealth Fund](plans/wealth-fund.md), [OpenAI's equity proposal](plans/openai-gift.md), [Citizens' Equity](plans/citizens-equity.md), [what we got wrong](what-we-got-wrong.md).
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-six-a-review-from-outside).
+
+## December 1, 2026: The first site, after five rounds of work
+
+Version 0.1.
+
+**What changed.** The first model of Plan A, the comparison of plans, the study of how much of each tax escapes, the search for proposals we had missed, and a hostile referee's pass over the site and a cold read of it. Every correction from those rounds, with what we said and what replaced it, is on the page called what we got wrong, including our earlier description of DeepMind's paper.
+
+**Why.** Each round was checked by a referee whose job was to break it.
+
+**Prompted by.** Hostile referees: AI agents directed by the owner of this site, each told to break the work.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [for experts](for-experts.md), [what we got wrong](what-we-got-wrong.md).
+
+The details, with the figures, are on [what we got wrong](what-we-got-wrong.md).

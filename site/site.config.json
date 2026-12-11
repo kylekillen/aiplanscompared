@@ -1,0 +1,104 @@
+{
+  "_note": "The ONE place for site-wide wording that is not decided yet: the site name, the byline, the feedback channel, the working name of the composite design, the labels on the plans, and the plan families. Edit here, then run: python3 site/build_content.py && python3 site/build_site.py. Avoid digits in these strings: the verifier treats any number outside a traced marker as an error.",
+  "site_name": "AI Transition Plans, Reviewed",
+  "site_name_is_placeholder": true,
+  "byline": "Byline to be decided",
+  "byline_is_placeholder": true,
+  "_site_url_note": "The site's public address, used for canonical links, the sitemap, llms.txt and the data files. Change it here if the site moves.",
+  "site_url": "https://aiplanscompared.killentime.org/",
+  "_composite_note": "Our choice is a composite this review assembled; nobody published it. Its name is a WORKING name and is the owner's to change. 'short' is used in running text everywhere, 'full' at first mention on each page, 'title' as a heading. Keep 'short' as the opening words of 'full' and 'title'. December round: the full name now says what the design is, with its tax on land and resource rents; still a placeholder for the owner.",
+  "composite": {
+    "short": "the composite design",
+    "full": "the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)",
+    "title": "The composite design: a tax on capital income, a tax on land and resource rents, an equal check, a wage bridge"
+  },
+  "composite_with_cap": {
+    "short": "the composite with a cap",
+    "full": "the composite with a cap (the composite design plus a limit on new AI chips and robots)",
+    "title": "The composite with a cap: the composite design plus a limit on new AI chips and robots"
+  },
+  "composite_name_is_placeholder": true,
+  "_slow_adoption_world_note": "Name of the fifth growth world, added in December from Matt Clancy's post. The owner ruled in December that it keeps this name. Used in the switcher, the tables and the running text.",
+  "slow_adoption_world": {
+    "short": "Slow adoption"
+  },
+  "slow_adoption_world_name_is_placeholder": false,
+  "feedback_channel": null,
+  "_feedback_url_note": "feedback_url: where corrections go, for llms.txt and the data files. Null until the channel exists; llms.txt then points at feedback_url_placeholder and says the channel is not open.",
+  "feedback_url": null,
+  "feedback_url_placeholder": "https://aiplanscompared.killentime.org/feedback.html",
+  "feedback_inline_text": "the feedback section",
+  "feedback_inline_note": " (the channel is not open yet)",
+  "_code_url_note": "code_url: the public repository. Placeholder until the repository is public; set code_url at launch. While it is null, the For-experts page links to code_url_placeholder and says the repository is not public yet.",
+  "code_url": "https://github.com/kylekillen/aiplanscompared",
+  "code_url_placeholder": "https://github.com/kylekillen/aiplanscompared",
+  "code_location_text": "the repository linked on the page for experts",
+  "language": "en",
+  "family_key_heading": "The color code",
+  "family_key_note": "Every plan belongs to one of six families. Each family keeps one color and one mark everywhere on this site.",
+  "_families_note": "One color and one glyph per family, used in chips, charts and the switcher. Every plan in site-data.json must sit in exactly one family. The order here is the order of the scoreboard.",
+  "families": {
+    "levy": {
+      "label": "Tax and check",
+      "what": "Tax what capital, land and natural resources earn and pay it out to every adult in equal checks.",
+      "plans": [
+        "pick"
+      ]
+    },
+    "stakes": {
+      "label": "Ownership stakes",
+      "what": "Give the public shares in companies, or in a fund that holds them.",
+      "plans": [
+        "altman",
+        "citizens_equity",
+        "sanders",
+        "wealth_fund",
+        "openai_gift"
+      ]
+    },
+    "cap": {
+      "label": "Permits under a cap",
+      "what": "Limit how many new AI chips and robots are built, and auction the right to build them.",
+      "plans": [
+        "safety_pick",
+        "planA",
+        "planG"
+      ]
+    },
+    "insure": {
+      "label": "Insurance and floors",
+      "what": "Pay out when jobs go or when an income falls below a set line.",
+      "plans": [
+        "tiers",
+        "nit",
+        "job_guarantee"
+      ]
+    },
+    "services": {
+      "label": "Free services",
+      "what": "Provide the basics free, in place of cash.",
+      "plans": [
+        "ubs",
+        "falc"
+      ]
+    },
+    "none": {
+      "label": "No plan",
+      "what": "Today's law, with nothing added.",
+      "plans": [
+        "none"
+      ]
+    }
+  },
+  "_tier_labels_note": "WORKING labels on each plan, the owner's to overrule. They say where this review put a plan; they are not medals from the test. Changed from 'Tested best' in the fix round after the outside review.",
+  "tier_labels": {
+    "winner": "Our choice",
+    "safety_pick": "Our choice with a cap added",
+    "runner_up": "Close alternative",
+    "also_ran": "Also tested",
+    "no_plan": "The baseline"
+  },
+  "tier_labels_are_placeholders": true,
+  "findings_heading": "Our choice, and what the test shows",
+  "cap_heading": "If you want a cap on AI"
+}

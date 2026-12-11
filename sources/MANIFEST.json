@@ -1,0 +1,2073 @@
+{
+ "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
+ "generated": "2026-12-11",
+ "counts": {
+  "sources": 70,
+  "sources_with_claims": 64,
+  "claims": 177,
+  "by_redistribution": {
+   "copyrighted-link-only": 45,
+   "open-license": 7,
+   "unclear-link-only": 1,
+   "public-domain-us-gov": 17
+  }
+ },
+ "sources": [
+  {
+   "id": "ai2040-plan-a",
+   "title": "AI 2040: Plan A (main text)",
+   "author": "AI Futures Project (T. Larsen, R. Dean, B. Halstead, E. Lifland, R. Greenblatt, D. Kokotajlo)",
+   "url": "https://ai-2040.com/",
+   "saved_file": "../planA.txt",
+   "sha256": "5a4c975d2d0bfbed8bf485524e6cb435b6b3e3852875af9c47e09d798f2895ab",
+   "bytes": 982052,
+   "original_file": "../planA.html",
+   "original_sha256": "19d7c6b8bc0ba2ef8a3c981b52f4d0373f0cbb74d8bcc93a978d901ea8be1923",
+   "retrieved": "2026-11-29",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Main scenario text. Saved as text one level above sources/ (the model reads sources/../planA.txt). The site is client-rendered; a plain fetch may return less text than the browser capture.",
+   "claims": [
+    {
+     "id": "planA_not_a_prediction",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "ai2040-economics-of-plan-a",
+   "title": "Economics of Plan A (supplement)",
+   "author": "R. Dean and T. Larsen, AI Futures Project",
+   "url": "https://ai-2040.com/supplements/economics-of-plan-a",
+   "saved_file": "economics-of-plan-a.txt",
+   "sha256": "8ac7945a92bfe446f4418efedac020c48bb5dc052feed2e0ab0e5a9e0c3b2104",
+   "bytes": 74753,
+   "original_file": "economics-of-plan-a.html",
+   "original_sha256": "4a8559cf6bd5ee750cce143e3eac71d68d7d47d4da8dc866d4f1a97ff153c0b4",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "planA_basket_rural_land",
+     "value": 15
+    },
+    {
+     "id": "planA_basket_urban_land",
+     "value": 15
+    },
+    {
+     "id": "planA_growth_2032_37",
+     "value": 90
+    },
+    {
+     "id": "planA_rough_land_share_from",
+     "value": 10
+    },
+    {
+     "id": "planA_rough_land_share_to",
+     "value": 50
+    },
+    {
+     "id": "planA_rough_model_not_endorsed",
+     "value": null
+    },
+    {
+     "id": "planA_build_cost_negligible",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "ai2040-comparing-possible-plans",
+   "title": "Comparing Possible Plans (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/comparing-possible-plans",
+   "saved_file": "comparing-possible-plans.txt",
+   "sha256": "f8df405007b0f68dfe4a5221c4359a55a343484e393d79c8617e6b68768e4760",
+   "bytes": 20336,
+   "original_file": "comparing-possible-plans.html",
+   "original_sha256": "7bba2f961fdb45ad4f3798ba6b0439343b71dc4941d3a2a7afa455dcb27cf428",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "authors_odds_avoid_takeover_planA",
+     "value": 72
+    },
+    {
+     "id": "authors_odds_avoid_takeover_planB",
+     "value": 50
+    },
+    {
+     "id": "authors_odds_avoid_takeover_planD",
+     "value": 25
+    },
+    {
+     "id": "authors_odds_conditional",
+     "value": null
+    },
+    {
+     "id": "authors_odds_one_author",
+     "value": null
+    },
+    {
+     "id": "authors_odds_planA_happens_high",
+     "value": 15
+    },
+    {
+     "id": "authors_odds_planA_happens_low",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "id": "igp-2017-ubs",
+   "title": "Social prosperity for the future: A proposal for Universal Basic Services",
+   "author": "UCL Institute for Global Prosperity (2017)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10080175/1/universal_basic_services_-_the_institute_for_global_prosperity_.pdf",
+   "saved_file": "gaps/igp2017_social_prosperity_ubs.txt",
+   "sha256": "b5909e40b5ec2577f7d4848b1d941fef15c8c4305fe5693cad92699d26e6037d",
+   "bytes": 112977,
+   "original_file": "gaps/igp2017_social_prosperity_ubs.pdf",
+   "original_sha256": "b3b7f8d484c052291ca100116d2844c5bb7f40da663fa492c6c9461699736bc8",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "open-license",
+   "license": "Creative Commons BY-NC-SA (stated on the report; version not given)",
+   "group": "Universal basic services and FALC",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "igp_allowance_from_pounds",
+     "value": 11500
+    },
+    {
+     "id": "igp_allowance_to_pounds",
+     "value": 4300
+    },
+    {
+     "id": "ubs_igp_share_of_gdp",
+     "value": 2.3
+    },
+    {
+     "id": "ubs_igp_total_bn_pounds",
+     "value": 42.16
+    }
+   ]
+  },
+  {
+   "id": "lse-case-report-129",
+   "title": "CASEreport 129: Annual Report 2019",
+   "author": "LSE Centre for Analysis of Social Exclusion (I. Gough et al.)",
+   "url": "https://sticerd.lse.ac.uk/dps/case/cr/casereport129.pdf",
+   "saved_file": "gaps/gough2020_case_report129.txt",
+   "sha256": "be965c8d1155bc23d4f0b648f72693e7f7fd996baff0d24df5a9f05f922351c7",
+   "bytes": 357859,
+   "original_file": "gaps/gough2020_case_report129.pdf",
+   "original_sha256": "09d7e3d1f153b4e220b6fefb9216647dc4fb5543e4416c0923be6b351e287323",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Universal basic services and FALC",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "ubs_coote_percy_share_of_gdp",
+     "value": 4.3
+    }
+   ]
+  },
+  {
+   "id": "coote-2020-prime-ubs",
+   "title": "Universal Basic Services: building our social infrastructure (background paper)",
+   "author": "A. Coote, PRIME Economics UBS Task Force (Nov 2020)",
+   "url": "https://www.primeeconomics.org/wp-content/uploads/2020/12/Background-Paper-Nov-20.pdf",
+   "saved_file": "gaps/coote2020_prime_background_paper.txt",
+   "sha256": "532ae10d10ea0d207289792b56c7221416fdf91348c997fec9539148ca5273bf",
+   "bytes": 10493,
+   "original_file": "gaps/coote2020_prime_background_paper.pdf",
+   "original_sha256": "ea0c8b02a2591ce1c4e6c154a8e9c15d67ef126d8eb40eab96b3aa58594bbb8a",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Universal basic services and FALC",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "ubs_coote_share_of_gdp_round",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "bastani-2019-falc",
+   "title": "Fully Automated Luxury Communism: A Manifesto",
+   "author": "A. Bastani (Verso, 2019)",
+   "url": "https://thetedkarchive.com/library/aaron-bastani-fully-automated-luxury-communism.pdf",
+   "saved_file": "gaps/bastani2019_falc_book.txt",
+   "sha256": "9f5842f860bb6f3fc9dd682eca674bf0f82346ae1f6f80aa5f520e28d102c2fd",
+   "bytes": 498194,
+   "original_file": "gaps/bastani2019_falc_book.pdf",
+   "original_sha256": "68bef9ace45aa3556d3b992a228bacc5038b2f3c445343df0eb214058d2619c3",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "book",
+   "redistribution": "copyrighted-link-only",
+   "group": "Universal basic services and FALC",
+   "fetch": "pdf",
+   "note": "A published book. The URL is the third-party online copy the text was checked against; the publisher's edition is the authoritative source.",
+   "claims": [
+    {
+     "id": "falc_services_count",
+     "value": 5
+    },
+    {
+     "id": "falc_ubi_budget_share_of_gdp",
+     "value": 6.5
+    }
+   ]
+  },
+  {
+   "id": "bastani-ted-transcript",
+   "title": "A Socialist Perspective on the Pursuit of Happiness (TED talk transcript)",
+   "author": "A. Bastani; transcript page on Rosetta",
+   "url": "https://rosetta.to/u/ted/a-socialist-perspective-on-the-pursuit-of-happiness-aaron-bastani-ted",
+   "saved_file": "gaps/bastani_ted_transcript_rosetta.txt",
+   "sha256": "457e8ca85e66a848a2f696a6186d2b38b71dcce02a0ac238b21b7a097525c0c9",
+   "bytes": 21843,
+   "original_file": "gaps/bastani_ted_transcript_rosetta.html",
+   "original_sha256": "8bf76681b4afd855ed091fb52edbd010706b9246739ef667cf90e846c73b9fac",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "transcript",
+   "redistribution": "unclear-link-only",
+   "group": "Universal basic services and FALC",
+   "fetch": "html",
+   "note": "Third-party transcript page of a TED talk; the page's own terms were not checked.",
+   "claims": [
+    {
+     "id": "falc_not_costed",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "bastani-2023-new-statesman",
+   "title": "The left should champion universal basic services, not UBI",
+   "author": "A. Bastani, New Statesman (June 2023)",
+   "url": "https://www.newstatesman.com/business/2023/06/left-should-champion-universal-basic-services-income",
+   "fetch_url": "https://web.archive.org/web/20260710210940/https://www.newstatesman.com/thestaggers/2023/06/left-should-champion-universal-basic-services-income",
+   "saved_file": "gaps/bastani2023_newstatesman_ubs.txt",
+   "sha256": "ffef61cd942178202d6872d1c7471cfe00a917bc607e09f720db3475da59ab00",
+   "bytes": 9698,
+   "original_file": "gaps/bastani2023_newstatesman_ubs.html",
+   "original_sha256": "357286f263a2cc6ac0e4f214e8bf39c202f21b32a23ac2a73533eefdb570750d",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news article",
+   "redistribution": "copyrighted-link-only",
+   "group": "Universal basic services and FALC",
+   "fetch": "html",
+   "note": "Fetched from the Wayback Machine snapshot the text was checked against.",
+   "claims": [
+    {
+     "id": "bastani_2023_services_bn_pounds",
+     "value": 170
+    }
+   ]
+  },
+  {
+   "id": "jacobs-imas-2026-ssrn",
+   "title": "Economic Policy for AGI (SSRN working paper, 45 pp.)",
+   "author": "J. Jacobs and A. Imas (Sept 2026)",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7470000",
+   "saved_file": "gaps/economic-policy-for-agi-ssrn.txt",
+   "sha256": "10dcc38535b2457247845aefb6525dfc5b3a125831b948becf9916c90b99c663",
+   "bytes": 146474,
+   "original_file": "gaps/economic-policy-for-agi-ssrn.pdf",
+   "original_sha256": "329f21d42fa4cceb999f91f1e765b1d8e1f801271bc4869858e87508f4f436b8",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Policy surveys and scoring (DeepMind / Jacobs and Imas)",
+   "fetch": "manual",
+   "note": "SSRN blocks scripted downloads (HTTP 403). Download the PDF by hand in a browser, save it as sources/gaps/economic-policy-for-agi-ssrn.pdf and run `pdftotext -layout` on it to sources/gaps/economic-policy-for-agi-ssrn.txt; then re-run fetch_sources.py --check-only. The checked copy is the 2026-10-04 SSRN file (sha256 of the PDF in original_sha256).",
+   "claims": [
+    {
+     "id": "deepmind_sequence_nit",
+     "value": null
+    },
+    {
+     "id": "deepmind_token_taxes_dominated",
+     "value": null
+    },
+    {
+     "id": "deepmind_ubi_net_approval_points",
+     "value": 7.4
+    },
+    {
+     "id": "deepmind_ubs_durability_mild",
+     "value": 73.0
+    },
+    {
+     "id": "deepmind_ubs_durability_moderate",
+     "value": 74.0
+    },
+    {
+     "id": "deepmind_ubs_durability_transformation",
+     "value": 78.0
+    },
+    {
+     "id": "deepmind_ubs_net_approval_points",
+     "value": 55.1
+    }
+   ]
+  },
+  {
+   "id": "jacobs-imas-2026-ssrn-abstract",
+   "title": "Economic Policy for AGI: SSRN abstract page (Wayback snapshot 2026-09-16)",
+   "author": "SSRN / J. Jacobs and A. Imas",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7470000",
+   "fetch_url": "https://web.archive.org/web/20260916175233/https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7470000",
+   "saved_file": "gaps/wb-ssrn-abstract-20260916175233.txt",
+   "sha256": "61cb716358c691bb9b9ddcfea03217faf3576242fb8999ab59828947dfe9d23e",
+   "bytes": 4669,
+   "original_file": "gaps/wb-ssrn-abstract-20260916175233.html",
+   "original_sha256": "c2b15dbd4e3803a25a76d998efbb578e5b4eca3d01ab75492c89532293cfa8d7",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "web page",
+   "redistribution": "copyrighted-link-only",
+   "group": "Policy surveys and scoring (DeepMind / Jacobs and Imas)",
+   "fetch": "html",
+   "note": "The model looks up gaps/wb-ssrn-abstract* and uses the first matching .txt.",
+   "claims": [
+    {
+     "id": "deepmind_pages",
+     "value": 45
+    }
+   ]
+  },
+  {
+   "id": "deepmind-2026-essay",
+   "title": "Economic Policy for AGI (essay)",
+   "author": "J. Jacobs and A. Imas, DeepMind Institute (16 Sept 2026)",
+   "url": "https://institute.deepmind.com/essays/economic-policy-for-agi",
+   "saved_file": "rivals/deepmind-essay.txt",
+   "sha256": "8e43df571ad1d9a56c49e52cbc20d012ff186e44009de5f753a2c67e6d87472c",
+   "bytes": 34828,
+   "original_file": "rivals/deepmind-essay.html",
+   "original_sha256": "110f64d28cec8518651115d781b9221f7b5e932dbe50390910b8be2950271df4",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Policy surveys and scoring (DeepMind / Jacobs and Imas)",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "deepmind_ubc_durability_transformation",
+     "value": 93.5
+    }
+   ]
+  },
+  {
+   "id": "hres-1554-job-guarantee",
+   "title": "H.Res. 1554 (119th Congress): Recognizing the duty of the Federal Government to create a Federal job guarantee",
+   "author": "Rep. A. Pressley; U.S. House of Representatives",
+   "url": "https://www.congress.gov/119/bills/hres1554/BILLS-119hres1554ih.htm",
+   "saved_file": "gaps/f01-hres1554-pressley-job-guarantee.txt",
+   "sha256": "916698fb62e40eee341fe4bf9ce1185e9ccf038192f75ee4f7ebf52cb8f80bba",
+   "bytes": 20788,
+   "original_file": "gaps/f01-hres1554-pressley-job-guarantee.html",
+   "original_sha256": "942e4b6e85ab08ec07b546c9f77c6374b7ce680d38ab26f3d7920610831ae10d",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "job_guarantee_anyone",
+     "value": null
+    },
+    {
+     "id": "job_guarantee_wage_adjusted",
+     "value": null
+    },
+    {
+     "id": "job_guarantee_wage_per_hour",
+     "value": 25
+    }
+   ]
+  },
+  {
+   "id": "tcherneva-2018-levy-wp902",
+   "title": "The Job Guarantee: Design, Jobs, and Implementation (Working Paper No. 902)",
+   "author": "P. Tcherneva, Levy Economics Institute (2018)",
+   "url": "https://www.levyinstitute.org/pubs/wp_902.pdf",
+   "saved_file": "gaps/f01-tcherneva-levy-wp902-2018.txt",
+   "sha256": "c5c3f0b0731c7faea828f6e4dcceae73b7dcb22eb785e6475a0dc6a581d84301",
+   "bytes": 137203,
+   "original_file": "gaps/f01-tcherneva-levy-wp902-2018.pdf",
+   "original_sha256": "f5ea70c1ca8136771cd02ac027069e16b6db228cd58bbd40a0744cbfce7160d4",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "tcherneva_cost_high",
+     "value": 2.4
+    },
+    {
+     "id": "tcherneva_cost_low",
+     "value": 1.3
+    },
+    {
+     "id": "tcherneva_wage_per_hour",
+     "value": 15
+    },
+    {
+     "id": "tcherneva_workers_high_m",
+     "value": 16
+    },
+    {
+     "id": "tcherneva_workers_low_m",
+     "value": 11
+    }
+   ]
+  },
+  {
+   "id": "s-5664-future-of-workers",
+   "title": "S. 5664 (119th Congress): bill to provide for the retraining and support of workers displaced by AI",
+   "author": "Sens. B. Schatz and C. Booker; U.S. Senate",
+   "url": "https://www.congress.gov/119/bills/s5664/BILLS-119s5664is.htm",
+   "saved_file": "gaps/f01-s5664-future-of-workers-act.txt",
+   "sha256": "135c0b7f43e7b1295154019676876cdfee3642624964c45cd217d36f7bb0eb54",
+   "bytes": 68091,
+   "original_file": "gaps/f01-s5664-future-of-workers-act.html",
+   "original_sha256": "9c2b4710490f8e4eab38e964f63e078626883c457a420a2ad03f1499b4dc6751",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "schatz_booker_top_rate",
+     "value": 8
+    },
+    {
+     "id": "schatz_booker_wage_topup",
+     "value": 75
+    }
+   ]
+  },
+  {
+   "id": "wyden-sowa-section-by-section",
+   "title": "Stability and Opportunity for Workers Act: section-by-section",
+   "author": "U.S. Senate Committee on Finance (Sen. R. Wyden)",
+   "url": "https://www.finance.senate.gov/wp-content/uploads/2026/10/102326_stability_and_opportunity_for_workers_act_section-by-section.pdf",
+   "saved_file": "gaps/f14-wyden-sowa-section-by-section.txt",
+   "sha256": "d3ab0456dd984d82cdf6fbf04d908bfa9f8b9372faa2ce2ec37c15a659da4039",
+   "bytes": 19225,
+   "original_file": "gaps/f14-wyden-sowa-section-by-section.pdf",
+   "original_sha256": "e4ac14ebb132a437f70f61e8a31036672ba0241c977386de528adbede1c79eb8",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill summary",
+   "redistribution": "public-domain-us-gov",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "pdf",
+   "note": "Work of a federal (Senate) office.",
+   "claims": [
+    {
+     "id": "wyden_ui_replacement",
+     "value": 75
+    }
+   ]
+  },
+  {
+   "id": "brookings-transition-insurance",
+   "title": "A detailed, affordable plan for transition insurance in the AI era",
+   "author": "R. Litan, Brookings Institution",
+   "url": "https://www.brookings.edu/articles/a-detailed-affordable-plan-for-transition-insurance-in-the-ai-era/",
+   "saved_file": "gaps/f06-brookings-transition-insurance.txt",
+   "sha256": "9c56fb204205c704d6d07c2cf510a586d9ec90fbdd4197dfced55413b84f2ab0",
+   "bytes": 53481,
+   "original_file": "gaps/f06-brookings-transition-insurance.html",
+   "original_sha256": "a28ddbfb90a6689415bb097d018682a299b6a5ddb499675bf37c95b37e80bd71",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "litan_cost_bn",
+     "value": 60
+    }
+   ]
+  },
+  {
+   "id": "s-5384-32-hour-workweek",
+   "title": "S. 5384 (119th Congress): Thirty-Two Hour Workweek Act",
+   "author": "Sen. B. Sanders; U.S. Senate",
+   "url": "https://www.congress.gov/119/bills/s5384/BILLS-119s5384is.htm",
+   "saved_file": "gaps/f11-s5384-thirty-two-hour-workweek-act.txt",
+   "sha256": "ca20fd058d4c2f577487f60ddf0fb166bdabd684505640718a64b1b0f3d0d8c4",
+   "bytes": 3887,
+   "original_file": "gaps/f11-s5384-thirty-two-hour-workweek-act.html",
+   "original_sha256": "2ea66e1b87d90dafd8b130fdb2bad73c1d1839f28a1240c4023333d7330d46cb",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "sanders_32_hours",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "anthropic-economic-policy-framework",
+   "title": "Anthropic's Economic Policy Framework (June 2026)",
+   "author": "Anthropic",
+   "url": "https://www.anthropic.com/policy-on-the-ai-exponential/epf",
+   "saved_file": "rivals/anthropic-epf.txt",
+   "sha256": "207616df9c37193fa533265b43d11e80441338b524e877325e8659c47a654356",
+   "bytes": 37507,
+   "original_file": "rivals/anthropic-epf.pdf",
+   "original_sha256": "b3b07d0f6e8743ba71eccd79903d984b8fe540c9e121ffd5d607098616202fb0",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Triggered insurance, wage support and job plans",
+   "fetch": "manual",
+   "note": "The saved copy is the PDF linked from this page; its direct file URL was not recorded. Download the PDF from the page, save as sources/rivals/anthropic-epf.pdf and run `pdftotext -layout` to sources/rivals/anthropic-epf.txt.",
+   "claims": [
+    {
+     "id": "anthropic_not_ready",
+     "value": null
+    },
+    {
+     "id": "anthropic_tier1_unemployment",
+     "value": 5
+    },
+    {
+     "id": "anthropic_tier2_unemployment",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "id": "hr-10044-ai-tax-work-protection",
+   "title": "H.R. 10044 (119th Congress): AI Tax and Work Protection Act",
+   "author": "Rep. G. Casar; U.S. House of Representatives (via govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm",
+   "saved_file": "rivals/casar-hr10044-bill.txt",
+   "sha256": "a3328b2512b76047091fb4d31142e82b95de9cb0a1242dbc688edbce2e56a425",
+   "bytes": 29099,
+   "original_file": "rivals/casar-hr10044-bill.html",
+   "original_sha256": "5a718a6f10f5b98f0e21075dd3d4a6745005d526ff3c87964592e58517bd0976",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Taxes on AI, compute and robots",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "casar_token_rate",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "kelly-s5518-section-by-section",
+   "title": "Make AI Work for Americans Act (S. 5518): section-by-section",
+   "author": "Office of Sen. M. Kelly",
+   "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/09/Make-AI-Work-For-Americans-Act-Section-by-Section.pdf",
+   "saved_file": "gaps/f03-kelly-s5518-section-by-section.txt",
+   "sha256": "41adcc44574694d29c116f60299c522ee4026e372675d7264ce13a6c7762273c",
+   "bytes": 23063,
+   "original_file": "gaps/f03-kelly-s5518-section-by-section.pdf",
+   "original_sha256": "8a195ba2870ea045ab6d8b401518e29c08aa85739fefd83e20d24067d8a2d0d0",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill summary",
+   "redistribution": "public-domain-us-gov",
+   "group": "Taxes on AI, compute and robots",
+   "fetch": "pdf",
+   "note": "Work of a federal (Senate) office.",
+   "claims": [
+    {
+     "id": "kelly_data_tax_dollars",
+     "value": 1.1
+    },
+    {
+     "id": "kelly_ui_replacement",
+     "value": 75
+    }
+   ]
+  },
+  {
+   "id": "nj-s4712-ai-compute-tax",
+   "title": "New Jersey Senate Bill No. 4712 (222nd Legislature): tax on AI computer processing",
+   "author": "New Jersey Legislature",
+   "url": "https://pub.njleg.gov/bills/2026/S5000/4712_I1.HTM",
+   "saved_file": "gaps/f03-nj-s4712-ai-compute-tax.txt",
+   "sha256": "5546f0eeee0616f149eb13738750361daf63c77d638f19ab0ad907f052276231",
+   "bytes": 26993,
+   "original_file": "gaps/f03-nj-s4712-ai-compute-tax.html",
+   "original_sha256": "27341fe6011490f410e114488a8a44fca681a49828e78c12a992ccd3592f1831",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Taxes on AI, compute and robots",
+   "fetch": "html",
+   "note": "State, not federal, legislation; legislative text is not copyrightable under the government edicts doctrine (Georgia v. Public.Resource.Org, 2020).",
+   "claims": [
+    {
+     "id": "nj_compute_tax_rate",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "id": "guerreiro-rebelo-teles-w23806",
+   "title": "Should Robots Be Taxed? (NBER Working Paper 23806)",
+   "author": "J. Guerreiro, S. Rebelo and P. Teles",
+   "url": "https://www.nber.org/system/files/working_papers/w23806/w23806.pdf",
+   "saved_file": "gaps/f03-guerreiro-rebelo-teles-w23806.txt",
+   "sha256": "96ca2aee7487529807a3cf08cb0bbb24a2aa04147fd4e25779b659f69b74c3c4",
+   "bytes": 237134,
+   "original_file": "gaps/f03-guerreiro-rebelo-teles-w23806.pdf",
+   "original_sha256": "b28b6528c7e22f36ff783013bb01babf56bb8fb4456e8050e6462d0896db8ca1",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Taxes on AI, compute and robots",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "grt_robot_tax_2018",
+     "value": 5.1
+    }
+   ]
+  },
+  {
+   "id": "garman-citizens-equity-exec-summary",
+   "title": "Citizens' Equity: A Democratic Response to AI-Driven Wealth Concentration (executive summary)",
+   "author": "Garman, citizensequity.org",
+   "url": "https://citizensequity.org/docs/CE-exec-summary.pdf",
+   "saved_file": "gaps/f09-garman-ce-exec-summary.txt",
+   "sha256": "29c18260c0fe913fef9caa183ebcc36c21bd2c4b590bb7d1cd14859a18c005e8",
+   "bytes": 16715,
+   "original_file": "gaps/f09-garman-ce-exec-summary.pdf",
+   "original_sha256": "909273b4ce8c9207290252094d6058dd5f3734dc66189b3ecada6e594b5e2c1e",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "report",
+   "redistribution": "open-license",
+   "license": "CC BY-NC-SA 4.0 (stated in the document)",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "citizens_equity_high_rate",
+     "value": 10
+    },
+    {
+     "id": "citizens_equity_low_rate",
+     "value": 6
+    },
+    {
+     "id": "citizens_equity_mid_rate",
+     "value": 8
+    },
+    {
+     "id": "citizens_equity_own_payout_high",
+     "value": 1556
+    },
+    {
+     "id": "citizens_equity_own_payout_low",
+     "value": 700
+    }
+   ]
+  },
+  {
+   "id": "garman-citizens-equity-article",
+   "title": "Citizens' Equity: Capital Democratization as a Policy Response to AI-Driven Labor Displacement (article, v3)",
+   "author": "Garman, citizensequity.org",
+   "url": "https://citizensequity.org/docs/CE-article-V3.pdf",
+   "saved_file": "gaps/f09-garman-ce-article-v3.txt",
+   "sha256": "cd0b0fd5809ffb9ffae53e0e244291573329deb5468550bfcf2790bc0e579008",
+   "bytes": 50909,
+   "original_file": "gaps/f09-garman-ce-article-v3.pdf",
+   "original_sha256": "5c6eca0eed614543e6af45f5ab9ec53c631324ea46b7351c0a3d170e9a61ed3a",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "note": "No license statement found in this document (the executive summary and monograph state CC BY-NC-SA 4.0).",
+   "claims": [
+    {
+     "id": "garman_non_transferable",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "garman-citizens-equity-monograph",
+   "title": "Citizens' Equity: A Plan to Manage the AI Revolution Better Than We Managed the Industrial Revolution (monograph)",
+   "author": "Garman, citizensequity.org",
+   "url": "https://citizensequity.org/docs/CE-monograph.pdf",
+   "saved_file": "gaps/f09-garman-ce-monograph.txt",
+   "sha256": "98e70763ca1c912c74203f64f9df82b1eb105e3fb0f51a611783f72ffd04b0a0",
+   "bytes": 246960,
+   "original_file": "gaps/f09-garman-ce-monograph.pdf",
+   "original_sha256": "d7e5223171ab7d99baed2e0ff7826ef7d9bf5c088ed6bef582fdd23ec103723d",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "report",
+   "redistribution": "open-license",
+   "license": "CC BY-NC-SA 4.0 (stated in the document)",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "garman_account_cannot_be_sold",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "mosaic-model",
+   "title": "When AI Takes Our Jobs, It Should Also Pay Our Wages. The MOSAIC Model: A Rule-Based Negative Income Tax Funded by the AI Dividend",
+   "author": "D. Schreiber and N. Shapira, MOSAIC AI Policy Institute (Jan 2026)",
+   "url": "https://shapiraniv.com/publications/mosaic-model.pdf",
+   "saved_file": "gaps/f02-mosaic-schreiber-shapira-model.txt",
+   "sha256": "df993cb98542998f74e19a9b4506468df282ef563620c35e2b449187e3be7514",
+   "bytes": 135116,
+   "original_file": "gaps/f02-mosaic-schreiber-shapira-model.pdf",
+   "original_sha256": "ff256536836086c7cb009095c39ad789ab42983d773ec484aae153f1639e80ad",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Cash dividends and basic income",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "mosaic_floor_shekels_month",
+     "value": 6750
+    },
+    {
+     "id": "mosaic_poverty_line_shekels_month",
+     "value": 3324
+    },
+    {
+     "id": "mosaic_taper",
+     "value": 50
+    }
+   ]
+  },
+  {
+   "id": "windfall-clause-2020",
+   "title": "The Windfall Clause: Distributing the Benefits of AI for the Common Good",
+   "author": "C. O'Keefe, P. Cihon, B. Garfinkel, C. Flynn, J. Leung, A. Dafoe; Centre for the Governance of AI (2020)",
+   "url": "https://cdn.governance.ai/Windfall-Clause-Report.pdf",
+   "saved_file": "gaps/f05-windfall-clause-report-2020.txt",
+   "sha256": "0829403e11a425b016797e4ba272859933ea364d982a86d8d12354630a111520",
+   "bytes": 306332,
+   "original_file": "gaps/f05-windfall-clause-report-2020.pdf",
+   "original_sha256": "b9f37c2d37612a47cefea6414693adcabf41055d3a7315fd0a98b755479b056d",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "windfall_clause_top_bracket",
+     "value": 50
+    }
+   ]
+  },
+  {
+   "id": "anthropic-public-benefit-fund",
+   "title": "Investing in the public benefit",
+   "author": "Anthropic (18 Oct 2026)",
+   "url": "https://www.anthropic.com/news/public-benefit-fund",
+   "saved_file": "gaps/f05-anthropic-public-benefit-fund-2026.txt",
+   "sha256": "1176103c2ba35ffc594935acf25ed45d7082e00cf6a813ae3155623d2cd761ca",
+   "bytes": 3650,
+   "original_file": "gaps/f05-anthropic-public-benefit-fund-2026.html",
+   "original_sha256": "fe199f30fdf93bc1b4e0eede1fc04cd5f4e38562216249acd70689b4d8ea12f4",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "anthropic_fund_initial_share",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "yang-freedom-dividend-faq",
+   "title": "The Freedom Dividend, Defined (FAQ)",
+   "author": "Yang2020 campaign",
+   "url": "https://2020.yang2020.com/what-is-freedom-dividend-faq/",
+   "saved_file": "gaps/f16-yang-freedom-dividend-faq.txt",
+   "sha256": "fbce3361887c8e2707a9151d0aa923e6817b7a6b27638c5550107362415bf61a",
+   "bytes": 29117,
+   "original_file": "gaps/f16-yang-freedom-dividend-faq.html",
+   "original_sha256": "8efafc80b9ae08a651fd9e40830c0838708596fdb9141ed13d6b4465974e4f58",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "web page",
+   "redistribution": "copyrighted-link-only",
+   "group": "Cash dividends and basic income",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "yang_dividend_per_month",
+     "value": 1000
+    },
+    {
+     "id": "yang_vat_rate",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "id": "musk-x-post-uhi",
+   "title": "Post on X: \"Universal HIGH INCOME via checks issued by the Federal government ...\"",
+   "author": "E. Musk",
+   "url": "https://x.com/elonmusk/status/2044990537145753894",
+   "saved_file": "gaps/f07-musk-x-post-uhi.txt",
+   "sha256": "df346bfc5dada1311e445b551365de43aa41f58094564187082c4a796fcfce49",
+   "bytes": 2132,
+   "original_file": "gaps/f07-musk-x-post-uhi.html",
+   "original_sha256": "eff84a24ebae294a63497fe11a404cb9aa1133206501249fef92d9f3d03938ff",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "social media post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Cash dividends and basic income",
+   "fetch": "html",
+   "note": "X serves an empty shell to scripts; open in a browser if the fetch finds nothing.",
+   "claims": [
+    {
+     "id": "musk_universal_high_income",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "byrne-national-ai-dividend-fund",
+   "title": "A Piece of the Machine",
+   "author": "L. Byrne MP, The Radical Centre (Substack)",
+   "url": "https://liambyrne.substack.com/p/a-piece-of-the-machine",
+   "saved_file": "gaps/f10-byrne-national-ai-dividend-fund.txt",
+   "sha256": "23ce6cc97215a66af595c22518d6db68fddaa5619e6b67f9073ca1e02fedc190",
+   "bytes": 19400,
+   "original_file": "gaps/f10-byrne-national-ai-dividend-fund.html",
+   "original_sha256": "7558f2325f2f56bb4032bcffb0bc3bb94745773cb8d8ef55db7560956bb9b38e",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Cash dividends and basic income",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "byrne_fund_bn_pounds",
+     "value": 100
+    }
+   ]
+  },
+  {
+   "id": "bores-ai-dividend",
+   "title": "The AI Dividend: Preparing America for the AI Economy (policy summary)",
+   "author": "A. Bores",
+   "url": "https://www.alexbores.nyc/files/Bores-Dividend_Policy.pdf",
+   "saved_file": "gaps/f08-bores-ai-dividend-policy.txt",
+   "sha256": "2651765728a216d30ab8e12117524a04ec747967b8127b5c0bad3230a9bb9721",
+   "bytes": 11088,
+   "original_file": "gaps/f08-bores-ai-dividend-policy.pdf",
+   "original_sha256": "5158c119c9eee8fe67c3219ff86f78d0f613c04f117fe68acf13337c61ea4cdb",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Cash dividends and basic income",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "bores_no_numbers_modest_tax",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "s-4825-ai-sovereign-wealth-fund",
+   "title": "S. 4825 (119th Congress): American A.I. Sovereign Wealth Fund Act",
+   "author": "Sen. B. Sanders; U.S. Senate (via govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4825is/html/BILLS-119s4825is.htm",
+   "saved_file": "rivals/sanders-s4825-bill.txt",
+   "sha256": "0979029cd6319c72d8fb94c502eb07773238a5cb289dfdc14c4f4978082e50b6",
+   "bytes": 37676,
+   "original_file": "rivals/sanders-s4825-bill.html",
+   "original_sha256": "76a8ce11fd23fefef831574c03f4a3fa7afa38d86aa9d21873eb49a9b871b40b",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "bill text",
+   "redistribution": "public-domain-us-gov",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "sanders_authorized_not_ordered",
+     "value": null
+    },
+    {
+     "id": "sanders_equity_share",
+     "value": 50
+    },
+    {
+     "id": "sanders_payout_rule",
+     "value": 5
+    },
+    {
+     "id": "sanders_revenue_threshold_musd",
+     "value": 200
+    }
+   ]
+  },
+  {
+   "id": "sanders-ai-swf-summary",
+   "title": "American A.I. Sovereign Wealth Fund Act: summary",
+   "author": "Office of Sen. B. Sanders",
+   "url": "https://www.sanders.senate.gov/wp-content/uploads/AmericanAISovereignWealthFundActSummary.pdf",
+   "saved_file": "rivals/sanders-summary.txt",
+   "sha256": "5fcc9ff6a33ce4c8859a20d236a3af37d259459503ff367d69a819d5865726c4",
+   "bytes": 9180,
+   "original_file": "rivals/sanders-summary.pdf",
+   "original_sha256": "55652359bf9e8aec2196b1747f9eaed3d13404fb12b74e954fa49642a061d60b",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "bill summary",
+   "redistribution": "public-domain-us-gov",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "note": "Work of a federal (Senate) office. Linked from the senator's 18 June 2026 press release.",
+   "claims": [
+    {
+     "id": "sanders_own_fund_trillion",
+     "value": 7
+    },
+    {
+     "id": "sanders_own_payment",
+     "value": 1000
+    }
+   ]
+  },
+  {
+   "id": "altman-moores-law",
+   "title": "Moore's Law for Everything",
+   "author": "S. Altman (16 March 2021)",
+   "url": "https://moores.samaltman.com/",
+   "saved_file": "rivals/altman-moores-law.txt",
+   "sha256": "d289248da4295125200f4591921ea0c1d760855e67f74737511f05dedffb49af",
+   "bytes": 17683,
+   "original_file": "rivals/altman-moores-law.html",
+   "original_sha256": "5f62a35e880b19a32164ee10ec658e8167047b2c6a7fee218cfa45c13e243cd9",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "altman_above_a_valuation",
+     "value": null
+    },
+    {
+     "id": "altman_citizens_over_18",
+     "value": 18
+    },
+    {
+     "id": "altman_own_payment",
+     "value": 13500
+    },
+    {
+     "id": "altman_phase_in_gdp",
+     "value": 50
+    },
+    {
+     "id": "altman_rate",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "id": "cnbc-openai-5pct",
+   "title": "OpenAI proposes U.S. government own 5% stake to address political blowback",
+   "author": "CNBC (2 July 2026)",
+   "url": "https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html",
+   "saved_file": "rivals/cnbc-openai-5pct.txt",
+   "sha256": "246b4b41c59292e527a77ad58397f00a7a3e6197b85acffc8290082a8d68761c",
+   "bytes": 6850,
+   "original_file": "rivals/cnbc-openai-5pct.html",
+   "original_sha256": "4b75ded6f4f2729b6623d902a327c282f9df23890487fd33de8e68e924132e5d",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news article",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "openai_offer_not_agreed",
+     "value": null
+    },
+    {
+     "id": "openai_offer_share",
+     "value": 5
+    },
+    {
+     "id": "openai_offer_value_bn",
+     "value": 42.6
+    }
+   ]
+  },
+  {
+   "id": "growiec-prettner-szkrobka-2026",
+   "title": "Redistributive Policies for the Times of Transformative AI (arXiv 2609.14750)",
+   "author": "J. Growiec, K. Prettner and M. Szkróbka",
+   "url": "https://arxiv.org/abs/2609.14750",
+   "fetch_url": "https://arxiv.org/html/2609.14750",
+   "saved_file": "rivals/growiec-2609.14750.txt",
+   "sha256": "130ffd8323ef99c94c47804f08c63ddfe6d2d9f4e14e3ca67766f7bd5d0385e4",
+   "bytes": 87067,
+   "original_file": "rivals/growiec-2609.14750.html",
+   "original_sha256": "55984003004fdf92aa585321e5805823d997761a05e8cc97050ada859a534ae6",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "open-license",
+   "license": "CC BY 4.0 (arXiv record)",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "html",
+   "note": "Saved from arXiv's HTML rendering of v1. If the HTML URL fails, use the abstract page's 'HTML' link.",
+   "claims": [
+    {
+     "id": "growiec_instrument",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "korinek-lockwood-w34873",
+   "title": "Public Finance in the Age of AI: A Primer (NBER Working Paper 34873)",
+   "author": "A. Korinek and L. Lockwood (Feb 2026)",
+   "url": "https://www.nber.org/papers/w34873",
+   "fetch_url": "https://www.nber.org/system/files/working_papers/w34873/w34873.pdf",
+   "saved_file": "rivals/korinek-lockwood-w34873.txt",
+   "sha256": "425037f5cb658697cc200376d7dfd2c233bd6ea4539aee71e90151cc0dac55f9",
+   "bytes": 147319,
+   "original_file": "rivals/korinek-lockwood-w34873.pdf",
+   "original_sha256": "4fdc4cbc8bf3143bc87ae3cd8b2c3a62c2f47cea5e3b632bc3fceed7e033e0c6",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Ownership stakes and public wealth funds",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "korinek_lockwood_second_best",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "clancy-how-fast-rich-country",
+   "title": "How fast can a rich country grow?",
+   "author": "M. Clancy, What's New Under the Sun (Substack)",
+   "url": "https://mattsclancy.substack.com/p/how-fast-can-a-rich-country-grow",
+   "saved_file": "clancy/clancy.txt",
+   "sha256": "df9c0b381749fa724a9515022b9a3153cce1f846c0ae81f2c67884f2a30fea02",
+   "bytes": 33908,
+   "original_file": "clancy/clancy.html",
+   "original_sha256": null,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Growth pace (Clancy, Forecasting Research Institute)",
+   "fetch": "html",
+   "note": "The saved text is the article body only; a full-page fetch also contains navigation text, which does not affect the checks.",
+   "claims": [
+    {
+     "id": "clancy_best_guess_slowdown",
+     "value": null
+    },
+    {
+     "id": "clancy_career_years",
+     "value": 40
+    },
+    {
+     "id": "clancy_catchup_10yr",
+     "value": 7.4
+    },
+    {
+     "id": "clancy_catchup_20yr",
+     "value": 6.5
+    },
+    {
+     "id": "clancy_end_state_multiple",
+     "value": 32
+    },
+    {
+     "id": "clancy_freed_labor_reabsorbed",
+     "value": 75
+    },
+    {
+     "id": "clancy_fri_median_2050",
+     "value": 3.5
+    },
+    {
+     "id": "clancy_fri_tail",
+     "value": 10
+    },
+    {
+     "id": "clancy_growth_high",
+     "value": 8
+    },
+    {
+     "id": "clancy_growth_low",
+     "value": 4
+    },
+    {
+     "id": "clancy_hiring_freeze",
+     "value": null
+    },
+    {
+     "id": "clancy_jones_tonetti_from",
+     "value": 5
+    },
+    {
+     "id": "clancy_jones_tonetti_to",
+     "value": 15
+    },
+    {
+     "id": "clancy_tasks_automated",
+     "value": 95
+    },
+    {
+     "id": "clancy_washout_growth",
+     "value": 9
+    },
+    {
+     "id": "clancy_years_high",
+     "value": 40
+    },
+    {
+     "id": "clancy_years_low",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "clancy-nts-7er9kgur",
+   "title": "How fast can a rich country grow? (New Things Under the Sun, with appendices)",
+   "author": "M. Clancy, New Things Under the Sun",
+   "url": "https://www.newthingsunderthesun.com/pub/7er9kgur",
+   "saved_file": "clancy/nts-7er9kgur.txt",
+   "sha256": "34c2b13cf7c9b39e07b15831937c5ecb2306012ecb4e4c9fc048cb916846684e",
+   "bytes": 44848,
+   "original_file": "clancy/nts-7er9kgur.html",
+   "original_sha256": null,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "stated in the saved file",
+   "kind": "blog post",
+   "redistribution": "open-license",
+   "license": "CC BY 4.0 (stated on the page)",
+   "group": "Growth pace (Clancy, Forecasting Research Institute)",
+   "fetch": "html",
+   "note": "Client-rendered page: a plain fetch returned no article text when this was first saved; open it in a browser and save the text if the check fails.",
+   "claims": [
+    {
+     "id": "clancy_appendix1_ai_only_high",
+     "value": 4
+    },
+    {
+     "id": "clancy_appendix1_ai_only_low",
+     "value": 3
+    },
+    {
+     "id": "clancy_appendix3_elasticity",
+     "value": 0.2
+    },
+    {
+     "id": "clancy_appendix4_cap_cost",
+     "value": null
+    },
+    {
+     "id": "clancy_appendix4_wages",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "fri-economic-effects-of-ai",
+   "title": "Forecasting the Economic Effects of AI (working paper page)",
+   "author": "Forecasting Research Institute (rev. 20 May 2026)",
+   "url": "https://forecastingresearch.org/research/economic-effects-of-ai",
+   "saved_file": "fri/fri-page.txt",
+   "sha256": "5930fe6a11d5ed3d64300a5b7c22fc88cf5142a26fa0786f8e6873c8a99bf7ab",
+   "bytes": 126018,
+   "original_file": "fri/fri-page.html",
+   "original_sha256": "95bb0fca0a185eb51a47961c12b5a4e12c11dd42c6dc104907c1735eb932e8be",
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "web page",
+   "redistribution": "copyrighted-link-only",
+   "group": "Growth pace (Clancy, Forecasting Research Institute)",
+   "fetch": "html",
+   "claims": [
+    {
+     "id": "fri_adoption_may_lag",
+     "value": null
+    },
+    {
+     "id": "fri_economists",
+     "value": 69
+    },
+    {
+     "id": "fri_prob_moderate",
+     "value": 47.4
+    },
+    {
+     "id": "fri_prob_rapid",
+     "value": 14.0
+    },
+    {
+     "id": "fri_prob_slow",
+     "value": 38.6
+    },
+    {
+     "id": "fri_rapid_growth_2050_high",
+     "value": 7.0
+    },
+    {
+     "id": "fri_rapid_growth_2050_low",
+     "value": 1.0
+    },
+    {
+     "id": "fri_rapid_growth_2050_median",
+     "value": 3.5
+    },
+    {
+     "id": "fri_rapid_growth_2050_pooled_90th",
+     "value": 8.43
+    },
+    {
+     "id": "fri_unconditional_growth",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "id": "plan-g-text",
+   "title": "Plan G: Avoiding Permanent Techno Feudalism (article text)",
+   "author": "J. L. Amadé Hill Edwards and L. Doucet, Progress and Poverty (Center for Land Economics)",
+   "url": "https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno",
+   "saved_file": "plan-g/plan-g.txt",
+   "sha256": "b1b1e6be3542aa0ae99712105adda0d7e91ca7343973c15bf66f504a359b98a7",
+   "bytes": 33655,
+   "original_file": "plan-g/plan-g.html",
+   "original_sha256": null,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan G, land and resource rents",
+   "fetch": "html",
+   "note": "Same page as plan-g/page.html; this file is the article body as text.",
+   "claims": [
+    {
+     "id": "planG_equal_global_dividend",
+     "value": null
+    },
+    {
+     "id": "planG_fifty_cents",
+     "value": 50
+    },
+    {
+     "id": "planG_land_value_tax",
+     "value": null
+    },
+    {
+     "id": "planG_permit_revenue_trillion",
+     "value": 180
+    },
+    {
+     "id": "planG_replaces_taxes",
+     "value": null
+    },
+    {
+     "id": "planG_severance",
+     "value": null
+    },
+    {
+     "id": "planG_space_leases",
+     "value": null
+    },
+    {
+     "id": "planG_thirty_cents",
+     "value": 30
+    },
+    {
+     "id": "planG_treaty_year",
+     "value": 2029
+    }
+   ]
+  },
+  {
+   "id": "plan-g-page",
+   "title": "Plan G: Avoiding Permanent Techno Feudalism (page HTML, for the byline)",
+   "author": "J. L. Amadé Hill Edwards and L. Doucet, Progress and Poverty (Center for Land Economics)",
+   "url": "https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno",
+   "saved_file": "plan-g/page.html",
+   "sha256": "d984638e77b72d8727b249d4d47477af42c4f8d898912dddfe79e32919a1a5af",
+   "bytes": 356348,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan G, land and resource rents",
+   "fetch": "html",
+   "note": "The author checks run on the raw HTML (meta author tag).",
+   "claims": [
+    {
+     "id": "planG_author_meta",
+     "value": null
+    },
+    {
+     "id": "planG_author_second",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "worldbank-us-resource-rents",
+   "title": "Total natural resources rents (% of GDP), United States (indicator NY.GDP.TOTL.RT.ZS)",
+   "author": "World Bank, World Development Indicators",
+   "url": "https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=US",
+   "fetch_url": "https://api.worldbank.org/v2/country/US/indicator/NY.GDP.TOTL.RT.ZS?format=json&date=2015:2023",
+   "saved_file": "land/worldbank-us-natural-resource-rents.json",
+   "sha256": "3dea4d12b9605d9f5b819d8bba5c748a496f2017dbd35a4cd42fd68fd127262a",
+   "bytes": 2223,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "open-license",
+   "license": "CC BY 4.0 (World Bank open data terms)",
+   "group": "Plan G, land and resource rents",
+   "fetch": "json",
+   "note": "Values are revised from time to time; a later release may move the 2020 and 2021 figures.",
+   "claims": [
+    {
+     "id": "worldbank_us_resource_rents_2020",
+     "value": 0.33
+    },
+    {
+     "id": "worldbank_us_resource_rents_2021",
+     "value": 1.28
+    }
+   ]
+  },
+  {
+   "id": "bea-larson-2015",
+   "title": "New Estimates of Value of Land of the United States",
+   "author": "W. Larson, U.S. Bureau of Economic Analysis (2015)",
+   "url": "https://www.bea.gov/research/papers/2015/new-estimates-value-land-united-states",
+   "saved_file": "land/bea-larson-2015.txt",
+   "sha256": "3c51651c7a7067540f399c7b0dab957524cd3f0415d39150321169e914844e21",
+   "bytes": 2848,
+   "original_file": "land/bea-larson-2015.html",
+   "original_sha256": "9f16b52f7a92c53825ea62246aec77542f157eb758759735818a481a790004eb",
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "public-domain-us-gov",
+   "group": "Plan G, land and resource rents",
+   "fetch": "html",
+   "note": "Abstract page of a BEA working paper (federal work).",
+   "claims": [
+    {
+     "id": "larson_land_value_2009_trillion",
+     "value": 23
+    }
+   ]
+  },
+  {
+   "id": "iaao-standard-ratio-studies",
+   "title": "Standard on Ratio Studies (approved Sept 2026)",
+   "author": "International Association of Assessing Officers",
+   "url": "https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf",
+   "saved_file": "land/round8/iaao-standard-on-ratio-studies.txt",
+   "sha256": "f23a4ba702201cf6fe20b365c019e8fd6aa5e5dacac7fae795f410db5d539e13",
+   "bytes": 335608,
+   "original_file": "land/round8/iaao-standard-on-ratio-studies.pdf",
+   "original_sha256": "bd1c4b556b19479636129f17e3d5a85bcd7b21909159ef87dfcfdc3ad8f0b0ad",
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "standard",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan G, land and resource rents",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "iaao_cod_vacant_high",
+     "value": 20
+    },
+    {
+     "id": "iaao_cod_vacant_low",
+     "value": 10
+    },
+    {
+     "id": "iaao_level_high",
+     "value": 1.1
+    },
+    {
+     "id": "iaao_level_low",
+     "value": 0.9
+    }
+   ]
+  },
+  {
+   "id": "gao-07-676r",
+   "title": "Oil and Gas Royalties: A Comparison of the Share of Revenue Received from Oil and Gas Production by the Federal Government and Other Resource Owners (GAO-07-676R)",
+   "author": "U.S. Government Accountability Office (1 May 2007)",
+   "url": "https://www.gao.gov/assets/gao-07-676r.pdf",
+   "saved_file": "land/round8/gao-07-676r.txt",
+   "sha256": "e2305fcfca94a517c4c792d63103f1c4719853209430b5b8bca361e022cbfcc0",
+   "bytes": 36985,
+   "original_file": "land/round8/gao-07-676r.pdf",
+   "original_sha256": null,
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "public-domain-us-gov",
+   "group": "Plan G, land and resource rents",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "gao_take_among_lowest",
+     "value": null
+    },
+    {
+     "id": "gao_take_gulf_of_mexico",
+     "value": 43
+    },
+    {
+     "id": "gao_take_norway",
+     "value": 76
+    }
+   ]
+  },
+  {
+   "id": "lincoln-dye-england-2010",
+   "title": "Assessing the Theory and Practice of Land Value Taxation (Policy Focus Report)",
+   "author": "R. F. Dye and R. W. England, Lincoln Institute of Land Policy (2010)",
+   "url": "https://lincolninst.edu/publications/policy-focus-reports/assessing-theory-practice-land-value-taxation",
+   "saved_file": "land/round8/lincoln-dye-england-2010.txt",
+   "sha256": "08a6226147791f5783f7a045ca34389b952969640647e82d6f354d677331a20b",
+   "bytes": 93954,
+   "original_file": "land/round8/lincoln-dye-england-2010.pdf",
+   "original_sha256": "b48b30ebef3f0b6e91df178de4fbb7bc271e15300f70ec843ebb56c5c41b0aa1",
+   "retrieved": "2026-12-07",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan G, land and resource rents",
+   "fetch": "manual",
+   "note": "The URL is the publication page; download the PDF from it, save as sources/land/round8/lincoln-dye-england-2010.pdf and run `pdftotext -layout` to the .txt.",
+   "claims": [
+    {
+     "id": "lincoln_land_values_not_always_accurate",
+     "value": null
+    },
+    {
+     "id": "lincoln_pittsburgh_assessments",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "ai2040-verification-plan",
+   "title": "Verification Plan (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/verification-plan",
+   "saved_file": "verification-plan.txt",
+   "sha256": "7da3f1458e1f25402179cdfb848fdde376bd4ab825d8aa8ec42f0538a94c262c",
+   "bytes": 113413,
+   "original_file": "verification-plan.html",
+   "original_sha256": "d6c463d9c3e81b36c165cb6133528a2b6f1edf9a742376ebb40741b42ff03536",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "ai2040-deal-decline",
+   "title": "Deal Decline (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/deal-decline",
+   "saved_file": "deal-decline.txt",
+   "sha256": "af36ea48d12fd379d953a3b3861b4c4f0f792de7e9ecd7fb4031ae34851d518a",
+   "bytes": 60169,
+   "original_file": "deal-decline.html",
+   "original_sha256": "08d45855b5b684d672eded96a67d72a9b865ff8bad4b801b3344402469e0ca97",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "ai2040-plan-a-assumptions",
+   "title": "Plan A Assumptions (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/plan-a-assumptions",
+   "saved_file": "plan-a-assumptions.txt",
+   "sha256": "a74608fa0c1325774028f8cd4fc6d46458960287f0a7f423a090c553c2ad273a",
+   "bytes": 63072,
+   "original_file": "plan-a-assumptions.html",
+   "original_sha256": "65a8d2f34dfffc7e145a0bb038fe82269631ee83eaf415370d16973aa17a7bc5",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "ai2040-compute-in-plan-a",
+   "title": "Compute in Plan A (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/compute-supplement",
+   "saved_file": "compute-supplement.txt",
+   "sha256": "02997c720bc6b97ca59a75e2c03c0268cbebea2919ef692d05718cbf1742d45e",
+   "bytes": 124668,
+   "original_file": "compute-supplement.html",
+   "original_sha256": "0374234670ee6ea480603ab6747025975cfb6af6f9059d3052c4e250bca3a915",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "ai2040-covert-ai-projects",
+   "title": "Covert AI Projects (supplement)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/covert-ai-projects",
+   "saved_file": "covert-ai-projects.txt",
+   "sha256": "1f63ca665164a7c09438ea74ff37627a0d648178df8c4560c9a8b4fd2f1b7de8",
+   "bytes": 109788,
+   "original_file": "covert-ai-projects.html",
+   "original_sha256": "dec148a1984c9b360c1107cf6e1dc30b0618de04731d72395592642b1f43e448",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "ai2040-econ-explorer-supplement",
+   "title": "Economic Growth Explorer (supplement page)",
+   "author": "AI Futures Project",
+   "url": "https://ai-2040.com/supplements/econ-explorer",
+   "saved_file": "econ-explorer.txt",
+   "sha256": "b776eb487236adaa21d2038335c8350f8a08964f493a120f7df5bd0b63d32dce",
+   "bytes": 841,
+   "original_file": "econ-explorer.html",
+   "original_sha256": "ec252abb3b6347f24391caf7118f94f75ac0e404576063d2fac167a7360f875e",
+   "retrieved": "2026-12-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Plan A (AI Futures Project)",
+   "fetch": "html",
+   "note": "Read for the paper's text; no automated quote check uses it.",
+   "claims": []
+  },
+  {
+   "id": "bls-cpi-u-2025-2026",
+   "title": "Consumer Price Index for All Urban Consumers (CPI-U), all items, 2025 and 2026",
+   "author": "U.S. Bureau of Labor Statistics",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2025&endyear=2026&annualaverage=true",
+   "saved_file": "inequality/bls-CUUR0000SA0-2025-2026.json",
+   "sha256": "43b80f17f8518c7f26539de1346e41983937efee5f4fb2b69db8662fbbf71db7",
+   "bytes": 2233,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices",
+   "fetch": "json",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "cpi_u_2025_annual_average",
+     "value": 321.943
+    },
+    {
+     "id": "cpi_u_2026_october",
+     "value": 337.511
+    }
+   ]
+  },
+  {
+   "id": "wid-us-income-wealth-shares",
+   "title": "World Inequality Database: US pre-tax national income shares and net personal wealth shares (extract of WID_data_US.csv)",
+   "author": "World Inequality Database (Piketty, Saez, Zucman series)",
+   "url": "https://wid.world/bulk_download/wid_all_data.zip",
+   "saved_file": "inequality/wid-US-sptinc-shweal.csv",
+   "sha256": "43021badc2209a7aefc49a1a3ad8296e901de4d1ff4b4e424619156393a9893f",
+   "bytes": 40960,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "open-license",
+   "group": "Inequality",
+   "fetch": "csv",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "wid_top1_income_share_2025",
+     "value": 21.12
+    },
+    {
+     "id": "wid_top1_income_share_1928",
+     "value": 22.29
+    },
+    {
+     "id": "wid_bottom_half_income_share_2025",
+     "value": 13.32
+    },
+    {
+     "id": "wid_top1_wealth_share_1929",
+     "value": 48.67
+    },
+    {
+     "id": "wid_top1_wealth_share_2024",
+     "value": 34.78
+    }
+   ]
+  },
+  {
+   "id": "cnbc-openai-tender-2025",
+   "title": "OpenAI wraps $6.6 billion share sale at $500 billion valuation",
+   "author": "CNBC",
+   "url": "https://www.cnbc.com/2025/10/02/openai-share-sale-500-billion-valuation.html",
+   "saved_file": "ladder/cnbc-openai-6.6b-tender-2025.txt",
+   "sha256": "67088c4855c756a44af0fd8f6c0e9a3fe2e733458a350e8031d409f3dbf83907",
+   "bytes": 6203,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news",
+   "redistribution": "copyrighted-link-only",
+   "group": "Pay and equity at AI companies",
+   "fetch": "html",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "ladder_openai_tender_bn",
+     "value": 6.6
+    },
+    {
+     "id": "ladder_openai_tender_valuation_bn",
+     "value": 500
+    }
+   ]
+  },
+  {
+   "id": "moneywise-openai-600-employees-2026",
+   "title": "600 OpenAI employees scored $6.6 billion in a single day (Moneywise, citing the Wall Street Journal)",
+   "author": "Moneywise via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/600-openai-employees-scored-6-162500548.html",
+   "saved_file": "ladder/yahoo-wsj-openai-600-employees-2026.txt",
+   "sha256": "f1c01597831baa28baab6f28a27e0710b20c29bc6ed73de0b8c61c93cddfb71a",
+   "bytes": 13652,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news",
+   "redistribution": "copyrighted-link-only",
+   "group": "Pay and equity at AI companies",
+   "fetch": "html",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "ladder_openai_tender_people",
+     "value": 600
+    }
+   ]
+  },
+  {
+   "id": "wsj-openai-pay-2025",
+   "title": "OpenAI is paying employees more than any major tech startup in history (Wall Street Journal, republished by Mint)",
+   "author": "The Wall Street Journal",
+   "url": "https://livemint.com/global/openai-is-paying-employees-more-than-any-major-tech-startup-in-history/amp-11767145904800.html",
+   "saved_file": "ladder/livemint-wsj-openai-pay-2025.txt",
+   "sha256": "c6cc21580a6fdec61630a03b12e4889f4cddf77197e300a6b831a0a54ed83ead",
+   "bytes": 10831,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news",
+   "redistribution": "copyrighted-link-only",
+   "group": "Pay and equity at AI companies",
+   "fetch": "html",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "ladder_openai_stock_pay_musd",
+     "value": 1.5
+    },
+    {
+     "id": "ladder_openai_staff",
+     "value": 4000
+    },
+    {
+     "id": "ladder_openai_vs_tech_times",
+     "value": 34
+    }
+   ]
+  },
+  {
+   "id": "cnbc-anthropic-ipo-employees-2026",
+   "title": "Anthropic IPO could create thousands of multimillionaire employees",
+   "author": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-could-create-thousands-of-multimillionaire-employees.html",
+   "saved_file": "ladder/cnbc-anthropic-ipo-millionaires-2026.txt",
+   "sha256": "1a110a96810fa14c4291fb668cac3b4aeef3c26ab47cb3f89d43a13c2e3aa174",
+   "bytes": 7344,
+   "retrieved": "2026-12-08",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "news",
+   "redistribution": "copyrighted-link-only",
+   "group": "Pay and equity at AI companies",
+   "fetch": "html",
+   "note": "Added for the section on where people stand and what the money buys.",
+   "claims": [
+    {
+     "id": "ladder_anthropic_avg_musd",
+     "value": 40
+    },
+    {
+     "id": "ladder_anthropic_over_100m_people",
+     "value": 400
+    },
+    {
+     "id": "ladder_anthropic_total_bn",
+     "value": 232
+    },
+    {
+     "id": "ladder_anthropic_share_price_usd",
+     "value": 83
+    }
+   ]
+  },
+  {
+   "id": "crs-94-803-ss-cola",
+   "title": "Social Security: Cost-of-Living Adjustments (CRS report 94-803)",
+   "author": "Congressional Research Service",
+   "url": "https://www.everycrsreport.com/reports/94-803.html",
+   "saved_file": "benefits/crs-94-803-cola.txt",
+   "sha256": "b583405eeba4f63bbff52e44f661d9cbf1c1f5b5639ae18e2379220cade1529a",
+   "bytes": 31636,
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices and benefit indexing",
+   "fetch": "html",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "crs_cola_never_negative",
+     "value": null
+    },
+    {
+     "id": "crs_cola_follows_cpiw",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "bls-ce-education-2023",
+   "title": "Consumer Expenditure Survey: education, average annual expenditures, all consumer units, 2023",
+   "author": "U.S. Bureau of Labor Statistics",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CXUEDUCATNLB0101M?startyear=2023&endyear=2023",
+   "saved_file": "prices/bls-CXUEDUCATNLB0101M-2023.json",
+   "sha256": "a39bb1149ab075bdc5d4549ff2f11ca68e1f8c0396855616c29e66eafbc71d42",
+   "bytes": 214,
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices and benefit indexing",
+   "fetch": "json",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "bls_ce_2023_education_dollars",
+     "value": 1656
+    }
+   ]
+  },
+  {
+   "id": "bls-ce-total-2023",
+   "title": "Consumer Expenditure Survey: total average annual expenditures, all consumer units, 2023",
+   "author": "U.S. Bureau of Labor Statistics",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CXUTOTALEXPLB0101M?startyear=2023&endyear=2023",
+   "saved_file": "prices/bls-CXUTOTALEXPLB0101M-2023.json",
+   "sha256": "71034c84199326aa9a467d523e32f627b35b0faffe403de7d69c505509f91077",
+   "bytes": 216,
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices and benefit indexing",
+   "fetch": "json",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "bls_ce_2023_total_spending_dollars",
+     "value": 77280
+    }
+   ]
+  },
+  {
+   "id": "bls-cpi-durables",
+   "title": "Consumer Price Index for All Urban Consumers: Durables in U.S. City Average (CUSR0000SAD), table data",
+   "author": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/data/CUSR0000SAD",
+   "saved_file": "prices/fred_CUSR0000SAD_durables.md",
+   "sha256": "f91eb19b7de9ddce60565c8ffda5b89c1638a410cc6d5b57df94fe7c7a6b634f",
+   "bytes": 22172,
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices and benefit indexing",
+   "fetch": "html",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "bls_cpi_durables_2000_01",
+     "value": 125.3
+    },
+    {
+     "id": "bls_cpi_durables_2025_01",
+     "value": 122.907
+    }
+   ]
+  },
+  {
+   "id": "bls-cpi-services",
+   "title": "Consumer Price Index for All Urban Consumers: Services in U.S. City Average (CUSR0000SAS), table data",
+   "author": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/data/CUSR0000SAS",
+   "saved_file": "prices/fred_CUSR0000SAS_services.md",
+   "sha256": "aecc25beebc48bef90d76adbb0396fd65925dfab8b9a4394ef6c0ac1523ee0bc",
+   "bytes": 22171,
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "data",
+   "redistribution": "public-domain-us-gov",
+   "group": "Prices and benefit indexing",
+   "fetch": "html",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "bls_cpi_services_2000_01",
+     "value": 192.0
+    },
+    {
+     "id": "bls_cpi_services_2025_01",
+     "value": 412.139
+    }
+   ]
+  },
+  {
+   "id": "anthropic-acceleration-2026",
+   "title": "Understanding the acceleration in AI capabilities",
+   "author": "Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "saved_file": "anthropic/acceleration-2026-12-10.txt",
+   "sha256": "12fa4e8174caafcedfe71777da066259705012dc7dddda619c246279a856cf85",
+   "bytes": 9697,
+   "retrieved": "2026-12-10",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "report",
+   "redistribution": "copyrighted-link-only",
+   "group": "Growth evidence",
+   "fetch": "html",
+   "note": "Added for site 1.2 (prices and benefit indexing) on the site; repository version 1.1.",
+   "claims": [
+    {
+     "id": "anthropic_accel_better_than_even_2028",
+     "value": 2028
+    },
+    {
+     "id": "anthropic_accel_vastly_more_capable",
+     "value": null
+    },
+    {
+     "id": "anthropic_accel_not_gdp",
+     "value": null
+    },
+    {
+     "id": "anthropic_accel_no_rapid_productivity",
+     "value": null
+    },
+    {
+     "id": "anthropic_accel_subjective_guess",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "acemoglu-2024-simple-macro-ai",
+   "title": "The Simple Macroeconomics of AI",
+   "author": "D. Acemoglu",
+   "url": "https://economics.mit.edu/sites/default/files/2024-10/The%20Simple%20Macroeconomics%20of%20AI.pdf",
+   "saved_file": "autocost/acemoglu-simple-macro.txt",
+   "original_file": "autocost/acemoglu-simple-macro.pdf",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Running cost of automation",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "acemoglu_robot_cost_saving",
+     "value": 30
+    },
+    {
+     "id": "acemoglu_ai_labour_cost_saving",
+     "value": 27
+    }
+   ],
+   "sha256": "c5f76ce840b4e6a78d474a7ea4865f150ab7f1d0f11e634c262749825141e1f4",
+   "bytes": 162922,
+   "original_sha256": "d0ec4cc33ff05c4de5ea9ca044ed2248fb843cca3d370e15ca6ec947fdb7759f",
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written"
+  },
+  {
+   "id": "openai-2025-gdpval",
+   "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+   "author": "OpenAI",
+   "url": "https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf",
+   "saved_file": "autocost/gdpval.txt",
+   "original_file": "autocost/gdpval.pdf",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Running cost of automation",
+   "fetch": "pdf",
+   "claims": [
+    {
+     "id": "gdpval_naive_cost_ratio_gpt5",
+     "value": 474
+    }
+   ],
+   "sha256": "f1fa9ebb67ac6ec3d4184040e369a0d93049b2ebfa8b65f200c06c5e0ac4e23f",
+   "bytes": 78118,
+   "original_sha256": "37c7604bc9da68cd8d9345ad16938164fe985182ad723fcb09e9415f84dc25d4",
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written"
+  },
+  {
+   "id": "cowen-2025-ai-takeoff-slow",
+   "title": "Why I think AI take-off is relatively slow",
+   "author": "T. Cowen (Marginal Revolution, 23 Feb 2025)",
+   "url": "https://marginalrevolution.com/marginalrevolution/2025/02/why-i-think-ai-take-off-is-relatively-slow.html",
+   "fetch_url": "https://web.archive.org/web/20251222003256/https://marginalrevolution.com/marginalrevolution/2025/02/why-i-think-ai-take-off-is-relatively-slow.html",
+   "saved_file": "gaps/f16-cowen-ai-takeoff-relatively-slow.txt",
+   "sha256": "08abb28245b2f3461d5637a0017c8a9b52038b5f3e4c70d645c174d364b78981",
+   "bytes": 5432,
+   "original_file": "gaps/f16-cowen-ai-takeoff-relatively-slow.html",
+   "original_sha256": "e8d54c3fdc308bad8c669229db4d555bd8e6297e2432f541c4a149bf46ff6135",
+   "retrieved": "2026-12-11",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Growth evidence",
+   "fetch": "html",
+   "note": "The live page refuses plain fetches (403); fetch_url is the Internet Archive capture.",
+   "claims": [
+    {
+     "id": "cowen_ai_growth_boost_points",
+     "value": 0.5
+    }
+   ]
+  }
+ ]
+}
