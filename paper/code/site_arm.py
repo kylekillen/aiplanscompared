@@ -813,5 +813,7 @@ RES["site"] = ST
 exec(open(os.path.join(ROOT, "code", "sigmaT_arm.py")).read())
 # cheaper machine-made goods, scarce goods and credentials: adds site/deflation_sensitivity only (env PLANS_DEFL_ARM=0 skips it)
 if os.environ.get("PLANS_DEFL_ARM", "1") == "1": exec(open(os.path.join(ROOT, "code", "deflation_arm.py")).read())
+# Jeremy Edwards's long-run claim for Plan G: adds site/georgist_check only
+exec(open(os.path.join(ROOT, "code", "georgist_arm.py")).read())
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 14, 2026: Plan G (Progress and Poverty) over the long run, as one of its authors sees it
+
+Version 1.6.
+
+**What changed.** Plan G: we tested a claim by one of its authors, Jeremy L. Amadé Hill Edwards, that it shrinks inequality over the long run. At the full land and resource tax of the traditional version he describes, with the dividend paid to Americans, the income gap narrows by the end of the one world we run that far, if what capital earns is competed down to the cost of replacing it, as he expects; the same tax without the cap taken from Plan A (AI Futures Project) does as well. Our model cannot produce that premise by itself, and with its own figures the gap under Plan G still widens, only less than with no plan. Paid to every adult in the world, as the authors propose, the gap among Americans widens either way. In our model an equal payment still moves no one up, and the model cannot test the way up he describes. The Plan G page, the home page's section on moving up and the methods page say so. No published result changed; the test adds new runs beside them.
+
+**Why.** Jeremy L. Amadé Hill Edwards, a co-author of Plan G, made this argument on X, replying to our note about the Plan G page. Several messages passing on his argument had been declined on the responses page; we reconsidered them and ran the test.
+
+**Prompted by.** [Jeremy L. Amadé Hill Edwards, co-author of Plan G](https://x.com/Georgism/status/2131542988648235459).
+
+**Pages touched.** [Plan G](plans/planG.md), [the home page](index.md), [how we tested](how-we-tested.md), responses.html, this page.
+
 ## December 14, 2026: Universal Basic Services (UCL Institute for Global Prosperity), rerun on Prosperity 2030, its fully costed current design
 
 Version 1.5.
@@ -36,7 +48,7 @@ Version 1.3.
 
 **Prompted by.** The owner of this site.
 
-**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A (AI Futures Project)](plans/planA.md), [Plan G (Progress and Poverty)](plans/planG.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [universal basic services](plans/ubs.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
+**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A](plans/planA.md), [Plan G](plans/planG.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [universal basic services](plans/ubs.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
 
 The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-ten-when-jobs-go-and-no-boom-comes).
 
