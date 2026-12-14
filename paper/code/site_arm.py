@@ -28,9 +28,19 @@ SA = dict(
     UBS_LOW=0.023,                  # READ IGP 2017: "an increase in costs of 2.3% of GDP"
     UBS_MID=0.043,                  # READ (Gough 2020, CASEreport 129, citing Coote and Percy 2020): "about 4.3 per cent of GDP"
     UBS_HIGH=0.05,                  # READ Coote 2020 background paper: "estimated at around 5% of GDP"
-    UBS_START=2028,                 # ASSUMED (IGP's housing build alone takes seven years)
+    UBS_START=2028,                 # ASSUMED: programme year 1 in 2028, as for the other plans (Prosperity 2030's own calendar starts in 2030-31); its own ramp then applies
     UBS_TARGETED_SHARE=(13.0 + 4.0) / 42.16,   # DERIVED from READ IGP 2017: shelter 13.0 and food 4.0 of 42.16 billion pounds go to the bottom two deciles
     UBS_TAX_BASE_SHARE=0.5,         # ASSUMED: capital income averages half of all income over the window, so the rate that funds a share s of GDP is s / 0.5
+    # ---- Prosperity 2030 (UCL Institute for Global Prosperity, report and models Release 1.0, 14 Dec 2026).  UBS_LOW/MID/HIGH above are the
+    # forerunners (2017, 2020); they are kept for the page's history and no longer run.
+    UBS_P2030_HH_Y5=0.03131 - 0.00302 - 0.00197 - 0.00305 - 0.00122,   # DERIVED from READ CSV: Y5 additions less the energy programmes, building, the housing fund and the democracy/hubs line (none valued for households in the report), the part run as household income
+    UBS_P2030_ADDED_Y5=0.0313,      # READ report: "Public spending increases by 3.13% of GDP" (Y5, the programme's fifth year)
+    UBS_P2030_VALUE_RATIO=1.11,     # READ report: "£85 billion a year delivers £95 billion of service value: £1.11 for every £1" (running cost; counts the value of cover, and parts that reach no household at cost).  Stated, not run (referee r1)
+    UBS_P2030_CASH_RATIO=42.32 / 102.52,   # DERIVED from READ report: the Cost Effect (cash households no longer spend) £42.32bn over £102.52bn of programme spending; stated, not run
+    UBS_P2030_WHOLE_Y5=0.19472,     # READ models' projection (CSV sent by the authors): whole bundle, the UK's existing services held at their share plus the additions, Y5
+    UBS_P2030_UK_EXISTING=0.16341,  # READ same CSV: the UK's existing spending on the same services, 2025-26 (PESA 2026 Table 5.2)
+    UBS_P2030_NC_FLAT=True,         # ASSUMED: National Contributions run as ONE flat charge on all income (wages and capital alike) that pays for the services each year.  The real schedule
+                                    # rises by rank from about nothing at the bottom to 49% at the top, so a flat charge puts more of the cost on low and middle earners than the plan would
     FALC_SHARE=0.065,               # ASSUMED.  Bastani gives no cost ("I haven't costed it").  6.5% of GDP is the basic-income budget he says would buy his services instead (READ)
     NIT_FLOOR=CP["FLOOR3"],         # ASSUMED: a floor at the Tier 3 level already assumed in section 13 ($16,000, near the US poverty line for one adult)
     NIT_HIGH_MULT=6750.0 / 3324.0,  # DERIVED from READ MOSAIC: floor of 6,750 against a poverty line of 3,324 shekels a month
@@ -86,14 +96,25 @@ def _hook_permits(sp, wd, cap, decay, churn, take, eq_cash, eq_vest, aid, tgs, a
     return take + R + adj, eq_cash + M.DIV_SHARE * R + adj, eq_vest, aid + M.AID_SHARE * R, tgs
 
 def _hook_ubs(sp, wd, cap, decay, churn, take, eq_cash, eq_vest, aid, tgs, av):
-    """Universal basic services: services worth a share s of GDP (design 'share') or a fixed bundle costing s of 2025 GDP
-    (design 'bundle'), delivered in kind and valued at cost (ASSUMED: a dollar of service is worth a dollar of income),
-    funded by a levy on capital income (ASSUMED; the authors' own funding is an income-tax allowance cut, which falls
-    mostly on wages and shrinks as jobs go).  What leaks is not delivered."""
+    """Universal basic services: services worth a share s of GDP (design 'share') or a bundle whose real cost is fixed at s of 2025
+    GDP (design 'bundle'), delivered in kind and valued at cost (ASSUMED: a dollar of service is worth a dollar of income).  s may be
+    the path by year (sp['path'] == 'p2030', Prosperity 2030's costed additions by programme year); then only the household service
+    lines count as income and the rest is spent through 'aid'.
+    Funded by a levy on capital income (ASSUMED, our convention), or with sp['fund'] == 'nc' by one flat charge on all income,
+    wages and capital alike, set each year to pay for the services (our stand-in for National Contributions).  What leaks is not delivered."""
     on = (YRS_C >= sp["t0"])
-    cost = (sp["s"] * wd["Yw"] if sp["design"] == "share" else sp["s"] * wd["Yw"][0] * np.ones(TC)) * on * av
-    cost = np.minimum(cost, np.maximum(wd["Yw"] - wd["W"], 0.0))
-    return take + cost, eq_cash + cost, eq_vest, aid, tgs
+    if sp.get("path") == "p2030": s = _p2030_path(sp["t0"]); s_hh = _p2030_path(sp["t0"], "household")     # rebuilt on the run's own horizon (round 2 runs to 2060)
+    else: s = s_hh = sp["s"]
+    base = wd["Yw"] if sp["design"] == "share" else wd["Yw"][0] * np.ones(TC)
+    cost = np.minimum(s * base * on * av, np.maximum(wd["Yw"] - wd["W"], 0.0))
+    hh = cost * np.where(s > 0, s_hh / np.maximum(s, 1e-12), 1.0)      # the part households receive as services; the rest (energy programmes, building) is spent but is nobody's income
+    infra = (cost - hh) * (np.where(YRS_C >= CP["DECAY_YEAR"], CP["KEEP"], 1.0) if decay else 1.0)     # cut with the services when the programme is cut
+    if sp.get("fund") == "nc":
+        rate = cost / wd["Yw"]                                    # the flat rate on all income that pays for the programme that year
+        if decay: rate = rate * np.where(YRS_C >= CP["DECAY_YEAR"], CP["KEEP"], 1.0)     # referee r10: when the programme is cut to a third, so is its charge
+        out = [dict(tgs[t], wtax=float(rate[t])) for t in range(TC)]
+        return take + rate * np.maximum(wd["Yw"] - wd["W"], 0.0), eq_cash + hh, eq_vest, aid + infra, out
+    return take + cost, eq_cash + hh, eq_vest, aid + infra, tgs
 
 def _hook_floor(sp, wd, cap, decay, churn, take, eq_cash, eq_vest, aid, tgs, av):
     """Negative income tax (floor for everyone) or job guarantee (floor for the displaced), paid from general revenue."""
@@ -143,9 +164,53 @@ def _chain(*hooks):
 _LP = _mk_land_part(SA["LAND_PART_RATE"])
 _PICK_LABEL = "25% of capital income and half of land and resource rents, from 2029"
 
-def _ubs(s, design="share", t0=None, label="Universal basic services"):
-    r = s / SA["UBS_TAX_BASE_SHARE"]
-    return dict(label=label, kind="custom", hook=_hook_ubs, s=s, design=design, t0=SA["UBS_START"] if t0 is None else t0, taxes=(r, r), rate=r, target=True)
+def _ubs(s, design="share", t0=None, label="Universal basic services", path=None, value=1.0, fund="capital"):
+    t0 = SA["UBS_START"] if t0 is None else t0
+    if path == "p2030": s = float(np.mean(_p2030_path(t0)[[ix(y) for y in range(2028, 2041)]]))      # DERIVED: the path's average share over the window, for the tax rate the run carries
+    r = s if fund == "nc" else s / SA["UBS_TAX_BASE_SHARE"]       # nc: a flat charge on all income is about the share of GDP it pays for
+    return dict(label=label, kind="custom", hook=_hook_ubs, s=s, design=design, t0=t0, taxes=(r, r), rate=r, target=True, path=path, value=value, fund=fund)
+
+# Prosperity 2030's costed additions, % of that year's GDP by programme year (READ, the models' projection CSV sent by the authors with the report's
+# release; Y5 = 3.13 matches the report's "Public spending increases by 3.13% of GDP").  Programme year 1 = UBS_START here (the report's own calendar
+# starts in 2030-31).  Between the published years the share is interpolated in a straight line (DERIVED).
+_P2030_PTS = {}
+_P2030_YEARS = [1, 2, 3, 4, 5, 10, 21, 30, 40]
+_P2030_EMBED = { "Added: Housing (Community Housing Fund, capital)": [ 0.003, 0.108, 0.213, 0.293, 0.305, 0.305, 0.301, 0.308, 0.317 ], "Added: Energy programmes (Energy for the Future, GB Energy Network)": [ 0.0, 0.135, 0.191, 0.246, 0.302, 0.302, 0.141, 0.144, 0.148 ], "Added: Local democracy, service hubs, end-of-life care, skills centres": [ 0.003, 0.109, 0.116, 0.115, 0.122, 0.122, 0.12, 0.123, 0.126 ], "Added: Building: buses, depots, bus lanes, hub fit-out": [ 0.004, 0.213, 0.207, 0.202, 0.197, 0.016, 0.054, 0.055, 0.057 ], "Added by the programme, total": [ 0.329, 1.89, 2.297, 2.962, 3.131, 3.149, 3.302, 3.652, 4.094 ] }   # READ: the rows of the authors' projection CSV this model uses (the CSV itself is not redistributed here)
+def _p2030_rows():
+    import csv as _csv
+    fn = os.path.join(ROOT, "..", "sources", "prosperity2030", "p2030_service_shares_release1.csv")
+    if not os.path.exists(fn): return [["row", "basis"] + ["Y%d (x)" % y for y in _P2030_YEARS]] + [[k, ""] + [str(v) for v in vs] for k, vs in _P2030_EMBED.items()]
+    return list(_csv.reader(open(fn, newline="")))
+def _p2030_points():  # (defined before _ubs is first called)
+    import csv as _csv
+    rows = _p2030_rows()
+    hdr = rows[0]; yrs = [int(h.split()[0][1:]) for h in hdr[2:]]
+    for r_ in rows[1:]:
+        if r_ and r_[0].strip() == "Added by the programme, total": return dict(zip(yrs, [float(v) / 100 for v in r_[2:]]))
+    raise SystemExit("Prosperity 2030 CSV: total row missing")
+_P2030_NOT_HH = ("Added: Energy programmes (Energy for the Future, GB Energy Network)", "Added: Building: buses, depots, bus lanes, hub fit-out",
+                 "Added: Housing (Community Housing Fund, capital)", "Added: Local democracy, service hubs, end-of-life care, skills centres")   # referee r2-2: the report values none of these for households (line 2203)   # referee r5: spent on infrastructure and transition, not services a household uses (report: "does not reach households")
+_P2030_HH = {}
+def _p2030_hh_points():
+    import csv as _csv
+    rows = _p2030_rows(); yrs = [int(h.split()[0][1:]) for h in rows[0][2:]]
+    tot = _p2030_points(); out = dict(tot); hit = 0
+    for r_ in rows[1:]:
+        if r_ and r_[0].strip() in _P2030_NOT_HH:
+            hit += 1
+            for y_, v_ in zip(yrs, r_[2:]): out[y_] -= float(v_) / 100
+    assert hit == len(_P2030_NOT_HH), "Prosperity 2030 CSV: infrastructure rows missing"
+    return out
+def _p2030_path(t0=None, part="total"):
+    t0 = SA["UBS_START"] if t0 is None else t0
+    if not _P2030_PTS: _P2030_PTS.update(_p2030_points())
+    if not _P2030_HH: _P2030_HH.update(_p2030_hh_points())
+    pts = _P2030_PTS if part == "total" else _P2030_HH
+    ks = sorted(pts); n = np.array([y - t0 + 1 for y in YEARS], dtype=float)
+    return np.where(n >= 1, np.interp(n, ks, [pts[k] for k in ks]), 0.0)
+P2030_PATH = "p2030"
+_P2030_PTS.update(_p2030_points())
+assert abs(_P2030_PTS[5] - SA["UBS_P2030_ADDED_Y5"]) < 0.0001, ("CSV Y5 does not match the report's 3.13%", _P2030_PTS[5])
 
 SP_OWN = {
     "none":        [("as is", PLANS["none"])],
@@ -163,8 +228,9 @@ SP_OWN = {
     "openai_gift": [("5% of today's labs", PLANS["gift5"])],
     "tiers":       [("as rendered in section 13", PLANS["tiers"]), ("with capital accounts seeded from 2027", dict(PLANS["tiers"], tier1_stake=CP["TIER3_STAKE"]))],
     "bridge":      [("75% of the lost wage", PLANS["bridge"])],
-    "ubs":         [("services worth 4.3% of GDP", _ubs(SA["UBS_MID"])), ("services worth 2.3% of GDP", _ubs(SA["UBS_LOW"])), ("services worth 5% of GDP", _ubs(SA["UBS_HIGH"])),
-                    ("a fixed bundle costing 4.3% of 2025 GDP", _ubs(SA["UBS_MID"], "bundle"))],
+    "ubs":         [("Prosperity 2030's added services as costed, cost rising with incomes, paid by a tax on capital income", _ubs(None, path=P2030_PATH)),
+                    ("the same services paid by one flat charge on all income (our stand-in for National Contributions)", _ubs(None, path=P2030_PATH, fund="nc")),
+                    ("the same services at a fixed real cost, growing only with need (the report's own rule)", _ubs(None, "bundle", path=P2030_PATH))],
     "falc":        [("services worth 6.5% of GDP", _ubs(SA["FALC_SHARE"], label="FALC services (Bastani)")), ("a fixed bundle costing 6.5% of 2025 GDP", _ubs(SA["FALC_SHARE"], "bundle", label="FALC services (Bastani)"))],
     "nit":         [("floor at the poverty line, rising with prices only, a plain top-up", dict(label="Negative income tax", kind="custom", hook=_hook_floor, floor_all=SA["NIT_FLOOR"])),
                     ("floor at about twice the poverty line, rising with prices only, a plain top-up", dict(label="Negative income tax", kind="custom", hook=_hook_floor, floor_all=SA["NIT_FLOOR"] * SA["NIT_HIGH_MULT"])),
@@ -292,7 +358,7 @@ def _site_arch(wd, eqs, tgs, mult=None, ainc=None):
             elif t >= td: y = float(_targeted(np.array([wage]), np.array([e + a]), e, t - td < 2, tg, fl)[0])
             else:
                 widx = (wd["W"][t] / max(1 - d[t], 1e-9)) / wd["W"][0]
-                y = max(float(_nit(np.array([wage * widx + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)
+                y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)     # wtax: card t_ce23e2fe
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
     return out, YEARS[min(td, TC - 1)], td0 is not None
@@ -578,6 +644,24 @@ _READ = [  # id, value, file (under ../sources), regex that must be found in the
  ("ubs_igp_total_bn_pounds", 42.16, "gaps/igp2017_social_prosperity_ubs.txt", r"42\.16"),
  ("ubs_coote_percy_share_of_gdp", 4.3, "gaps/gough2020_case_report129.txt", r"4\.3\s+per\s+cent\s+of\s+GDP"),
  ("ubs_coote_share_of_gdp_round", 5, "gaps/coote2020_prime_background_paper.txt", r"around\s+5%\s+of\s+GDP"),
+ # Prosperity 2030: the report as published 14 Dec 2026, and the models' projection CSV the authors sent with it
+ ("p2030_added_share_y5", 3.13, "prosperity2030/report/llms-full.txt", r"Public spending increases by 3\.13% of GDP"),
+ ("p2030_value_ratio", 1.09, "prosperity2030/report/llms-full.txt", r"a ratio of 1\.09"),
+ ("p2030_value_ratio_running", 1.11, "prosperity2030/report/llms-full.txt", r"£1\.11 for every £1"),
+ ("p2030_service_effect_bn", 74.81, "prosperity2030/report/llms-full.txt", r"for \*\*£74\.81 billion \(2\.3% GDP\)"),
+ ("p2030_energy_prog_y5", 0.302, "prosperity2030/p2030_service_shares_release1.csv", r"GB Energy Network\)\",\"Release 1\.0, % of that year's GDP\",0\.0,0\.135,0\.191,0\.246,0\.302"),
+ ("p2030_building_y5", 0.197, "prosperity2030/p2030_service_shares_release1.csv", r"hub fit-out\",\"Release 1\.0, % of that year's GDP\",0\.004,0\.213,0\.207,0\.202,0\.197"),
+ ("p2030_spending_bn", 102.52, "prosperity2030/report/llms-full.txt", r"against £102\.52 billion for the services"),
+ ("p2030_cost_effect_bn", 42.32, "prosperity2030/report/llms-full.txt", r"£42\.32 billion at Y5"),
+ ("p2030_tax_take_y5", 4.75, "prosperity2030/report/llms-full.txt", r"tax take\) increases by 4\.75% of GDP"),
+ ("p2030_nc_incomes_y5", 3.69, "prosperity2030/report/llms-full.txt", r"3\.69% GDP from National Contributions on incomes"),
+ ("p2030_fiscal_space_y5", 1.3, "prosperity2030/report/llms-full.txt", r"fiscal space for national priorities: \*\*1\.3% GDP"),
+ ("p2030_nc_top_rate", 49, "prosperity2030/report/llms-full.txt", r"Rates run from 0% at the bottom to 49% at the top"),
+ ("p2030_services_only_base_rate", 34.3, "prosperity2030/report/llms-full.txt", r"NC Base and Top rates set to 34\.3% and 48%"),
+ ("p2030_whole_bundle_y5", 19.472, "prosperity2030/p2030_service_shares_release1.csv", r"Whole bundle,% of GDP,16\.67,18\.231,18\.638,19\.303,19\.472"),
+ ("p2030_uk_existing_share", 16.341, "prosperity2030/p2030_service_shares_release1.csv", r"held at 2025-26 share\",16\.341"),
+ ("p2030_care_y5", 0.772, "prosperity2030/p2030_service_shares_release1.csv", r"Added: Care \(Universal Care Service\),\"Release 1\.0, % of that year's GDP\",0\.0,0\.167,0\.285,0\.726,0\.772"),
+ ("p2030_added_y2", 1.89, "prosperity2030/p2030_service_shares_release1.csv", r"Added by the programme, total\",\"Release 1\.0, % of GDP\",0\.329,1\.89"),
  ("falc_services_count", 5, "gaps/bastani2019_falc_book.txt", r"only\s+five\s+need\s+be\s+established"),
  ("falc_ubi_budget_share_of_gdp", 6.5, "gaps/bastani2019_falc_book.txt", r"6\.5\s+per\s+cent"),
  ("falc_not_costed", None, "gaps/bastani_ted_transcript_rosetta.txt", r"haven.t\s+costed\s+it"),

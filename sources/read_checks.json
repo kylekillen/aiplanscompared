@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-11",
- "count": 177,
+ "generated": "2026-12-14",
+ "count": 194,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1419,6 +1419,142 @@
    "found_in_saved_text": true,
    "context": "very far from two percent. 7. I’ve gone on record as suggesting that AI will boost economic growth rates by half a percentage point a year. That is very much a guess . It does mean that, with compounding, the world i",
    "saved_sha256": "08abb28245b2f3461d5637a0017c8a9b52038b5f3e4c70d645c174d364b78981"
+  },
+  "p2030_added_share_y5": {
+   "value": 3.13,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "Public spending increases by 3\\.13% of GDP",
+   "found_in_saved_text": true,
+   "context": "k (by Y21 Transition Complete they add 0.70% in cash) ![](Macro_Revenues.png) Public spending increases by 3.13% of GDP, of which: - 0.75% GDP is services that transfer household bills to central fun",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_value_ratio": {
+   "value": 1.09,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "a ratio of 1\\.09",
+   "found_in_saved_text": true,
+   "context": "3 billion against £102.52 billion for the services and the programme's capital, a ratio of 1.09. ### The Net Burden on Households The meaningful measure of a fiscal programm",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_value_ratio_running": {
+   "value": 1.11,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "£1\\.11 for every £1",
+   "found_in_saved_text": true,
+   "context": "ts. And because Universal Services are worth more to households than they cost, £1.11 for every £1 across the services households use, spending on services will offset more of an",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_service_effect_bn": {
+   "value": 74.81,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "for \\*\\*£74\\.81 billion \\(2\\.3% GDP\\)",
+   "found_in_saved_text": true,
+   "context": "t no one's use attributes in the year, spread by expected use (£20.31 billion), for **£74.81 billion (2.3% GDP)**. The Effects model reads £87.33 billion of the programme's service budget at",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_energy_prog_y5": {
+   "value": 0.302,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "GB Energy Network\\)\\\",\\\"Release 1\\.0, % of that year's GDP\\\",0\\.0,0\\.135,0\\.191,0\\.246,0\\.302",
+   "found_in_saved_text": true,
+   "context": ".271,0.276,0.279,0.287,0.296 \"Added: Energy programmes (Energy for the Future, GB Energy Network)\",\"Release 1.0, % of that year's GDP\",0.0,0.135,0.191,0.246,0.302,0.302,0.141,0.144,0.148 Added: Water,\"Release 1.0, % of that year's GDP\",0.0,0",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "p2030_building_y5": {
+   "value": 0.197,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "hub fit-out\\\",\\\"Release 1\\.0, % of that year's GDP\\\",0\\.004,0\\.213,0\\.207,0\\.202,0\\.197",
+   "found_in_saved_text": true,
+   "context": "0.115,0.122,0.122,0.12,0.123,0.126 \"Added: Building: buses, depots, bus lanes, hub fit-out\",\"Release 1.0, % of that year's GDP\",0.004,0.213,0.207,0.202,0.197,0.016,0.054,0.055,0.057 \"Added by the programme, total\",\"Release 1.0, % of GDP",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "p2030_spending_bn": {
+   "value": 102.52,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "against £102\\.52 billion for the services",
+   "found_in_saved_text": true,
+   "context": "s model does not attribute to any household, household value is £111.83 billion against £102.52 billion for the services and the programme's capital, a ratio of 1.09. ### The Net Burden on Households",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_cost_effect_bn": {
+   "value": 42.32,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "£42\\.32 billion at Y5",
+   "found_in_saved_text": true,
+   "context": "n the year: the spending each service displaces, at the household's own prices, £42.32 billion at Y5 First Parliament (1.3% GDP). The **Service Effect**, the measure this appendix",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_tax_take_y5": {
+   "value": 4.75,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "tax take\\) increases by 4\\.75% of GDP",
+   "found_in_saved_text": true,
+   "context": "st of £47.18 billion, 1.4% of GDP. ### Tax take The public sector share of GDP (tax take) increases by 4.75% of GDP: - 3.69% GDP from National Contributions on incomes, net of the landlords' dedu",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_nc_incomes_y5": {
+   "value": 3.69,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "3\\.69% GDP from National Contributions on incomes",
+   "found_in_saved_text": true,
+   "context": "Tax take The public sector share of GDP (tax take) increases by 4.75% of GDP: - 3.69% GDP from National Contributions on incomes, net of the landlords' deduction for the Local Property Tax - 0.36% GDP from th",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_fiscal_space_y5": {
+   "value": 1.3,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "fiscal space for national priorities: \\*\\*1\\.3% GDP",
+   "found_in_saved_text": true,
+   "context": "* - Reliefs restated as spending: **0.3% GDP (£10.49 billion)** - Discretionary fiscal space for national priorities: **1.3% GDP (£42.60 billion)** > **The programme puts 4.4% of GDP into services, capital a",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_nc_top_rate": {
+   "value": 49,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "Rates run from 0% at the bottom to 49% at the top",
+   "found_in_saved_text": true,
+   "context": "eritance Tax with a single schedule applied to all income, whatever its source. Rates run from 0% at the bottom to 49% at the top, with continuous progression between them and no cliff edges. National Insuranc",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_services_only_base_rate": {
+   "value": 34.3,
+   "file": "sources/prosperity2030/report/llms-full.txt",
+   "pattern": "NC Base and Top rates set to 34\\.3% and 48%",
+   "found_in_saved_text": true,
+   "context": "fiscal space, to the P2030 programme. A US-only programme could be funded with NC Base and Top rates set to 34.3% and 48%, instead of the P2030 scenario rates of 38% and 49%. This would still fund the",
+   "saved_sha256": "d8d80d46d4abe514867875190518627d392c1195f7dd28204d0b6a625219152c"
+  },
+  "p2030_whole_bundle_y5": {
+   "value": 19.472,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "Whole bundle,% of GDP,16\\.67,18\\.231,18\\.638,19\\.303,19\\.472",
+   "found_in_saved_text": true,
+   "context": "\",\"Release 1.0, % of GDP\",0.329,1.89,2.297,2.962,3.131,3.149,3.302,3.652,4.094 Whole bundle,% of GDP,16.67,18.231,18.638,19.303,19.472,19.49,19.643,19.993,20.435 \"Added by the programme, GBP bn\",2026-27 pounds,10.",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "p2030_uk_existing_share": {
+   "value": 16.341,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "held at 2025-26 share\\\",16\\.341",
+   "found_in_saved_text": true,
+   "context": ".327,0.327,0.327,0.327,0.327,0.327,0.327 \"Existing services, total\",\"% of GDP, held at 2025-26 share\",16.341,16.341,16.341,16.341,16.341,16.341,16.341,16.341,16.341 Added: Care (Universal",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "p2030_care_y5": {
+   "value": 0.772,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "Added: Care \\(Universal Care Service\\),\\\"Release 1\\.0, % of that year's GDP\\\",0\\.0,0\\.167,0\\.285,0\\.726,0\\.772",
+   "found_in_saved_text": true,
+   "context": "2025-26 share\",16.341,16.341,16.341,16.341,16.341,16.341,16.341,16.341,16.341 Added: Care (Universal Care Service),\"Release 1.0, % of that year's GDP\",0.0,0.167,0.285,0.726,0.772,0.96,1.244,1.539,1.927 \"Added: Housing (Community Housing Fund, capital)\",\"Rel",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "p2030_added_y2": {
+   "value": 1.89,
+   "file": "sources/prosperity2030/p2030_service_shares_release1.csv",
+   "pattern": "Added by the programme, total\\\",\\\"Release 1\\.0, % of GDP\\\",0\\.329,1\\.89",
+   "found_in_saved_text": true,
+   "context": ", % of that year's GDP\",0.004,0.213,0.207,0.202,0.197,0.016,0.054,0.055,0.057 \"Added by the programme, total\",\"Release 1.0, % of GDP\",0.329,1.89,2.297,2.962,3.131,3.149,3.302,3.652,4.094 Whole bundle,% of GDP,16.67,18.231,1",
+   "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
   }
  }
 }

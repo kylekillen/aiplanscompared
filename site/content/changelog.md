@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 14, 2026: Universal Basic Services (UCL Institute for Global Prosperity), rerun on Prosperity 2030, its fully costed current design
+
+Version 1.5.
+
+**What changed.** The universal basic services plan now runs the spending that Prosperity 2030, from the UCL Institute for Global Prosperity, adds year by year as its models cost it, in place of the earlier British costings. Only the lines the report counts as reaching households count as their income; the building, energy and housing-fund lines are paid for but count as no one's. A new version pays for the program with one flat charge on all income, wages and capital alike, our simple stand-in for the authors' National Contributions, beside our usual tax on capital income. The plan page now judges it as its authors describe it, a floor of free basics that anyone can use, and says what our model can and cannot count of the authors' case on AI. The added services are smaller than the earlier figures we used, so this plan's results moved down: for the adult with no job or assets and for young people without work, by about half at the high end; for most others, by less, and for the richest it barely moved. Services spread evenly do not lift an adult with no job or assets above today's safety net, which, as for every plan, is not paid on top of a plan's payments. No other plan's results changed; where plans are ranked against each other, some places moved.
+
+**Why.** Andrew Percy of the Institute wrote to us with the report on the day it was published, with the costing behind it and comments on how we had run the plan. We checked each figure we used against the published report and the costing table.
+
+**Prompted by.** [Andrew Percy, UCL Institute for Global Prosperity](https://report.prosperity2030.uk/).
+
+**Pages touched.** [universal basic services](plans/ubs.md), [the home page](index.md), [for experts](for-experts.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), responses.html, this page.
+
 ## December 11, 2026: Corrections before launch: how the fund in Sanders' AI Sovereign Wealth Fund Act pays out, and five attributions
 
 Version 1.4.
@@ -24,7 +36,7 @@ Version 1.3.
 
 **Prompted by.** The owner of this site.
 
-**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A (AI Futures Project)](plans/planA.md), [Plan G (Progress and Poverty)](plans/planG.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [Universal Basic Services (UCL Institute for Global Prosperity)](plans/ubs.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
+**Pages touched.** [the home page](index.md), [the composite design](plans/composite.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Altman's fund](plans/altman.md), [the Sanders bill](plans/sanders.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A (AI Futures Project)](plans/planA.md), [Plan G (Progress and Poverty)](plans/planG.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [universal basic services](plans/ubs.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [no plan](plans/none.md), [the technical write-up](technical.md), [what we got wrong](what-we-got-wrong.md), this page.
 
 The details, with the figures, are on [what we got wrong](what-we-got-wrong.md#round-ten-when-jobs-go-and-no-boom-comes).
 

@@ -323,9 +323,9 @@ def cmp_household(wd, t, eq_pa, take, tg, churn, zr=0.0):
         KI = max(wd["Yw"][t] - wd["W"][t] - take, 0.0)
         capinc = KI * cc * SCALE_C
     prior = wd["W"][0] * lc * SCALE_C
-    _pre = wd["W"][t] * lc * SCALE_C / max(1 - d, 1e-9) + capinc + eq_pa
+    _pre = wd["W"][t] * lc * SCALE_C / max(1 - d, 1e-9) * (1 - tg.get("wtax", 0.0)) + capinc + eq_pa     # wtax: a plan's flat charge on wages (National Contributions stand-in); 0 for every other plan
     ws = [w * (1 - d)]; ys = [np.maximum(_nit(_pre, tg), np.where(prior >= tg.get("floor_work_min", 0.0), tg.get("floor_work", 0.0), 0.0))]
-    cost = float(np.sum(ws[0] * (ys[0] - (wd["W"][t] * lc * SCALE_C / max(1 - d, 1e-9) + capinc + eq_pa)))) * ADULTS_C * 1e6 / 1e12
+    cost = float(np.sum(ws[0] * (ys[0] - _pre))) * ADULTS_C * 1e6 / 1e12
     if d > 0:
         rec = min(1.0, max(d - float(wd["d"][max(t - 2, 0)]), 0.0) / d)
         for frac, recent in ((d * rec, True), (d * (1 - rec), False)):
@@ -348,7 +348,7 @@ def cmp_archetypes(wd, eqs, tgs):
             if wage == 0: y = max(fl + eqs[t], tgs[t]["floor_all"])
             elif disp and td is not None and t >= td:
                 y = float(_targeted(np.array([wage]), np.array([eqs[t]]), eqs[t], t - td < 2, tgs[t], fl)[0])
-            else: y = max(wage * widx + eqs[t], tgs[t]["floor_all"], fl)
+            else: y = max(wage * widx * (1 - tgs[t].get("wtax", 0.0)) + eqs[t], tgs[t]["floor_all"], fl)
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
     return out, (YEARS[td] if td is not None else None)
@@ -484,6 +484,7 @@ def run_plan(sp, pname, cap, decay, churn, stress=False):
     if sp.get("hook") is not None:        # site arm: a plan defined outside this file; default None changes nothing
         take, eq_cash, eq_vest, aid, tgs = sp["hook"](sp, wd, cap, decay, churn, take, eq_cash, eq_vest, aid, tgs, av)
         if _ZR_HOOK[0] is not None: zr = zr + _ZR_HOOK[0]; _ZR_HOOK[0] = None     # a hook's land tax (the composite's land part)
+        extra = extra - np.array([tgs[t].get("wtax", 0.0) for t in range(TC)]) * wd["W"]     # a flat charge on wages is revenue to the budget (zero for every plan without one)
     if sp.get("payout") is not None:      # referee: pay households only this share of what is collected; the rest stays with the Treasury
         eq_cash = eq_cash * sp["payout"]; eq_vest = eq_vest * sp["payout"]
     if sp.get("addbridge") and k != "prime":   # referee: the netted, capped wage bridge that Plan A-prime carries, granted to any plan
