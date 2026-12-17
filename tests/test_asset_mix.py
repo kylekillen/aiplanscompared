@@ -25,8 +25,11 @@ class AssetMix(unittest.TestCase):
         for w in ("little_happens", "fast", "very_fast", "explosive"):
             for p in ("none", "pick", "altman"):
                 v = am["professional_variants"][p][w]
-                # the no-savings variant reproduces the professional as published before the change
-                self.assertLessEqual(v["professional_no_savings"]["in_2040"]["low"], v["displaced_professional"]["in_2040"]["low"])
+                # the variant with no savings ends no better off in dollars (each figure is a multiple of its own 2025 income;
+                # the professional with savings also had what the savings earned)
+                wage = site["baseline_2025"]["professional_wage"]
+                self.assertLessEqual(v["professional_no_savings"]["in_2040"]["low"] * wage,
+                                     v["displaced_professional"]["in_2040"]["low"] * (wage + pro["income_from_assets_2025"]) * 1.000001)
             self.assertGreater(out["none"]["own_scale"][w]["classes"]["displaced_professional"]["in_2040"]["low"], 0.1)
 
     def test_published_results(self):

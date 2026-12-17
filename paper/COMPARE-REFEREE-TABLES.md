@@ -19,8 +19,8 @@ Plan A and the hybrid are shown under their cap; every other plan with no cap. E
 | 50% AI levy 2033 | 0.0% / 0% / $0 | 0.0% / 0% / $0 | 0.0% / 0% / $0 | 0.3% / 40% / $334 | 0.5% / 40% / $764 |
 | Altman 2.5%/yr + land | 4.5% / 496% / $4.9K | 5.4% / 636% / $6.0K | 6.2% / 787% / $7.1K | 7.3% / 1117% / $9.0K | 9.1% / 769% / $13.3K |
 | 25% capital levy + UBI | 0.0% / 0% / $0 | 10.7% / 1263% / $11.8K | 10.6% / 1353% / $12.2K | 10.6% / 1599% / $12.8K | 11.0% / 891% / $15.6K |
-| Triggered tiers | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.1% |
-| 75% bridge | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.1% | cost 0.6% |
+| Triggered tiers | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.0% |
+| 75% bridge | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.1% | cost 0.2% |
 | Plan A-prime | 9.2% / 1011% / $9.9K | 9.2% / 1086% / $10.2K | 9.8% / 1248% / $10.9K | 10.0% / 1397% / $11.7K | 11.0% / 732% / $14.8K |
 
 **middle (~10%/yr)**
@@ -36,8 +36,8 @@ Plan A and the hybrid are shown under their cap; every other plan with no cap. E
 | 50% AI levy 2033 | 0.0% / 0% / $0 | 0.0% / 0% / $0 | 0.0% / 0% / $0 | 0.4% / 40% / $596 | 0.4% / 40% / $1.3K |
 | Altman 2.5%/yr + land | 4.5% / 592% / $4.9K | 5.3% / 846% / $6.0K | 6.1% / 1055% / $7.2K | 6.8% / 812% / $10.9K | 7.9% / 1029% / $25.7K |
 | 25% capital levy + UBI | 0.0% / 0% / $0 | 10.6% / 1691% / $11.9K | 10.5% / 1835% / $12.4K | 10.8% / 1256% / $17.2K | 11.3% / 1340% / $35.8K |
-| Triggered tiers | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.1% | cost 0.1% |
-| 75% bridge | cost 0.0% | cost 0.0% | cost 0.2% | cost 0.8% | cost 1.1% |
+| Triggered tiers | cost 0.0% | cost 0.0% | cost 0.0% | cost 0.1% | cost 0.0% |
+| 75% bridge | cost 0.0% | cost 0.0% | cost 0.1% | cost 0.6% | cost 0.1% |
 | Plan A-prime | 9.1% / 1213% / $10.0K | 9.1% / 1456% / $10.3K | 10.1% / 1759% / $11.5K | 12.4% / 1006% / $17.5K | 13.3% / 605% / $36.1K |
 
 **measured elasticity (~20%/yr)**
@@ -54,7 +54,7 @@ Plan A and the hybrid are shown under their cap; every other plan with no cap. E
 | Altman 2.5%/yr + land | 4.6% / 615% / $5.2K | 5.8% / 353% / $8.2K | 9.8% / 118% / $26.6K | 27.2% / 1014% / $150.0K | 32.1% / 69613% / $198.7K |
 | 25% capital levy + UBI | 0.0% / 0% / $0 | 11.8% / 717% / $16.5K | 17.6% / 212% / $47.5K | 24.7% / 858% / $135.7K | 25.0% / 45682% / $154.6K |
 | Triggered tiers | cost 0.0% | cost 0.1% | cost 0.6% | cost 1.1% / $1.1K | cost 0.7% / $18 |
-| 75% bridge | cost 0.3% | cost 0.9% | cost 1.7% | cost 2.9% | cost 5.8% |
+| 75% bridge | cost 0.2% | cost 0.6% | cost 1.3% | cost 2.9% | cost 5.8% |
 | Plan A-prime | 9.4% / 1264% / $10.6K | 10.6% / 645% / $14.9K | 33.9% / 410% / $70.4K | 38.2% / 712% / $180.6K | 33.3% / 10492% / $203.9K |
 
 **authors (~90%/yr)**
@@ -71,59 +71,59 @@ Plan A and the hybrid are shown under their cap; every other plan with no cap. E
 | Altman 2.5%/yr + land | 4.4% / 586% / $4.9K | 5.0% / 298% / $7.1K | 6.2% / 61% / $21.6K | 10.5% / 42% / $493.4K | 14.4% / 116% / $13.05M |
 | 25% capital levy + UBI | 0.0% / 0% / $0 | 11.2% / 668% / $15.8K | 15.3% / 150% / $52.3K | 22.7% / 89% / $989.1K | 21.8% / 165% / $18.28M |
 | Triggered tiers | cost 0.0% | cost 0.1% | cost 0.5% | cost 0.1% / $100.1K | cost 0.0% / $889.4K |
-| 75% bridge | cost 0.3% | cost 0.9% | cost 1.3% | cost 0.3% | cost 0.0% |
+| 75% bridge | cost 0.2% | cost 0.6% | cost 1.0% | cost 0.2% | cost 0.0% |
 | Plan A-prime | 9.2% / 1230% / $10.3K | 9.7% / 577% / $13.8K | 40.0% / 390% / $92.5K | 59.5% / 206% / $992.4K | 55.9% / 255% / $13.10M |
 
 ## R2. As enacted: Plan A and the hybrid bring the cap, every rival runs without one (16 scenarios: pace x deal x churn)
 
 | Plan | Median welfare 2028-40: max regret / mean / best-in | Median 2032-40: max / mean / best-in | Bottom half: max / mean / best-in | Worst-off: max / mean / best-in | Best-in with both hybrids excluded (median 28-40 / 32-40) | Beats Plan A, median 28-40 / 32-40 (of 16) |
 |---|---|---|---|---|---|---|
-| No plan | 0.77 / 0.31 / 0 | 0.87 / 0.35 / 0 | 0.84 / 0.47 / 0 | 0.83 / 0.60 / 0 | 0 / 0 | 8 / 8 |
-| Plan A | 0.68 / 0.29 / 0 | 0.79 / 0.34 / 0 | 0.76 / 0.41 / 0 | 0.80 / 0.56 / 0 | 0 / 0 | - |
-| 5% gift (OpenAI) | 0.77 / 0.31 / 0 | 0.87 / 0.35 / 0 | 0.84 / 0.47 / 0 | 0.83 / 0.57 / 0 | 0 / 0 | 10 / 9 |
-| 20% index, bought 2027 | 0.64 / 0.22 / 0 | 0.76 / 0.26 / 0 | 0.72 / 0.34 / 0 | 0.57 / 0.46 / 0 | 1 / 1 | 14 / 14 |
-| 20% index, bought 2033 | 0.77 / 0.30 / 0 | 0.87 / 0.34 / 0 | 0.84 / 0.45 / 0 | 0.83 / 0.57 / 0 | 0 / 0 | 11 / 11 |
-| 50% AI levy 2027 (Sanders) | 0.74 / 0.29 / 0 | 0.85 / 0.33 / 0 | 0.82 / 0.42 / 0 | 0.59 / 0.53 / 0 | 0 / 0 | 11 / 11 |
-| 50% AI levy 2033 | 0.74 / 0.29 / 0 | 0.85 / 0.34 / 0 | 0.82 / 0.42 / 0 | 0.59 / 0.54 / 0 | 0 / 0 | 10 / 10 |
-| Altman 2.5%/yr + land | 0.21 / 0.08 / 0 | 0.27 / 0.08 / 0 | 0.36 / 0.14 / 0 | 0.32 / 0.26 / 0 | 5 / 9 | 16 / 16 |
-| 25% capital levy + UBI | 0.25 / 0.07 / 0 | 0.33 / 0.09 / 4 | 0.29 / 0.10 / 2 | 0.57 / 0.52 / 0 | 10 / 6 | 16 / 16 |
-| Triggered tiers | 0.68 / 0.29 / 0 | 0.79 / 0.33 / 0 | 0.77 / 0.44 / 0 | 0.59 / 0.54 / 0 | 0 / 0 | 11 / 11 |
-| 75% bridge | 0.61 / 0.28 / 0 | 0.73 / 0.33 / 0 | 0.79 / 0.45 / 0 | 0.83 / 0.60 / 0 | 0 / 0 | 15 / 15 |
-| Plan A-prime | 0.14 / 0.03 / 5 | 0.20 / 0.04 / 5 | 0.06 / 0.01 / 8 | 0.00 / 0.00 / 16 | - / - | 16 / 16 |
-| Hybrid without Plan A | 0.04 / 0.01 / 11 | 0.05 / 0.01 / 7 | 0.09 / 0.02 / 6 | 0.01 / 0.00 / 0 | - / - | 16 / 16 |
+| No plan | 0.77 / 0.32 / 0 | 0.87 / 0.36 / 0 | 0.84 / 0.46 / 0 | 0.83 / 0.62 / 0 | 0 / 0 | 8 / 8 |
+| Plan A | 0.68 / 0.30 / 0 | 0.80 / 0.35 / 0 | 0.76 / 0.40 / 0 | 0.80 / 0.58 / 0 | 0 / 0 | - |
+| 5% gift (OpenAI) | 0.77 / 0.31 / 0 | 0.87 / 0.36 / 0 | 0.84 / 0.46 / 0 | 0.66 / 0.56 / 0 | 0 / 0 | 9 / 9 |
+| 20% index, bought 2027 | 0.65 / 0.22 / 0 | 0.76 / 0.26 / 0 | 0.72 / 0.33 / 0 | 0.56 / 0.46 / 0 | 1 / 1 | 14 / 14 |
+| 20% index, bought 2033 | 0.77 / 0.30 / 0 | 0.87 / 0.35 / 0 | 0.84 / 0.44 / 0 | 0.83 / 0.58 / 0 | 0 / 0 | 10 / 10 |
+| 50% AI levy 2027 (Sanders) | 0.74 / 0.30 / 0 | 0.85 / 0.34 / 0 | 0.82 / 0.41 / 0 | 0.59 / 0.54 / 0 | 0 / 0 | 10 / 10 |
+| 50% AI levy 2033 | 0.74 / 0.30 / 0 | 0.85 / 0.34 / 0 | 0.82 / 0.42 / 0 | 0.59 / 0.55 / 0 | 0 / 0 | 10 / 10 |
+| Altman 2.5%/yr + land | 0.21 / 0.08 / 0 | 0.26 / 0.09 / 0 | 0.33 / 0.13 / 0 | 0.32 / 0.26 / 0 | 6 / 9 | 16 / 16 |
+| 25% capital levy + UBI | 0.25 / 0.07 / 0 | 0.33 / 0.09 / 4 | 0.28 / 0.10 / 2 | 0.57 / 0.54 / 0 | 9 / 6 | 16 / 16 |
+| Triggered tiers | 0.68 / 0.29 / 0 | 0.79 / 0.34 / 0 | 0.77 / 0.43 / 0 | 0.59 / 0.55 / 0 | 0 / 0 | 10 / 10 |
+| 75% bridge | 0.61 / 0.29 / 0 | 0.73 / 0.34 / 0 | 0.79 / 0.45 / 0 | 0.83 / 0.62 / 0 | 0 / 0 | 14 / 14 |
+| Plan A-prime | 0.14 / 0.03 / 4 | 0.20 / 0.04 / 4 | 0.07 / 0.01 / 8 | 0.00 / 0.00 / 16 | - / - | 16 / 16 |
+| Hybrid without Plan A | 0.04 / 0.01 / 12 | 0.05 / 0.01 / 8 | 0.07 / 0.02 / 6 | 0.01 / 0.00 / 0 | - / - | 16 / 16 |
 
 Authors' pace, deal holds, old equity keeps value, each plan in its own world:
 
 | Plan | Median welfare 2028-40 | 2032-40 | GDP 2040, $T | Worst-off real income |
 |---|---|---|---|---|
-| No plan | 5.09 | 9.58 | 24035 | $3.0K |
-| Plan A | 5.09 | 9.58 | 7600 | $7.9K |
-| 5% gift (OpenAI) | 5.13 | 9.69 | 24035 | $7.0K |
-| 20% index, bought 2027 | 6.26 | 12.51 | 24035 | $11.1K |
-| 20% index, bought 2033 | 5.27 | 10.07 | 24035 | $7.4K |
-| 50% AI levy 2027 (Sanders) | 5.40 | 10.37 | 17991 | $7.9K |
-| 50% AI levy 2033 | 5.35 | 10.27 | 17991 | $7.7K |
-| Altman 2.5%/yr + land | 6.18 | 12.28 | 21791 | $12.3K |
-| 25% capital levy + UBI | 7.11 | 14.68 | 20080 | $8.0K |
-| Triggered tiers | 5.28 | 10.07 | 24035 | $7.7K |
-| 75% bridge | 5.13 | 9.62 | 24035 | $3.0K |
-| Plan A-prime | 6.42 | 12.52 | 7522 | $18.1K |
-| Hybrid without Plan A | 7.23 | 14.87 | 21150 | $18.1K |
+| No plan | 4.29 | 7.48 | 24035 | $3.0K |
+| Plan A | 4.76 | 8.70 | 7600 | $7.9K |
+| 5% gift (OpenAI) | 4.34 | 7.60 | 24035 | $7.9K |
+| 20% index, bought 2027 | 5.61 | 10.67 | 24035 | $11.1K |
+| 20% index, bought 2033 | 4.51 | 8.03 | 24035 | $7.7K |
+| 50% AI levy 2027 (Sanders) | 4.74 | 8.57 | 17991 | $7.9K |
+| 50% AI levy 2033 | 4.68 | 8.49 | 17991 | $7.7K |
+| Altman 2.5%/yr + land | 5.60 | 10.65 | 21791 | $12.3K |
+| 25% capital levy + UBI | 6.63 | 13.26 | 20080 | $8.0K |
+| Triggered tiers | 4.50 | 8.01 | 24035 | $7.7K |
+| 75% bridge | 4.31 | 7.51 | 24035 | $3.0K |
+| Plan A-prime | 6.19 | 11.90 | 7522 | $18.1K |
+| Hybrid without Plan A | 6.75 | 13.49 | 21150 | $18.1K |
 
 ## R3. The fixes granted to Plan A, granted to everyone
 
 | Plan | 32 worlds, median 2028-40: max regret / mean / best-in | 32 worlds, worst-off: max / mean | As enacted (16), median 2028-40: max / mean / best-in | Beats fixed Plan A: 32 worlds / as enacted |
 |---|---|---|---|---|
-| No plan | 0.77 / 0.33 / 0 | 0.83 / 0.59 | 0.77 / 0.30 / 0 | 0 / 9 |
-| Plan A | 0.76 / 0.29 / 0 | 0.83 / 0.58 | 0.68 / 0.28 / 0 | 2 / 2 |
-| Plan A with its granted fixes (fixed 60% share + netted 50% bridge) | 0.65 / 0.28 / 0 | 0.83 / 0.58 | 0.62 / 0.27 / 0 | - |
-| 25% capital levy + UBI + same bridge | 0.26 / 0.09 / 0 | 0.57 / 0.52 | 0.25 / 0.06 / 5 | 32 / 16 |
-| Altman + same bridge | 0.41 / 0.10 / 0 | 0.29 / 0.25 | 0.21 / 0.07 / 0 | 30 / 16 |
-| Sanders, shares vested in personal accounts + same bridge | 0.65 / 0.27 / 0 | 0.59 / 0.52 | 0.65 / 0.25 / 0 | 16 / 11 |
-| 20% index bought 2027 + same bridge | 0.64 / 0.24 / 0 | 0.56 / 0.40 | 0.64 / 0.21 / 1 | 24 / 13 |
-| Tiers with Tier 1 capital accounts seeded from 2027 (10% of AI firms, ASSUMED) | 0.67 / 0.30 / 0 | 0.59 / 0.53 | 0.68 / 0.28 / 0 | 7 / 9 |
-| 75% bridge | 0.65 / 0.30 / 0 | 0.83 / 0.59 | 0.61 / 0.27 / 0 | 18 / 13 |
-| Plan A-prime | 0.00 / 0.00 / 32 | 0.00 / 0.00 | 0.10 / 0.01 / 10 | 32 / 16 |
+| No plan | 0.77 / 0.34 / 0 | 0.83 / 0.61 | 0.77 / 0.30 / 0 | 0 / 8 |
+| Plan A | 0.76 / 0.30 / 0 | 0.83 / 0.60 | 0.68 / 0.29 / 0 | 3 / 3 |
+| Plan A with its granted fixes (fixed 60% share + netted 50% bridge) | 0.65 / 0.28 / 0 | 0.83 / 0.60 | 0.62 / 0.28 / 0 | - |
+| 25% capital levy + UBI + same bridge | 0.26 / 0.09 / 0 | 0.57 / 0.54 | 0.25 / 0.06 / 6 | 32 / 16 |
+| Altman + same bridge | 0.42 / 0.10 / 0 | 0.29 / 0.26 | 0.20 / 0.06 / 0 | 30 / 16 |
+| Sanders, shares vested in personal accounts + same bridge | 0.65 / 0.28 / 0 | 0.59 / 0.53 | 0.65 / 0.26 / 0 | 16 / 11 |
+| 20% index bought 2027 + same bridge | 0.65 / 0.24 / 0 | 0.56 / 0.41 | 0.64 / 0.21 / 1 | 24 / 14 |
+| Tiers with Tier 1 capital accounts seeded from 2027 (10% of AI firms, ASSUMED) | 0.67 / 0.31 / 0 | 0.59 / 0.55 | 0.67 / 0.28 / 0 | 9 / 10 |
+| 75% bridge | 0.69 / 0.31 / 0 | 0.83 / 0.61 | 0.61 / 0.28 / 0 | 17 / 12 |
+| Plan A-prime | 0.00 / 0.00 / 32 | 0.00 / 0.00 | 0.07 / 0.01 / 9 | 32 / 16 |
 
 ## R4. Scale: the instrument separated from the ambition
 
@@ -133,57 +133,57 @@ Plan A in its own world (authors' pace, cap binds, deal holds), 2032-40: collect
 
 **Full match**
 
-| Rival | Size needed | Feasible | Collected / paid, share of GDP | 32 worlds: beats Plan A / loses (median 28-40) | same, 2032-40 | As enacted (16): beats / loses (median 28-40) | same, 2032-40 | Plan A's own world: median 2032-40 (Plan A = 9.58) | GDP 2040, authors' pace, no cap, $T |
+| Rival | Size needed | Feasible | Collected / paid, share of GDP | 32 worlds: beats Plan A / loses (median 28-40) | same, 2032-40 | As enacted (16): beats / loses (median 28-40) | same, 2032-40 | Plan A's own world: median 2032-40 (Plan A = 8.70) | GDP 2040, authors' pace, no cap, $T |
 |---|---|---|---|---|---|---|---|---|---|
-| Capital-income levy + dividend | capital-income levy rate 40.8% | yes | 38.8% / 24.6% | 29 / 3 | 29 / 3 | 16 / 0 | 16 / 0 | 8.91 | 17051 |
-| Share levy on all companies | share of all corporate equity 70.8% | yes | 38.8% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 9.10 | 10488 |
-| Share levy on AI firms (Sanders' base) | share of AI-firm equity 100.0% | no | 19.5% / 12.5% | 5 / 27 | 5 / 27 | 0 / 16 | 0 / 16 | 7.32 | 8138 |
-| Altman share-and-land levy | annual share-and-land levy rate 11.8% | yes | 38.8% / 24.5% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 8.32 | 19443 |
+| Capital-income levy + dividend | capital-income levy rate 40.8% | yes | 38.8% / 24.6% | 29 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 8.09 | 17051 |
+| Share levy on all companies | share of all corporate equity 70.8% | yes | 38.8% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 8.26 | 10488 |
+| Share levy on AI firms (Sanders' base) | share of AI-firm equity 100.0% | no | 19.5% / 12.5% | 5 / 27 | 5 / 27 | 0 / 16 | 0 / 16 | 6.27 | 8138 |
+| Altman share-and-land levy | annual share-and-land levy rate 11.8% | yes | 38.8% / 24.5% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 7.55 | 19443 |
 
 **Payout match**
 
-| Rival | Size needed | Feasible | Collected / paid, share of GDP | 32 worlds: beats Plan A / loses (median 28-40) | same, 2032-40 | As enacted (16): beats / loses (median 28-40) | same, 2032-40 | Plan A's own world: median 2032-40 (Plan A = 9.58) | GDP 2040, authors' pace, no cap, $T |
+| Rival | Size needed | Feasible | Collected / paid, share of GDP | 32 worlds: beats Plan A / loses (median 28-40) | same, 2032-40 | As enacted (16): beats / loses (median 28-40) | same, 2032-40 | Plan A's own world: median 2032-40 (Plan A = 8.70) | GDP 2040, authors' pace, no cap, $T |
 |---|---|---|---|---|---|---|---|---|---|
-| Capital-income levy + dividend | capital-income levy rate 26.0% | yes | 24.7% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 9.52 | 19909 |
-| Share levy on all companies | share of all corporate equity 45.0% | yes | 24.7% / 24.7% | 31 / 1 | 31 / 1 | 16 / 0 | 16 / 0 | 9.67 | 16645 |
-| Share levy on AI firms (Sanders' base) | share of AI-firm equity 100.0% | no | 19.5% / 19.5% | 9 / 23 | 9 / 23 | 3 / 13 | 3 / 13 | 8.94 | 8138 |
-| Altman share-and-land levy | annual share-and-land levy rate 6.3% | yes | 24.7% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 8.48 | 21372 |
+| Capital-income levy + dividend | capital-income levy rate 26.0% | yes | 24.7% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 8.57 | 19909 |
+| Share levy on all companies | share of all corporate equity 45.0% | yes | 24.7% / 24.7% | 30 / 2 | 31 / 1 | 16 / 0 | 16 / 0 | 8.71 | 16645 |
+| Share levy on AI firms (Sanders' base) | share of AI-firm equity 100.0% | no | 19.5% / 19.5% | 10 / 22 | 10 / 22 | 4 / 12 | 4 / 12 | 7.90 | 8138 |
+| Altman share-and-land levy | annual share-and-land levy rate 6.3% | yes | 24.7% / 24.7% | 30 / 2 | 30 / 2 | 16 / 0 | 16 / 0 | 7.62 | 21372 |
 
 Head-to-head against Plan A by scale (worlds the rival wins / worlds Plan A wins, of 32):
 
 | Rival | Metric | Authors' or assumed scale | First-pass take match | Full match | Payout match |
 |---|---|---|---|---|---|
-| 25% capital levy + UBI | median welfare 2028-40 | 32 / 0 | 32 / 0 | 29 / 3 | 30 / 2 |
-| 50% AI levy 2027 (Sanders) | median welfare 2028-40 | 12 / 19 | 15 / 17 | 5 / 27 | 9 / 23 |
+| 25% capital levy + UBI | median welfare 2028-40 | 31 / 1 | 32 / 0 | 29 / 2 | 30 / 2 |
+| 50% AI levy 2027 (Sanders) | median welfare 2028-40 | 12 / 19 | 16 / 16 | 5 / 27 | 10 / 22 |
 | Altman 2.5%/yr + land | median welfare 2028-40 | 30 / 2 | 32 / 0 | 30 / 2 | 30 / 2 |
-| 25% capital levy + UBI | median welfare 2032-40 | 30 / 2 | 32 / 0 | 29 / 3 | 30 / 2 |
-| 50% AI levy 2027 (Sanders) | median welfare 2032-40 | 9 / 23 | 9 / 23 | 5 / 27 | 9 / 23 |
+| 25% capital levy + UBI | median welfare 2032-40 | 30 / 2 | 32 / 0 | 30 / 2 | 30 / 2 |
+| 50% AI levy 2027 (Sanders) | median welfare 2032-40 | 9 / 23 | 10 / 22 | 5 / 27 | 10 / 22 |
 | Altman 2.5%/yr + land | median welfare 2032-40 | 30 / 2 | 32 / 0 | 30 / 2 | 30 / 2 |
 | 25% capital levy + UBI | bottom-half welfare 2028-40 | 32 / 0 | 32 / 0 | 30 / 2 | 30 / 2 |
-| 50% AI levy 2027 (Sanders) | bottom-half welfare 2028-40 | 18 / 14 | 22 / 10 | 10 / 22 | 18 / 14 |
+| 50% AI levy 2027 (Sanders) | bottom-half welfare 2028-40 | 18 / 14 | 21 / 11 | 10 / 22 | 18 / 14 |
 | Altman 2.5%/yr + land | bottom-half welfare 2028-40 | 30 / 2 | 32 / 0 | 30 / 2 | 30 / 2 |
 
 ## R5. Plan A's permit money by timing convention (32 worlds, hybrid excluded from best-in counts)
 
 | Lag | Plan A cheque 2035 | Permit revenue / machine income 2032-39 | Plan A best-in: median 28-40 / 32-40 | Capital levy beats Plan A / loses, 2032-40 | Altman beats / loses, 2032-40 | Plan A's own world, median 2032-40: Plan A / capital levy / Altman / Sanders |
 |---|---|---|---|---|---|---|
-| lag=0.5 | $793.1K | 1.55 | 0 / 2 | 30 / 2 | 30 / 2 | 9.58 / 9.35 / 7.36 / 6.89 |
-| lag=1.0 | $363.1K | 0.66 | 0 / 0 | 32 / 0 | 32 / 0 | 7.04 / 9.35 / 7.36 / 6.89 |
+| lag=0.5 | $793.1K | 1.55 | 1 / 2 | 30 / 2 | 30 / 2 | 8.70 / 8.40 / 6.39 / 5.80 |
+| lag=1.0 | $363.1K | 0.66 | 0 / 0 | 32 / 0 | 32 / 0 | 5.96 / 8.40 / 6.39 / 5.80 |
 
 ## R6. Plan A's stress tests applied to the rivals (32 worlds; rivals at authors' or assumed scale)
 
 | Variant | Smallest worst case, hybrid excluded (28-40 / 32-40) | Worlds won, hybrid excluded (28-40) | Max regret with the hybrid excluded: Plan A / capital levy / Altman; then the hybrid's own (28-40) | Capital levy beats Plan A / loses (28-40; 32-40) | Altman beats / loses (28-40; 32-40) | Sanders beats / loses (28-40) |
 |---|---|---|---|---|---|---|
-| baseline | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 11, 25% capital levy + UBI 20 | 0.73 / 0.16 / 0.21 / 0.00 | 32 / 0; 30 / 2 | 30 / 2; 30 / 2 | 12 / 19 |
-| levies reach net income only (60% of gross on capital and machines) | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 1, Altman 2.5%/yr + land 19, 25% capital levy + UBI 10 | 0.73 / 0.17 / 0.28 / 0.00 | 30 / 2; 30 / 2 | 30 / 2; 30 / 2 | 6 / 25 |
-| levies avoided 40%, permits not at all | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 3, Altman 2.5%/yr + land 18, 25% capital levy + UBI 9 | 0.64 / 0.20 / 0.33 / 0.05 | 29 / 3; 29 / 3 | 30 / 2; 29 / 3 | 6 / 25 |
-| permits avoided 40%, levies not at all | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 11, 25% capital levy + UBI 20 | 0.73 / 0.16 / 0.21 / 0.00 | 32 / 0; 32 / 0 | 30 / 2; 30 / 2 | 15 / 16 |
-| levies slow the machine build from 2029 | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 2, Altman 2.5%/yr + land 11, 25% capital levy + UBI 17 | 0.73 / 0.16 / 0.23 / 0.00 | 30 / 2; 30 / 2 | 30 / 2; 30 / 2 | 9 / 23 |
-| very strong behavioural response (EPS=2) | Altman 2.5%/yr + land / Altman 2.5%/yr + land | Plan A 2, 20% index, bought 2027 3, Altman 2.5%/yr + land 18, 25% capital levy + UBI 9 | 0.72 / 0.24 / 0.22 / 0.09 | 29 / 3; 26 / 6 | 30 / 2; 30 / 2 | 4 / 28 |
-| durability applied evenly: vesting fails and share levies stop accruing at decay | 25% capital levy + UBI / 25% capital levy + UBI | Altman 2.5%/yr + land 5, 25% capital levy + UBI 27 | 0.73 / 0.03 / 0.21 / 0.00 | 32 / 0; 30 / 2 | 29 / 3; 29 / 3 | 12 / 19 |
-| permit timing feasible (lag 1) | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 11, 25% capital levy + UBI 20 | 0.73 / 0.16 / 0.21 / 0.00 | 32 / 0; 32 / 0 | 32 / 0; 32 / 0 | 18 / 13 |
-| everything against the levies at once | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 7, 20% index, bought 2027 9, Altman 2.5%/yr + land 7, 25% capital levy + UBI 9 | 0.54 / 0.32 / 0.41 / 0.18 | 17 / 15; 15 / 17 | 20 / 12; 16 / 16 | 4 / 28 |
-| everything against the permit at once | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 10, 25% capital levy + UBI 21 | 0.73 / 0.17 / 0.21 / 0.00 | 32 / 0; 32 / 0 | 32 / 0; 32 / 0 | 23 / 9 |
+| baseline | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 1, 20% index, bought 2027 1, Altman 2.5%/yr + land 13, 25% capital levy + UBI 17 | 0.73 / 0.16 / 0.23 / 0.00 | 31 / 1; 30 / 2 | 30 / 2; 30 / 2 | 12 / 19 |
+| levies reach net income only (60% of gross on capital and machines) | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 1, Altman 2.5%/yr + land 19, 25% capital levy + UBI 10 | 0.73 / 0.17 / 0.30 / 0.00 | 30 / 2; 30 / 2 | 30 / 2; 30 / 2 | 6 / 26 |
+| levies avoided 40%, permits not at all | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 3, Altman 2.5%/yr + land 18, 25% capital levy + UBI 9 | 0.65 / 0.21 / 0.35 / 0.06 | 30 / 2; 30 / 2 | 30 / 2; 30 / 2 | 6 / 26 |
+| permits avoided 40%, levies not at all | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 13, 25% capital levy + UBI 18 | 0.73 / 0.16 / 0.22 / 0.00 | 32 / 0; 32 / 0 | 30 / 2; 30 / 2 | 16 / 15 |
+| levies slow the machine build from 2029 | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 2, 20% index, bought 2027 1, Altman 2.5%/yr + land 15, 25% capital levy + UBI 14 | 0.73 / 0.16 / 0.24 / 0.00 | 30 / 2; 30 / 2 | 30 / 2; 30 / 2 | 9 / 23 |
+| very strong behavioural response (EPS=2) | Altman 2.5%/yr + land / Altman 2.5%/yr + land | Plan A 2, 20% index, bought 2027 3, Altman 2.5%/yr + land 18, 25% capital levy + UBI 9 | 0.73 / 0.25 / 0.24 / 0.08 | 29 / 3; 27 / 5 | 30 / 2; 30 / 2 | 4 / 28 |
+| durability applied evenly: vesting fails and share levies stop accruing at decay | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 1, Altman 2.5%/yr + land 5, 25% capital levy + UBI 26 | 0.73 / 0.03 / 0.23 / 0.00 | 31 / 1; 30 / 2 | 30 / 2; 29 / 3 | 12 / 19 |
+| permit timing feasible (lag 1) | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 13, 25% capital levy + UBI 18 | 0.73 / 0.16 / 0.22 / 0.00 | 32 / 0; 32 / 0 | 32 / 0; 32 / 0 | 18 / 13 |
+| everything against the levies at once | 25% capital levy + UBI / 25% capital levy + UBI | Plan A 7, 20% index, bought 2027 9, Altman 2.5%/yr + land 7, 25% capital levy + UBI 9 | 0.54 / 0.34 / 0.43 / 0.18 | 17 / 15; 15 / 16 | 20 / 12; 16 / 16 | 4 / 28 |
+| everything against the permit at once | 25% capital levy + UBI / 25% capital levy + UBI | 20% index, bought 2027 1, Altman 2.5%/yr + land 10, 25% capital levy + UBI 21 | 0.73 / 0.17 / 0.22 / 0.00 | 32 / 0; 32 / 0 | 32 / 0; 32 / 0 | 23 / 9 |
 
 ## R7. The rivals' own arithmetic
 
@@ -207,37 +207,37 @@ Head-to-head against Plan A by scale (worlds the rival wins / worlds Plan A wins
 
 **OpenAI's offer.** READ: 5 percent of OpenAI, $42.6 billion. DERIVED: $142 per adult once, or $7.12 a year at a 5 percent payout. The model is more generous than the offer: it gives the fund 5 percent of every named developer.
 
-**A 75 percent wage bridge.** Model cost at the authors' pace, no cap: 2028: $0.09T (0.3% of GDP), 2030: $0.36T (0.9% of GDP), 2032: $1.39T (1.3% of GDP), 2035: $4.76T (0.3% of GDP), 2040: $10.62T (0.0% of GDP).
+**A 75 percent wage bridge.** Model cost at the authors' pace, no cap: 2028: $0.08T (0.2% of GDP), 2030: $0.27T (0.6% of GDP), 2032: $1.03T (1.0% of GDP), 2035: $2.51T (0.2% of GDP), 2040: $1.08T (0.0% of GDP).
 
 **Anthropic and DeepMind tiers.** READ: trigger levels only. Real income of a displaced $60,000 worker, no cap, deal holds; as first modeled, then with Tier 1 capital accounts seeded in 2027 (10 percent of AI firms, ASSUMED):
 
 | Pace | Tier 2 / Tier 3 year | As first modeled 2030 / 2032 / 2035 / 2040 | With Tier 1 accounts | Cost, share of GDP 2032 / 2035 / 2040 |
 |---|---|---|---|---|
-| Cowen (+0.5pt) | None / None | $64.4K / $66.3K / $70.2K / $80.2K | $64.5K / $66.4K / $70.3K / $80.3K | 0.0% / 0.0% / 0.1% |
-| middle (~10%/yr) | 2037 / None | $65.5K / $68.6K / $7.9K / $11.6K | $65.6K / $68.7K / $7.9K / $11.6K | 0.0% / 0.1% / 0.1% |
-| measured elasticity (~20%/yr) | 2032 / 2033 | $7.9K / $11.7K / $15.1K / $15.1K | $7.9K / $11.7K / $15.1K / $15.1K | 0.6% / 1.1% / 0.7% |
-| authors (~90%/yr) | 2032 / 2033 | $7.9K / $11.6K / $40.3K / $169.1K | $7.9K / $11.6K / $40.3K / $169.1K | 0.5% / 0.1% / 0.0% |
+| Cowen (+0.5pt) | None / None | $64.4K / $66.3K / $70.2K / $79.3K | $64.5K / $66.4K / $70.3K / $79.5K | 0.0% / 0.0% / 0.0% |
+| middle (~10%/yr) | None / None | $65.5K / $68.6K / $7.9K / $107.9K | $65.6K / $68.7K / $7.9K / $108.1K | 0.0% / 0.1% / 0.0% |
+| measured elasticity (~20%/yr) | 2032 / 2033 | $7.9K / $53.5K / $15.1K / $15.1K | $7.9K / $54.9K / $15.1K / $15.1K | 0.6% / 1.1% / 0.7% |
+| authors (~90%/yr) | 2032 / 2033 | $7.9K / $84.7K / $246.9K / $3.03M | $7.9K / $86.8K / $246.9K / $3.03M | 0.5% / 0.1% / 0.0% |
 
 ## R8. Size against regret, and what the hybrid's parts do
 
-Rank correlation between a plan's size and its mean regret across the twelve plans: -0.99.
+Rank correlation between a plan's size and its mean regret across the twelve plans: -1.0.
 
 | Plan | Share of GDP the plan handles, 2028-40, mean over 32 worlds | Largest | Mean regret, median welfare | Max regret |
 |---|---|---|---|---|
-| No plan | 0.1% | 0.3% | 0.33 | 0.77 |
-| Plan A | 3.4% | 38.6% | 0.29 | 0.76 |
-| 5% gift (OpenAI) | 0.2% | 0.4% | 0.33 | 0.77 |
+| No plan | 0.1% | 0.3% | 0.34 | 0.77 |
+| Plan A | 3.4% | 38.6% | 0.30 | 0.76 |
+| 5% gift (OpenAI) | 0.1% | 0.4% | 0.34 | 0.77 |
 | 20% index, bought 2027 | 3.7% | 10.6% | 0.24 | 0.65 |
-| 20% index, bought 2033 | 0.6% | 2.0% | 0.32 | 0.77 |
+| 20% index, bought 2033 | 0.6% | 2.0% | 0.33 | 0.77 |
 | 50% AI levy 2027 (Sanders) | 2.7% | 9.7% | 0.30 | 0.73 |
-| 50% AI levy 2033 | 2.5% | 9.7% | 0.30 | 0.73 |
-| Altman 2.5%/yr + land | 13.3% | 24.9% | 0.10 | 0.41 |
+| 50% AI levy 2033 | 2.5% | 9.7% | 0.31 | 0.74 |
+| Altman 2.5%/yr + land | 13.3% | 24.9% | 0.10 | 0.42 |
 | 25% capital levy + UBI | 16.6% | 23.7% | 0.09 | 0.26 |
 | Triggered tiers | 0.7% | 2.0% | 0.31 | 0.67 |
-| 75% bridge | 0.9% | 3.8% | 0.30 | 0.65 |
+| 75% bridge | 0.8% | 3.8% | 0.31 | 0.69 |
 | Plan A-prime | 20.7% | 56.8% | 0.00 | 0.00 |
 
-Hybrid with the permit auction against the same package without it, both under the cap (median welfare 2028-40, ratio): Cowen (+0.5pt) 1.00 to 1.00; middle (~10%/yr) 1.00 to 1.01; measured elasticity (~20%/yr) 1.04 to 1.06; authors (~90%/yr) 1.10 to 1.34.
+Hybrid with the permit auction against the same package without it, both under the cap (median welfare 2028-40, ratio): Cowen (+0.5pt) 1.00 to 1.00; middle (~10%/yr) 1.00 to 1.01; measured elasticity (~20%/yr) 1.04 to 1.06; authors (~90%/yr) 1.10 to 1.36.
 
-Hybrid with cap and permits against the same levy package with no cap at all (as enacted, ratio of median welfare 2028-40; ratio of 2040 GDP): Cowen (+0.5pt) 1.00 to 1.00; GDP 0.98; middle (~10%/yr) 0.98 to 0.98; GDP 0.93; measured elasticity (~20%/yr) 1.02 to 1.04; GDP 0.99; authors (~90%/yr) 0.86 to 1.00; GDP 0.36.
+Hybrid with cap and permits against the same levy package with no cap at all (as enacted, ratio of median welfare 2028-40; ratio of 2040 GDP): Cowen (+0.5pt) 1.00 to 1.00; GDP 0.98; middle (~10%/yr) 0.98 to 0.98; GDP 0.93; measured elasticity (~20%/yr) 1.02 to 1.04; GDP 0.99; authors (~90%/yr) 0.86 to 0.98; GDP 0.36.
 

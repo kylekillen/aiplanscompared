@@ -331,6 +331,7 @@ for nm, T, tg_, p_ in (("low", R2["ADOPT_YEARS_LOW"], R2["GROWTH_LOW"], {}), ("m
     PACE_C["slow_" + nm + "_freeze"] = dict(pace=None, p=dict(p_), paths=_slow_paths(T, g_), d=_attrition)
 # end state: a quarter of the freed labor is not reabsorbed (READ: 75% is), so the jobless share is a quarter of the automated share
 PACE_C["slow_end_state"]["d"] = lambda b: (1 - R2["END_REABSORBED"]) * np.maximum(b - 0.05, 0.0)
+PACE_C["slow_end_state"]["no_entry"] = True     # free entry: his share left without work stays out (compare.work_pay)
 _f = R2["TASKS_AUTOMATED_END"]; _r = R2["END_REABSORBED"]; _rho = (R2["END_SIGMA"] - 1) / R2["END_SIGMA"]
 SLOW_PACES = [("slow_low", "slow path (4 percent a year, adoption over 40 years)"), ("slow_mid", "middle path (6 percent a year, adoption over 30 years)"), ("slow_high", "high path (8 percent a year, adoption over 20 years)")]
 SLOW_YEARS = (2035, 2040, 2050, 2060); SLOW_WINS = ((2028, 2040), (2028, 2060))

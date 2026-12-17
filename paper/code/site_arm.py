@@ -357,9 +357,13 @@ def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
             a = float(ainc[nm][t]) if (ainc is not None and nm in ainc) else 0.0     # asset mix: income from what the household owns
             fl = exist_floor(wd, t)      # today's safety net that year (compare.py; kept at its buying power since this change)
             if wage == 0: y = max(float(_nit(np.array([e + a]), tg)[0]), fl)     # a = 0 for the example with no assets; the personal finder's never-hired reader may own something
-            elif t >= td: y = float(_targeted(np.array([wage]), np.array([e + a]), e, t - td < 2, tg, fl)[0])
+            elif t >= td:
+                y = float(_targeted(np.array([wage]), np.array([e + a]), e, t - td < 2, tg, fl)[0])
+                wre = work_pay(wd, t)["re"]       # free entry: two years after the job loss, the remaining work at the common pay less the re-entry loss, if it pays more
+                if t - td >= 2 and wre > 0:
+                    y = max(y, float(_nit(np.array([wage * wre * (1 - tg.get("wtax", 0.0)) + eqs[t] + a]), tg)[0]), tg.get("floor_work", 0.0), fl)
             else:
-                widx = (wd["W"][t] / max(1 - d[t], 1e-9)) / wd["W"][0]
+                widx = work_pay(wd, t)["open"]    # free entry: the pay of open work, shared with everyone who moved into it
                 y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)     # wtax: card t_ce23e2fe
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
@@ -505,11 +509,11 @@ ST = {"conventions": dict(permit_timing_lag_years=1.0, each_plan_runs_in_the_wor
         window="2028 to 2040"),
       "parameters": {k: (rnd(v, 4) if isinstance(v, float) else v) for k, v in SA.items()},
       "class_definitions": {
-        "entry_worker": "ASSUMED. A 22-year-old in a first job paying $35,000, holding what the typical person that age on that wage holds (a few thousand dollars, mostly cash; READ from the 2025 Survey of Consumer Finances). Loses the job the year displacement passes 2 percent of the workforce (2035 where it never does) and is never rehired; before that the wage moves with the average wage. In worlds where few jobs go this is the unlucky minority, not the typical young worker.",
+        "entry_worker": "ASSUMED. A 22-year-old in a first job paying $35,000, holding what the typical person that age on that wage holds (a few thousand dollars, mostly cash; READ from the 2025 Survey of Consumer Finances). Loses the job the year displacement passes 2 percent of the workforce (2035 where it never does); before that the wage moves with the average wage. After two years looking for work, moves into the remaining work at the open-work pay multiple times the old wage, less 25 percent, unless the plan's payments to the displaced are larger. In worlds where few jobs go this is the unlucky minority, not the typical young worker.",
         "median_worker": "The adult at the exact middle when all 299 million adults in the model's population are lined up by income in that year. The population is split into people still in work and people displaced (recently, and longer ago), each with their own wages, benefits and capital income; taxes and benefits are worked out group by group and the weighted median is taken. Not the same person from year to year, and an adult, not a household.",
         "no_assets": "ASSUMED. An adult with no job and no assets, living on today's safety net (valued at $8,000 a year in 2025, rising with consumer prices and never cut). The safety net fills income up to that level; it is not paid on top of a plan's payment.",
-        "displaced_professional": ("ASSUMED wage, READ holdings. A professional earning $250,000 in 2025, aged 40 to 54, holding what the typical professional on that wage holds in the Fed's 2025 Survey of Consumer Finances (median net worth about $1.1 million: retirement accounts, a home, some rental property, cash). Displaced the year displacement passes 2 percent of the workforce (2035 where it never does) and never rehired. Income counts the holdings' earnings, including the rental value of the home they live in." if ASSET_MIX else
-                                   "ASSUMED. A professional earning $250,000 in 2025, no assets counted, displaced the year displacement passes 2 percent of the workforce (2035 where it never does) and never rehired."),
+        "displaced_professional": ("ASSUMED wage, READ holdings. A professional earning $250,000 in 2025, aged 40 to 54, holding what the typical professional on that wage holds in the Fed's 2025 Survey of Consumer Finances (median net worth about $1.1 million: retirement accounts, a home, some rental property, cash). Displaced the year displacement passes 2 percent of the workforce (2035 where it never does); after two years moves into the remaining work on the same terms as the 22-year-old. Income counts the holdings' earnings, including the rental value of the home they live in." if ASSET_MIX else
+                                   "ASSUMED. A professional earning $250,000 in 2025, no assets counted, displaced the year displacement passes 2 percent of the workforce (2035 where it never does); after two years moves into the remaining work on the same terms as the 22-year-old."),
         "retiree": ("ASSUMED Social Security, READ holdings. A retiree with $24,000 of Social Security (rising with consumer prices, as the law provides) who owns what the typical retiree on that income owns in the 2025 Survey of Consumer Finances (median net worth about $194,000, mostly a paid-off home), with the home's rental value counted as income." if ASSET_MIX else
                     "ASSUMED. A retiree with $24,000 of Social Security (rising with consumer prices, as the law provides) and $8,000 a year from savings, which moves with total capital income after the plan's tax."),
         "top_1_percent": "The average adult in the top 1 percent of the model's income distribution in that year (not the same people as today's top 1 percent when new firms displace old ones). Measured against the prices of what the top 1 percent buy (two fifths ranked goods).",
@@ -822,5 +826,6 @@ exec(open(os.path.join(ROOT, "code", "paired_arm.py")).read())
 # the home page household finder's band edges: adds site/find_yourself only
 exec(open(os.path.join(ROOT, "code", "chooser_arm.py")).read())
 exec(open(os.path.join(ROOT, "code", "personal_arm.py")).read())     # the home page's personal finder (adds site/personal_finder only)
+exec(open(os.path.join(ROOT, "code", "freeentry_arm.py")).read())    # free entry into the remaining work: what work pays, and the closed-work sweep (adds site/free_entry only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

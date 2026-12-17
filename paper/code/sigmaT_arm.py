@@ -45,8 +45,8 @@ for sname, s in _SG:
             output_cost_of_cap_2040=rnd(1 - wc["Y"][-1] / wn["Y"][-1], 3),
             # What the work that remains pays: the multiple the household step (_site_arch) and the personal finder apply
             # to the pay of a worker who keeps the job, (W / (1 - d)) / W in 2025, with and without the cap; and the share of income all work earns.
-            pay_for_remaining_work_2040=_sig((wn["W"][-1] / max(1 - wn["d"][-1], 1e-9)) / wn["W"][0]),
-            pay_for_remaining_work_2040_under_the_cap=_sig((wc["W"][-1] / max(1 - wc["d"][-1], 1e-9)) / wc["W"][0]),
+            pay_for_remaining_work_2040=_sig(work_pay(wn, TC - 1)["open"]),      # free entry: open work's pay, shared with everyone who moved in
+            pay_for_remaining_work_2040_under_the_cap=_sig(work_pay(wc, TC - 1)["open"]),
             work_share_of_income_2040=_sig((wn["W"][-1] + wn["Mi"][-1]) / wn["Yw"][-1], 2))
         for pk in SP_OWN:
             cell = site_cell(SP_OWN[pk], pc)
@@ -85,18 +85,22 @@ def _rw_world(pc, p_over=None, H=None):
     Y = o["Y"]; Yn = np.append(Y[1:], Y[-1] * Y[-1] / Y[-2]); Yw = (Yn - Y) / np.log(Yn / Y)
     W = o["sH"] / o["sH"][0] * Yw; d = displaced_share(b)
     per_head = W / Hs if H is not None else W / (1 - d)      # with H = 1 - d the human wage bill is already earned by the people working
-    return dict(pay_2040=float(per_head[-1] / per_head[0]), wage_bill_2040_over_2025=float(W[-1] / W[0]), income_2040_over_2025=float(Yw[-1] / Yw[0]),
+    # free entry: the pay of open work in 2040, as compare.work_pay (the closed share at its published value)
+    s40 = min(float(d[-1]), max(float(d[-1] - d[-3]), 0.0)); g_ = GATED[0]
+    open40 = float(W[-1] / W[0]) * ((1 - g_) / ((1 - g_) * (1 - d[-1]) + (d[-1] - s40) * (1 - REENTRY_LOSS)) if (FREE_ENTRY and H is None) else 1.0 / (1 - d[-1]))
+    return dict(pay_2040=float(per_head[-1] / per_head[0]), open_2040=open40, wage_bill_2040_over_2025=float(W[-1] / W[0]), income_2040_over_2025=float(Yw[-1] / Yw[0]),
                 fixed_factor_share_2030=float(o["sZ"][ix(2030)]), fixed_factor_share_2040=float(o["sZ"][-1]), jobs_gone_2040=float(d[-1]))
-_RW = {"note": ("Pay for the work that remains: the multiple of 2025 pay the household step gives a worker who keeps the job in 2040, (wage bill / "
-                "(1 - share of workers displaced)) / the 2025 wage bill, from the growth model on each world's own path with nothing capped. "
-                "sigma_T, sigma_Z: the same multiple with one elasticity moved (very_fast at sigma_Z 0.9 is the explosive world). "
+_RW = {"note": ("Pay for the work that remains if nobody could move into it (the household step before free entry, site 1.13; now the pay of work closed to newcomers): "
+                "(wage bill / (1 - share of workers displaced)) / the 2025 wage bill, from the growth model on each world's own path with nothing capped. "
+                "central/open_pay_2040, sigma_T, sigma_Z: the pay of open work under free entry (compare.work_pay), the last two with one elasticity moved (very_fast at sigma_Z 0.9 is the explosive world). "
                 "workers_only_check: the growth model run with only the people still working doing the human tasks (H = 1 - d), so output and "
                 "the wage bill both answer to the smaller workforce; it is a consistency check, not a published world. "
                 "if_the_displaced_shared_the_work: pay per adult of working age if everyone displaced instead shared the remaining work (the wage bill's own rise)."),
        "worlds": {}}
 for wl in ("fast", "very_fast", "explosive"):
     pc = SITE_PACES[wl]; base = _rw_world(pc); wd_ = cmp_world(pc, False, False)
-    assert abs(base["pay_2040"] / ((wd_["W"][-1] / (1 - wd_["d"][-1])) / wd_["W"][0]) - 1) < 1e-9, "remaining-work pay no longer reproduces the household step"
+    assert abs(base["pay_2040"] / work_pay(wd_, TC - 1)["gated"] - 1) < 1e-9, "remaining-work pay no longer reproduces the household step's closed-work pay"
+    assert abs(base["open_2040"] / work_pay(wd_, TC - 1)["open"] - 1) < 1e-9, "open-work pay no longer reproduces the household step"
     one = _rw_world(pc, H=lambda b: np.ones(len(b)))
     assert abs(one["income_2040_over_2025"] / base["income_2040_over_2025"] - 1) < 1e-9, "workers-only check no longer reproduces the growth model at H = 1"
     chk = _rw_world(pc, H=lambda b: 1 - displaced_share(b))
@@ -108,11 +112,13 @@ for wl in ("fast", "very_fast", "explosive"):
                      fixed_factor_share_2030=rnd(wd_["Zi"][ix(2030)] / wd_["Yw"][ix(2030)], 3), fixed_factor_share_2040=rnd(wd_["Zi"][-1] / wd_["Yw"][-1], 4),
                      wage_share_2040=rnd(wd_["W"][-1] / wd_["Yw"][-1], 4), machine_share_2040=rnd(wd_["Mi"][-1] / wd_["Yw"][-1], 4),
                      ordinary_capital_share_2040=rnd(wd_["Ki"][-1] / wd_["Yw"][-1], 4),
-                     workers_per_job_left_2040=_sig(1 / (1 - base["jobs_gone_2040"]), 2)),
+                     workers_per_job_left_2040=_sig(1 / (1 - base["jobs_gone_2040"]), 2),
+                     open_pay_2040=_sig(base["open_2040"]), moved_in_pay_2040=_sig(base["open_2040"] * (1 - REENTRY_LOSS)),
+                     open_over_closed_2040=_sig(base["open_2040"] / base["pay_2040"], 2), wage_bill_share_of_income_growth=_sig(base["wage_bill_2040_over_2025"] / base["income_2040_over_2025"], 2)),
         if_the_displaced_shared_the_work=dict(pay_2040=_sig(base["wage_bill_2040_over_2025"])),
         workers_only_check=dict(pay_2040=_sig(chk["pay_2040"]), income_2040_over_2025=_sig(chk["income_2040_over_2025"])),
-        sigma_T={f"{s:.2f}": _sig(_rw_world(pc, {"sigma_T": s})["pay_2040"]) for s in (0.2, 0.4, 0.6, 0.7, 0.85, 1.0)},
-        sigma_Z={f"{s:.2f}": _sig(_rw_world(pc, {"sigma_Z": s})["pay_2040"]) for s in (0.5, 0.75, 0.9, 1.0)})
+        sigma_T={f"{s:.2f}": _sig(_rw_world(pc, {"sigma_T": s})["open_2040"]) for s in (0.2, 0.4, 0.6, 0.7, 0.85, 1.0)},      # free entry: open-work pay (before: closed)
+        sigma_Z={f"{s:.2f}": _sig(_rw_world(pc, {"sigma_Z": s})["open_2040"]) for s in (0.5, 0.75, 0.9, 1.0)})
 _SGO["remaining_work_pay"] = _RW
 
 # the "machine share of exactly zero" in growth/sweep_sigmaT, explained: the complements limit, not a bug (Plan A's machine path, under its cap of four times a year)

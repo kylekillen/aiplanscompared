@@ -525,8 +525,8 @@ FY_TODAY = {   # how each household's income today reads, digit-free around the 
 }
 FY_EXTRA = {   # said in plain view on the card, because the finder may send a reader here who is not like this example
     "median_worker": "This is whoever sits in the middle of the income ladder each year, not one person who keeps a job. In a future where many jobs go, the person in the middle can be someone out of work, and the middle adult with a plan and without one can be different people.",
-    "entry_worker": "This example loses the job and is never hired again, in every future we ran. With no plan it lives on the safety net in most runs, so the last column mostly measures what a plan pays on top of the net: read the dollars first. Later figures are what the income would buy of the household's usual mix of things, housing included, so the safety net can feel like less than it pays in cash.",
-    "displaced_professional": "This example loses the job and is never hired again, in every future we ran.",
+    "entry_worker": "This example loses the job, looks for work for two years, then moves into the work that remains at a quarter less than its old job would now pay, unless a plan pays it more. Where that work pays almost nothing, as in the very fast future, with no plan it lives on the safety net, so the last column mostly measures what a plan pays on top of the net: read the dollars first. Later figures are what the income would buy of the household's usual mix of things, housing included, so the safety net can feel like less than it pays in cash.",
+    "displaced_professional": "This example loses the job, looks for work for two years, then moves into the work that remains at a quarter less than its old job would now pay, unless a plan pays it more.",
     "no_assets": "With no plan this adult lives on the safety net, so the last column mostly measures what a plan pays on top of the net: read the dollars first.",
     "never_hired": "With no plan this person lives on the safety net, so the last column mostly measures what a plan pays on top of the net: read the dollars first. Later figures are what the income would buy of the household's usual mix of things, housing included, so the safety net can feel like less than it pays in cash.",
 }
@@ -542,9 +542,9 @@ PF_HOW = ("How to read this. Each figure is what one year of your income in 2040
           "rests on it. The worst and best of every run we tried cover every variant we ran of that plan in that future, and the slow future\u2019s three paths. "
           "Every plan is listed, ours included, always in the same order.")
 PF_YOU = ("What it assumes about you. Age only sets the typical split of your savings; nothing else uses it. Working means you keep your job to 2040, and your pay moves "
-          "by the same multiple as all work still done in that future, which falls far below today\u2019s in some futures and rises far above it in others. Lost a job "
-          "means you lose it the year job losses to machines first become noticeable in that future (2035 where they never do), or already have, and are not "
-          "hired again; by 2040 that changes nothing unless the loss came in the last two years, when unemployment insurance still pays. If you leave home equity blank, your savings are split like "
+          "by the same multiple as all work anyone can move into in that future, which falls far below today\u2019s in some futures and rises far above it in others. Lost a job "
+          "means you lose it the year job losses to machines first become noticeable in that future (2035 where they never do), or already have; you look for work for two "
+          "years on unemployment insurance and what the plan pays, then move into the work that remains at a quarter less than your old job would now pay, unless what the plan pays people who lost work is more. If you leave home equity blank, your savings are split like "
           "the typical household of your age and income in the Federal Reserve\u2019s 2025 Survey of Consumer Finances, which groups households by household income, "
           "not one person\u2019s pay; if your savings are far from typical for your income, enter your home equity. Each kind then earns what it earns in the run. "
           "Social Security and pensions rise with the prices of ordinary goods, services and housing, as the site assumes for Social Security; most private pensions do not "

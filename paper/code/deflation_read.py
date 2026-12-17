@@ -20,4 +20,9 @@ _READ += [
  ("acemoglu_ai_labour_cost_saving", 27, "autocost/acemoglu-simple-macro.txt", r"average\s+labour\s+cost\s+savings\s+are\s+27%"),
  ("gdpval_naive_cost_ratio_gpt5", 474, "autocost/gdpval.txt", r"1\.39x\s+474x"),
  ("planA_build_cost_negligible", None, "economics-of-plan-a.txt", r"comparatively\s+negligible\s+costs\s+of\s+actually\s+producing\s+the\s+AI\s+and\s+robots"),
+ # free entry into the remaining work (compare.py FREE_ENTRY, REENTRY_LOSS, GATED)
+ ("jls_displaced_long_term_loss", 25, "freeentry/jls1993-upjohn.txt", r"long-term\s+losses\s+average\s+25\s+percent\s+per\s+year"),
+ ("autor_expertise_premium_scarce", None, "freeentry/autor-2024-noema.txt", r"Expertise\s+commands\s+a\s+market\s+premium\s+if\s+it\s+is\s+both\s+necessary\s+for\s+accomplishing\s+an\s+objective\s+and\s+relatively\s+scarce"),
+ ("acemoglu_restrepo_displacement_effect", None, "freeentry/acemoglu-restrepo-2019-jep.txt", r"shifts\s+the\s+task\s+content\s+of\s+production\s+against\s+labor\s+because\s+of\s+a\s+displacement\s+effect"),
+ ("acemoglu_restrepo_reinstatement_effect", None, "freeentry/acemoglu-restrepo-2019-jep.txt", r"reinstatement\s+effect,\s+and\s+always\s+raises\s+the\s+labor\s+share"),
 ]

@@ -62,6 +62,8 @@ def value(D, cv, sit, wage, h, alt=""):
             if c["net"]: pl = max(pl - e, 0.0)
             tr = max(tr, pl)
         v = max(nit(e + a + tr), c["floor_disp"], c["fl"])
+        if not c["recent"] and c.get("widx_re", 0.0) > 0:     # free entry: moved into the remaining work, if it pays more
+            v = max(v, nit(wage * c["widx_re"] * (1 - c["wtax"]) + c["e"] + a), c["floor_work"], c["fl"])
     elif sit == "never":
         v = max(nit(e + a), c["fl"])
         if alt == "jg": v = max(v, c["floor_work"])

@@ -18,7 +18,7 @@
 import random as _pfr
 _PF_YEAR = 2040
 _PF_KEYS = ("e", "fl", "widx", "pb", "corp", "land", "bix", "recent", "rho", "cap", "recent_only", "net", "floor_disp", "floor_all",
-            "taper", "wtax", "floor_work", "mult")
+            "taper", "wtax", "floor_work", "mult", "widx_re")
 _PF_SCF = json.load(open(os.path.join(ROOT, "data", "scf_mix_2025.json")))
 _PF_CLS = ("retirement", "equity", "cash", "home", "other_re", "business")
 _PF_CAP = {}
@@ -30,7 +30,8 @@ def _pf_coef(res, churn, sp):
     wd = res["wd"]; t = ix(_PF_YEAR); d = wd["d"]
     td0 = next((u for u in range(TC) if d[u] >= 0.02), None); td = td0 if td0 is not None else ix(SA["DISPLACED_FALLBACK_YEAR"])
     corp_ix, land_ix = asset_paths(wd, res["take"], res["zr"], churn); tg = res["tgs"][t]
-    c = dict(e=float(res["eq_pa"][t]), fl=float(exist_floor(wd, t)), widx=float((wd["W"][t] / max(1 - d[t], 1e-9)) / wd["W"][0]),
+    _wp = work_pay(wd, t)      # free entry: open work's pay, and what someone who moved in after losing a job earns
+    c = dict(e=float(res["eq_pa"][t]), fl=float(exist_floor(wd, t)), widx=float(_wp["open"]), widx_re=float(_wp["re"]),
              pb=float(wd["pidx_b"][t]), corp=float(corp_ix[t]), land=float(land_ix[t]), bix=float(wd["benefit_ix"][t]),
              recent=1.0 if t - td < 2 else 0.0, rho=float(tg["rho"]), cap=float(min(tg["cap"], 1e12)), recent_only=1.0 if tg["recent_only"] else 0.0,
              net=1.0 if tg["net"] else 0.0, floor_disp=float(tg["floor_disp"]), floor_all=float(tg["floor_all"]), taper=float(tg.get("taper", 1.0)),
@@ -59,6 +60,8 @@ def _pf_value(c, sit, wage, h, alt=""):
             if c["net"]: pl = max(pl - e, 0.0)
             tr = max(tr, pl)
         y = max(_pf_nit(e + a + tr, c), c["floor_disp"], c["fl"])
+        if not c["recent"] and c["widx_re"] > 0:     # free entry: moved into the remaining work, if it pays more than the payments to the displaced
+            y = max(y, _pf_nit(wage * c["widx_re"] * (1 - c["wtax"]) + c["e"] + a, c), c["floor_work"], c["fl"])
     elif sit == "never":
         y = max(_pf_nit(e + a, c), c["fl"])
         if alt == "jg": y = max(y, c["floor_work"])

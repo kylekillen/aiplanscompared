@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "counts": {
-  "sources": 72,
-  "sources_with_claims": 66,
-  "claims": 194,
+  "sources": 75,
+  "sources_with_claims": 69,
+  "claims": 198,
   "by_redistribution": {
-   "copyrighted-link-only": 46,
+   "copyrighted-link-only": 49,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 17
@@ -2170,6 +2170,76 @@
     {
      "id": "p2030_added_y2",
      "value": 1.89
+    }
+   ]
+  },
+  {
+   "id": "jls-1993-displaced",
+   "title": "Earnings Losses of Displaced Workers (Upjohn Institute Working Paper 92-11)",
+   "author": "Louis S. Jacobson, Robert J. LaLonde and Daniel G. Sullivan (1992; American Economic Review 1993)",
+   "url": "https://doi.org/10.17848/wp92-11",
+   "saved_file": "freeentry/jls1993-upjohn.txt",
+   "sha256": "130c90ce9c2c0aadddeebd6af4a7d4d9725debc41b21b03ece66f0d6912d4610",
+   "bytes": 10814,
+   "retrieved": "2026-12-17",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Labor market",
+   "fetch": "html",
+   "note": "Abstract page of the working paper. Read for the long-term earnings loss of high-tenure displaced workers, which sets the re-entry loss of the free-entry treatment (compare.py REENTRY_LOSS).",
+   "claims": [
+    {
+     "id": "jls_displaced_long_term_loss",
+     "value": 25
+    }
+   ]
+  },
+  {
+   "id": "acemoglu-restrepo-2019-jep",
+   "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+   "author": "Daron Acemoglu and Pascual Restrepo, Journal of Economic Perspectives 33(2), 2019",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.2.3",
+   "saved_file": "freeentry/acemoglu-restrepo-2019-jep.txt",
+   "sha256": "1de587e41deb168a0c97e4b02a6dbd70d16e9c60cd72f36113e2b241377078d7",
+   "bytes": 4793,
+   "retrieved": "2026-12-17",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Labor market",
+   "fetch": "html",
+   "note": "Abstract page. Quoted on the methods page for the displacement effect of automation.",
+   "claims": [
+    {
+     "id": "acemoglu_restrepo_displacement_effect",
+     "value": null
+    },
+    {
+     "id": "acemoglu_restrepo_reinstatement_effect",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "autor-2024-noema",
+   "title": "How AI Could Help Rebuild the Middle Class",
+   "author": "David Autor, Noema Magazine, 2024",
+   "url": "https://www.noemamag.com/how-ai-could-help-rebuild-the-middle-class/",
+   "saved_file": "freeentry/autor-2024-noema.txt",
+   "sha256": "169b95fb1eef6e16b46c253d5bf3af3bc8523464f150606d79a480e57dfc7827",
+   "bytes": 49974,
+   "retrieved": "2026-12-17",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "article",
+   "redistribution": "copyrighted-link-only",
+   "group": "Labor market",
+   "fetch": "html",
+   "note": "Quoted on the methods page on when expertise commands a premium (scarcity) and on the displaced not being those whose expertise gains value.",
+   "claims": [
+    {
+     "id": "autor_expertise_premium_scarce",
+     "value": null
     }
    ]
   }

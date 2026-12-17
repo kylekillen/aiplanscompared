@@ -45,6 +45,7 @@
         tr = Math.max(tr, pl);
       }
       v = Math.max(nit(e + a + tr), c.floor_disp, c.fl);
+      if (!c.recent && c.widx_re > 0) v = Math.max(v, nit(wage * c.widx_re * (1 - c.wtax) + c.e + a), c.floor_work, c.fl);   // moved into the remaining work, if it pays more
     } else if (sit === "never") {
       v = Math.max(nit(e + a), c.fl);
       if (alt === "jg") v = Math.max(v, c.floor_work);
@@ -81,7 +82,7 @@
       });
     });
     var startRun = D.runs[path].filter(function (r) { return r[0] === "none" && !r[2] && !r[3]; })[0];
-    return { plans: out, today: today(D, wage, h) * cpi, jobs: D.jobs[path], widx: startRun[6][D.keys.indexOf("widx")], path: path };
+    return { plans: out, today: today(D, wage, h) * cpi, jobs: D.jobs[path], widx: startRun[6][D.keys.indexOf("widx")], widxre: startRun[6][D.keys.indexOf("widx_re")], path: path };
   }
   W.PF_CALC = { mix: mix, hold: hold, value: value, today: today, person: person };
 
@@ -144,14 +145,15 @@
       chips.appendChild(b);
     });
     out.appendChild(el("div", { cls: "fy-wpick" }, [el("p", { cls: "fy-k", text: "Choose a future" }), chips]));
-    var jobs = Math.round(P.jobs * 10), ctx = wname + ": with no plan, by 2040 " + (jobs < 1 ? "fewer than one in ten workers has" : "about " + jobs + " in 10 workers have") + " lost their jobs to machines, and pay for the work people still do moves to " + times(P.widx) + " today\u2019s, before prices change (one multiple for all remaining work).";
+    var jobs = Math.round(P.jobs * 10), ctx = wname + ": with no plan, by 2040 " + (jobs < 1 ? "fewer than one in ten workers has" : "about " + jobs + " in 10 workers have") + " lost the job they had to machines (after two years looking, most move into the work that remains), and pay for work anyone can move into goes to " + times(P.widx) + " today\u2019s, before prices change (one multiple for every such job).";
     if (world === "slow_adoption") ctx += " This future has three paths; the figures follow the middle one, and every run covers all three.";
     out.appendChild(el("p", { cls: "pf-ctx", text: ctx }));
-    if (r.v.sit === "working" && P.widx >= 1 / 3 && P.widx <= 10) out.appendChild(el("p", { cls: "pf-ctx", text: "As a worker who keeps the job, your figures assume your job is one of those left and that its pay moves with all the work that remains: a what-if, not a forecast for your job." }));
+    if (r.v.sit === "working" && P.widx >= 1 / 3 && P.widx <= 10) out.appendChild(el("p", { cls: "pf-ctx", text: "As a worker who keeps the job, your figures assume your job is one of those left and that its pay moves with all the work anyone can move into: a what-if, not a forecast for your job." }));
+    if (r.v.sit === "lost") out.appendChild(el("p", { cls: "pf-ctx" }, ["After losing the job, you spend two years between jobs on what the plan and today\u2019s safety net pay, then can move into the work that remains at a quarter less than your old job would now pay (our assumption, set from a study of laid-off workers): about " + times(P.widxre) + " your old pay with no plan, before prices change. Your figure is whichever pays more, that work or what the plan pays people who lost work (", el("a", { href: "how-we-tested.html#what-the-work-that-remains-pays", text: "what the work that remains pays" }), ")."]));
     if (r.v.sit === "working" && (P.widx > 10 || P.widx < 1 / 3)) {
       var why = P.widx < 1 / 3
         ? "with no plan, in this future land, energy and materials take nearly all income, so the model pays almost nothing for any work that remains, by people or machines (" + times(P.widx) + " today\u2019s before prices change). Your figure is mostly what you would get without the job: what a plan pays, today\u2019s safety net and what your savings earn."
-        : "with no plan, in this future the model pays the work that remains " + times(P.widx) + " today\u2019s before prices change, the same multiple for every job that remains, and assumes yours is one of them. That is about " + Math.round(1 / (1 - P.jobs)) + " times what it would be if the people who lose their jobs shared the work that is left; we assume they never move into it.";
+        : "with no plan, in this future the model pays work anyone can move into " + times(P.widx) + " today\u2019s before prices change, even with the people who lose their jobs moving into it, because national income grows far faster still and the few tasks left to people hold the rest of the economy back. It assumes your job is one of those left. Jobs few people can enter, behind licenses, long training or rare talent, could pay several times more; the model cannot say which jobs those are.";
       out.appendChild(el("p", { cls: "pf-warn" }, ["Read with care: " + why + " Plans with a cap on new chips and robots run in a slower economy, where this multiple is different. Your figure as a worker rests heavily on choices and settings nobody has measured well (", el("a", { href: "how-we-tested.html#what-the-work-that-remains-pays", text: "what the work that remains pays" }), "). If your job could go, choose \u201cI lost my job, or expect to\u201d to see the other side."]));
     }
     if (r.neg) out.appendChild(el("p", { cls: "pf-ctx", text: "You owe more than you own: the finder counts your savings as zero." }));

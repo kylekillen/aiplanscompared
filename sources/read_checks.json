@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-14",
- "count": 194,
+ "generated": "2026-12-17",
+ "count": 198,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1555,6 +1555,38 @@
    "found_in_saved_text": true,
    "context": ", % of that year's GDP\",0.004,0.213,0.207,0.202,0.197,0.016,0.054,0.055,0.057 \"Added by the programme, total\",\"Release 1.0, % of GDP\",0.329,1.89,2.297,2.962,3.131,3.149,3.302,3.652,4.094 Whole bundle,% of GDP,16.67,18.231,1",
    "saved_sha256": "5b661d49bc15630eb9e3fd3c7bc6ecefcd2f601b301e5c1239cc019c99a7b878"
+  },
+  "jls_displaced_long_term_loss": {
+   "value": 25,
+   "file": "sources/freeentry/jls1993-upjohn.txt",
+   "pattern": "long-term\\s+losses\\s+average\\s+25\\s+percent\\s+per\\s+year",
+   "found_in_saved_text": true,
+   "context": "rms. We find that when high-tenure workers separate from distressed firms their long-term losses average 25 percent per year. Further, their losses mount even prior to separation, are not limited to worke",
+   "saved_sha256": "130c90ce9c2c0aadddeebd6af4a7d4d9725debc41b21b03ece66f0d6912d4610"
+  },
+  "acemoglu_restrepo_displacement_effect": {
+   "value": null,
+   "file": "sources/freeentry/acemoglu-restrepo-2019-jep.txt",
+   "pattern": "shifts\\s+the\\s+task\\s+content\\s+of\\s+production\\s+against\\s+labor\\s+because\\s+of\\s+a\\s+displacement\\s+effect",
+   "found_in_saved_text": true,
+   "context": "which enables capital to replace labor in tasks it was previously engaged in, shifts the task content of production against labor because of a displacement effect. As a result, automation always reduces the labor share in value added and may",
+   "saved_sha256": "1de587e41deb168a0c97e4b02a6dbd70d16e9c60cd72f36113e2b241377078d7"
+  },
+  "acemoglu_restrepo_reinstatement_effect": {
+   "value": null,
+   "file": "sources/freeentry/acemoglu-restrepo-2019-jep.txt",
+   "pattern": "reinstatement\\s+effect,\\s+and\\s+always\\s+raises\\s+the\\s+labor\\s+share",
+   "found_in_saved_text": true,
+   "context": "ew tasks changes the task content of production in favor of labor because of a reinstatement effect, and always raises the labor share and labor demand. We show how the role of changes in the task content of produc",
+   "saved_sha256": "1de587e41deb168a0c97e4b02a6dbd70d16e9c60cd72f36113e2b241377078d7"
+  },
+  "autor_expertise_premium_scarce": {
+   "value": null,
+   "file": "sources/freeentry/autor-2024-noema.txt",
+   "pattern": "Expertise\\s+commands\\s+a\\s+market\\s+premium\\s+if\\s+it\\s+is\\s+both\\s+necessary\\s+for\\s+accomplishing\\s+an\\s+objective\\s+and\\s+relatively\\s+scarce",
+   "found_in_saved_text": true,
+   "context": "sh a particular task like taking vital signs, coding an app or catering a meal. Expertise commands a market premium if it is both necessary for accomplishing an objective and relatively scarce. To paraphrase the character Syndrome in the movie “The Incredibles,” if everyo",
+   "saved_sha256": "169b95fb1eef6e16b46c253d5bf3af3bc8523464f150606d79a480e57dfc7827"
   }
  }
 }

@@ -76,6 +76,45 @@ AUTO_COST_ENERGY = float(os.environ.get("PLANS_AUTO_COST_ENERGY", "0.2"))   # AS
 AUTO_SINK = [os.environ.get("PLANS_AUTO_SINK", "suppliers")]   # "suppliers" (central: the spending is the suppliers' income) or "lost" (sensitivity: it is used up, and national income is that much lower)
 D_EARLY = displaced_E / LF[0]                                                     # paper's "jobs go 2028-30" calendar (ASSUMED there)
 
+# Free entry into the work that remains.  The growth step counts every worker as available for the human tasks (H = 1,
+# planA.run_growth), so its wage bill W is what all the work people still do earns when everyone who wants work competes for it
+# (the task model with one wage and mobile labour: Acemoglu and Restrepo 2019, "Automation and New Tasks", JEP 33(2); Korinek and
+# Suh 2024).  Before this card the household step paid W only to the 1 - d still in their old jobs, so pay per remaining worker
+# rose about five times in the fastest worlds, as if nobody displaced could move into the work that is left.  Now (FREE_ENTRY):
+#   - a worker displaced in the last two years is between jobs (the same two-year window as unemployment insurance below) and
+#     lives on what the plan and today's safety net pay the displaced;
+#   - after that the displaced move into the remaining work at the common pay, less REENTRY_LOSS: READ Jacobson, LaLonde and
+#     Sullivan 1993 (sources/freeentry/jls1993-upjohn.txt), high-tenure displaced workers' "long-term losses average 25 percent
+#     per year", ASSUMED to carry over to work left by machines; or they stay on the displaced payments if those pay more;
+#   - the wage bill is shared over everyone working, counted in units of 2025 pay: (1 - g)(1 - d) still in their old jobs plus
+#     (d - searching)(1 - REENTRY_LOSS) who moved in.  ASSUMED: everyone not searching is counted as wanting work, even where
+#     a plan pays the displaced more than the work does (in the very fast world, where work pays almost nothing; the bill is
+#     then shared over more people than take it, which understates pay per worker there; the stored share who prefer the
+#     payments measures it);
+#   - GATED (the owner's exception, a sensitivity; 0 in every published run): a share g of the remaining work is closed to newcomers
+#     (licences, long training, rare skill; Autor 2024, "expertise commands a market premium if it is both necessary ... and
+#     relatively scarce", sources/freeentry/autor-2024-noema.txt).  Its holders are the share g of those still in their old
+#     jobs and they keep the share g of the wage bill, so they earn W / (1 - d), the pay before this card.
+# Nobody is counted as jobless after the search, so the model's "displaced" are underemployed: in work, at thinner pay than
+# their old job's.  The unemployment rate a plan's trigger reads (wd["u"]) counts only the people
+# still looking (searching_share), not every job lost to machines.  In the round-2 hiring-freeze world (RP NO_HISTORY) firms hire nobody, so entry is closed by
+# construction and the old split holds.  Env PLANS_FREE_ENTRY=0 restores site 1.13.
+FREE_ENTRY = os.environ.get("PLANS_FREE_ENTRY", "1") == "1"
+REENTRY_LOSS = 0.25                                       # READ Jacobson, LaLonde and Sullivan 1993 (site/sources_read/jls_displaced_long_term_loss)
+GATED = [float(os.environ.get("PLANS_GATED", "0"))]       # ASSUMED 0; swept 0 to 20 percent in site/free_entry
+FE_STATS = {}                                             # filled by cmp_household: share of the displaced past the search who take the work
+def searching_share(wd, t):
+    d = wd["d"]; return min(float(d[t]), max(float(d[t]) - float(d[max(t - 2, 0)]), 0.0))
+def work_pay(wd, t):
+    """Multiples of 2025 pay in year t: open (a job anyone can move into), re (someone who moved in after losing a job: open
+    less REENTRY_LOSS; 0 where nobody can move in), gated (a job closed to newcomers, W / (1 - d) / W in 2025), searching share."""
+    d = float(wd["d"][t]); wb = float(wd["W"][t] / wd["W"][0]); gated = wb / max(1.0 - d, 1e-9)
+    if not FREE_ENTRY or RP.get("NO_HISTORY") or wd.get("no_entry"): return dict(open=gated, re=0.0, gated=gated, searching=d)
+    g = GATED[0]; s = searching_share(wd, t)
+    units = (1.0 - g) * (1.0 - d) + (d - s) * (1.0 - REENTRY_LOSS)
+    op = wb * (1.0 - g) / max(units, 1e-9)
+    return dict(open=op, re=op * (1.0 - REENTRY_LOSS), gated=gated, searching=s)
+
 _WCACHE = {}
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
     key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
@@ -109,6 +148,7 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
     wd["R"] = R
     wd["churn_phase"] = churn_phase(b)
     wd["d"] = D_EARLY.copy() if stress else (spec["d"](b) if spec.get("d") is not None else displaced_share(b))     # round 2: a world may state its own job-loss path
+    wd["no_entry"] = bool(spec.get("no_entry")) or bool(stress)      # the jobs-go-no-boom case's premise is that the displaced stay out; free entry: a world whose job-loss path already says who is left without work
     if stress and NOBOOM_COHERENT:
         # "Jobs go, no boom" made coherent (11 Dec 2026; referee ref-1 on the AI's-plan card).  Before this fix the
         # stress world changed only the job-loss calendar: W stayed the little-happens wage bill and cmp_household split it among the
@@ -143,6 +183,8 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
             wd["Zi"] = wd["Zi"] + spent * AUTO_COST_ENERGY; wd["Zt"] = wd["Zi"] * zr_
         wd["d_base"] = d_base; wd["auto_cost"] = AUTO_COST[0]
     wd["u"] = 0.043 + wd["d"]                                                       # READ Gizmodo/BLS: unemployment 4.3% at publication; ASSUMED all displaced are counted
+    if FREE_ENTRY and not wd["no_entry"] and not RP.get("NO_HISTORY"):     # free entry: only the people still looking are unemployed (a plan's unemployment trigger reads this)
+        wd["u"] = 0.043 + np.array([searching_share(wd, t) for t in range(len(wd["d"]))])
     mr = Yw / Yw[0]
     price_block(wd, mr)
     _WCACHE[key] = wd; return wd
@@ -314,6 +356,7 @@ def _targeted(prior, base, eq_pa, recent, tg, floor=None):
     return np.maximum(np.maximum(x, tg["floor_disp"]), floor)
 
 def cmp_household(wd, t, eq_pa, take, tg, churn, zr=0.0):
+    if FREE_ENTRY and not RP.get("NO_HISTORY") and not wd.get("no_entry"): return _cmp_household_fe(wd, t, eq_pa, take, tg, churn, zr)
     w = pop[0]; d = float(wd["d"][t])
     if ASSET_MIX:
         lc, hc, ec = _cells_mix_t(wd, t, churn); KH, KE = class_income(wd, t, take, zr)
@@ -334,6 +377,40 @@ def cmp_household(wd, t, eq_pa, take, tg, churn, zr=0.0):
             ws.append(w * frac); ys.append(y); cost += float(np.sum(w * frac * (y - base))) * ADULTS_C * 1e6 / 1e12
     return np.concatenate(ws), np.concatenate(ys), cost
 
+def _cmp_household_fe(wd, t, eq_pa, take, tg, churn, zr=0.0):
+    """cmp_household with free entry into the remaining work (FREE_ENTRY, above)."""
+    w = pop[0]; d = float(wd["d"][t]); wp = work_pay(wd, t)
+    if ASSET_MIX:
+        lc, hc, ec = _cells_mix_t(wd, t, churn); KH, KE = class_income(wd, t, take, zr)
+        capinc = (KH * hc + KE * ec) * SCALE_C
+    else:
+        lc, cc = _cells_t(wd, t, churn)
+        KI = max(wd["Yw"][t] - wd["W"][t] - take, 0.0)
+        capinc = KI * cc * SCALE_C
+    prior = wd["W"][0] * lc * SCALE_C; wt = 1 - tg.get("wtax", 0.0)
+    fw = np.where(prior >= tg.get("floor_work_min", 0.0), tg.get("floor_work", 0.0), 0.0)
+    def working(m):
+        pre = prior * m * wt + capinc + eq_pa
+        return pre, np.maximum(_nit(pre, tg), fw)
+    ws, ys, cost = [], [], 0.0; K = ADULTS_C * 1e6 / 1e12
+    g = GATED[0]
+    for frac, m in (((1 - d) * (1 - g), wp["open"]), ((1 - d) * g, wp["gated"])):
+        if frac <= 1e-12: continue
+        pre, y = working(m); ws.append(w * frac); ys.append(y); cost += float(np.sum(w * frac * (y - pre))) * K
+    FE_STATS["take_work"] = None
+    if d > 0:
+        rec = min(1.0, max(d - float(wd["d"][max(t - 2, 0)]), 0.0) / d)
+        for frac, recent in ((d * rec, True), (d * (1 - rec), False)):
+            if frac <= 1e-12: continue
+            base = capinc + eq_pa; yb = _targeted(prior, base, eq_pa, recent, tg, exist_floor(wd, t))
+            if recent or wp["re"] <= 0:
+                ws.append(w * frac); ys.append(yb); cost += float(np.sum(w * frac * (yb - base))) * K; continue
+            pre, yw = working(wp["re"]); tw = yw >= yb
+            y = np.where(tw, yw, yb); ref = np.where(tw, pre, base)
+            ws.append(w * frac); ys.append(y); cost += float(np.sum(w * frac * (y - ref))) * K
+            FE_STATS["take_work"] = float(np.sum(w * (yw > yb * (1 + 1e-6))) / np.sum(w))     # strictly better off at work (where both are a floor, the person is counted as not taking it)
+    return np.concatenate(ws), np.concatenate(ys), cost
+
 ARCH = {"displaced worker ($60K)": (60e3, True), "displaced professional ($250K)": (250e3, True),     # ASSUMED archetypes (paper section 6.4)
         "employed worker ($60K)": (60e3, False), "adult with no work or assets": (0.0, False)}
 def cmp_archetypes(wd, eqs, tgs):
@@ -343,11 +420,12 @@ def cmp_archetypes(wd, eqs, tgs):
     for nm, (wage, disp) in ARCH.items():
         y0 = max(wage, CP["EXIST_FLOOR"]); path = []
         for t in range(TC):
-            widx = (wd["W"][t] / max(1 - d[t], 1e-9)) / wd["W"][0]
+            wp = work_pay(wd, t); widx = wp["open"]      # free entry: the pay of open work (FREE_ENTRY off: (W / (1 - d)) / W in 2025, as before)
             fl = exist_floor(wd, t)
             if wage == 0: y = max(fl + eqs[t], tgs[t]["floor_all"])
             elif disp and td is not None and t >= td:
                 y = float(_targeted(np.array([wage]), np.array([eqs[t]]), eqs[t], t - td < 2, tgs[t], fl)[0])
+                if t - td >= 2 and wp["re"] > 0: y = max(y, wage * wp["re"] * (1 - tgs[t].get("wtax", 0.0)) + eqs[t], tgs[t]["floor_all"], fl)     # moved into the remaining work
             else: y = max(wage * widx * (1 - tgs[t].get("wtax", 0.0)) + eqs[t], tgs[t]["floor_all"], fl)
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
@@ -636,7 +714,7 @@ if NOBOOM_COHERENT:      # the world itself, so the write-up can show the wage s
         machine_share_little_happens={str(y): rnd(_wdl["Mi"][ix(y)] / _wdl["Yw"][ix(y)]) for y in (2025, 2030, 2035, 2040)},
         running_cost=dict(share_of_saved_wages=AUTO_COST[0], range=AUTO_COST_RANGE, to_energy_and_land=AUTO_COST_ENERGY,
                           spent_share_of_income={str(y): rnd(float(((_wdl["W"] - _wds["W"]))[ix(y)] * AUTO_COST[0] / _wds["Yw"][ix(y)])) for y in (2030, 2035, 2040)}),
-        pay_per_remaining_worker_over_little_happens={str(y): rnd((_wds["W"][ix(y)] / (1 - _wds["d"][ix(y)])) / (_wdl["W"][ix(y)] / (1 - _wdl["d"][ix(y)])), 4) for y in (2030, 2035, 2040)})
+        pay_per_remaining_worker_over_little_happens={str(y): rnd(work_pay(_wds, ix(y))["open"] / work_pay(_wdl, ix(y))["open"], 4) for y in (2030, 2035, 2040)})
     # Sensitivity (referee r2-3): the same case with every lost wage booked as machine income (PLANS_NOBOOM_TO=machine), for the plans
     # that own stakes in AI firms or levy all capital.  Changes nothing above: the stress cache entries are cleared before and after.
     def _clear_stress():

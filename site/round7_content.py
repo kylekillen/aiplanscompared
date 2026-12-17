@@ -22,7 +22,7 @@ def slow_plan_table(pk):
     for c, lab in CLASSES: rows.append(f"| {lab} | " + " | ".join(scell(pk, c, y) for y in ("in_2040", "in_2050", "in_2060")) + " |")
     return "Most of what happens in this world happens after 2040, so here it is on its own, across its three paths and every variant.\n\n" + "\n".join(rows) + "\n"
 def slow_paths_table():
-    rows = ["| Path | Growth a year, 2030 to 2040 | Growth a year, 2030 to 2060 | Output in 2060 against 2025 | Without work in 2040 | Without work in 2060 | Wages' share of income in 2040 | Wages' share of income in 2060 |", "|---|---|---|---|---|---|---|---|"]
+    rows = ["| Path | Growth a year, 2030 to 2040 | Growth a year, 2030 to 2060 | Output in 2060 against 2025 | Displaced, 2040 | Displaced, 2060 | Wages' share of income in 2040 | Wages' share of income in 2060 |", "|---|---|---|---|---|---|---|---|"]
     for nm, lab in (("low", "Low"), ("mid", "Middle"), ("high", "High"), ("end_state", "Human tasks remain")):
         b = f"{SLW}/world_facts/{nm}"
         rows.append(f"| {lab} | {N(b + '/growth_2030_40', 'pct')} | {N(b + '/growth_2030_60', 'pct')} | {N(b + '/output_2060_over_2025', 'x')} | {N(b + '/jobless_share/2040', 'pct')} | {N(b + '/jobless_share/2060', 'pct')} | {N(b + '/wage_share_of_income/2040', 'pct')} | {N(b + '/wage_share_of_income/2060', 'pct')} |")
@@ -75,7 +75,7 @@ Two published pieces shape this part of the test. In {CLANCY_LINK}, the economis
 
 **In the slow world the two designs are level until 2040 and then part.** In the {SLOW_LOWER} world, on its middle path, the middle adult's income under %%CD%% is {kv(_p60 + '/in_2040')} of what it is under Altman's fund in 2040, {kv(_p60 + '/in_2050')} in 2050 and {kv(_p60 + '/in_2060')} in 2060. From 2050 Altman's fund is ahead in every paired run. The reason is size, not the difference between a tax and shares: his fund takes a further slice of every large company each year and keeps growing, while our taxes stay at fixed rates. A longer horizon favors whichever design keeps growing.
 
-**In that world neither design does much before 2040 for someone with no work.** The checks are small while adoption is young. In 2040 the 22-year-old who loses a first job has {scell('pick', 'entry_worker', 'in_2040')} of that job's pay under %%CD%% and {scell('altman', 'entry_worker', 'in_2040')} under Altman's fund, against {scell('none', 'entry_worker', 'in_2040')} with no plan. By 2060 the figures are {scell('pick', 'entry_worker', 'in_2060')} and {scell('altman', 'entry_worker', 'in_2060')}.
+**In that world the checks are small before 2040.** Adoption is still young. In 2040 the 22-year-old who loses a first job, back at work for less than that job paid, has {scell('pick', 'entry_worker', 'in_2040')} of that job's pay under %%CD%% and {scell('altman', 'entry_worker', 'in_2040')} under Altman's fund, against {scell('none', 'entry_worker', 'in_2040')} with no plan. By 2060 the figures are {scell('pick', 'entry_worker', 'in_2060')} and {scell('altman', 'entry_worker', 'in_2060')}.
 
 **The wage bridge does not reach someone who was never hired.** It replaces part of a lost wage, and a person with no wage history has none to replace. We checked it directly: in every run, the 22-year-old who never gets a first job has the same income under %%CD%% with its bridge and without it. The check still reaches them. Two published designs would reach them with more: a floor under every income and a job open to anyone, each tested on its own page ([the negative income tax](plans/nit.md), [the job guarantee](plans/job-guarantee.md)). The table is on [the methods page](how-we-tested.md#a-second-way-jobs-go).
 """
@@ -93,7 +93,7 @@ What we took from him, and what we added:
 - **A fourth run, "human tasks remain."** His end state with his own numbers: adoption over {Q('END_ADOPT_YEARS', 'int', 'READ')} years, his elasticity, machines plentiful, and a quarter of the workers machines free up left without work. Here wages do not vanish. We did not aim it at a growth rate; the model gives about {N(SLW + '/world_facts/end_state/growth_2030_60', 'pct')} a year from 2030 to 2060.
 
 {slow_paths_table()}
-On the first three paths wages still fall away as adoption completes, later than in the faster worlds but as far. On the fourth the wage bill grows with the economy, and the plans matter mostly to the minority left without work.
+On the three paths the displaced are everyone who lost the job they had; most of them move into other work two years later, at lower pay. In the run in which human tasks remain they are the share his end state leaves without work for good. On the first three paths wages still fall away as adoption completes, later than in the faster worlds but as far. On the fourth the wage bill grows with the economy, and the plans matter mostly to the minority left without work.
 
 **Why only this world runs to 2060.** The other four worlds were built on the years 2032 to 2037. Their machine counts multiply at a fixed rate each year, and running them for two more decades would compound those rates far past anything their sources describe. So they stop in 2040, and this world shows 2040 beside 2050 and 2060.
 
