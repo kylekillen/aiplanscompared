@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 17, 2026: Why a job's pay goes to extremes in the two fastest futures
+
+Version 1.9.
+
+**What changed.** For a reader who keeps a job, the finder now says why the model's pay for the work that remains goes to extremes in the very fast and explosive futures, and the methods page has a new section with the figures. Three things drive it. In the very fast future land, energy and materials take nearly all income, so work of every kind earns almost nothing. In the explosive future the wage bill grows far more slowly than national income, but we assume the people who lose their jobs never move into the work that remains, so it is shared among few, at more than a thousand times today's pay each. And two settings nobody has measured well, how easily one task stands in for another and how easily growth can do without more land and energy, move it a long way. A short note now appears in the other futures for a reader who keeps a job; the longer warning replaces it in those two. The finder now rounds its multiples the way the rest of the site does.
+
+**Why.** A reader who said they keep their job saw pay at a small fraction of today's in one future and more than a thousand times today's in another, with no reason given. We found no arithmetic error. The figures follow from each future's premise and from choices we made, which the page now names, so we explain them and show how far they move rather than change them by hand.
+
+**Prompted by.** The site's owner, on reading the finder's figures for a worker who keeps the job.
+
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md).
+
 ## December 17, 2026: The finder now takes your own numbers
 
 Version 1.8.

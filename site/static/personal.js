@@ -97,7 +97,7 @@
   }
   function sig2(v) { if (!(v > 0)) return 0; var p = Math.pow(10, Math.floor(Math.log(v) / Math.LN10) - 1); return Math.round(v / p) * p; }
   function usd(v) { return "$" + Math.round(sig2(v)).toLocaleString("en-US"); }
-  function times(v) { if (!(v > 0)) return "\u2014"; return (v >= 10 ? Math.round(v).toLocaleString("en-US") : v.toPrecision(2)) + "\u00d7"; }
+  function times(v) { if (!(v > 0)) return "\u2014"; return (v >= 10 ? Math.round(sig2(v)).toLocaleString("en-US") : v.toPrecision(2)) + "\u00d7"; }
   function num(s) { var t = String(s || "").replace(/[$,\s]/g, ""); if (!t) return null; var m = /^(-?)(\d+(?:\.\d+)?)(k|m)?$/i.exec(t); if (!m) return NaN; return (m[1] ? -1 : 1) * parseFloat(m[2]) * (m[3] ? (m[3].toLowerCase() === "k" ? 1e3 : 1e6) : 1); }
   var $ = function (id) { return doc.getElementById(id); };
   /* plan names, links and order, and the futures' names, come from the first example household's card lower down the page */
@@ -147,7 +147,13 @@
     var jobs = Math.round(P.jobs * 10), ctx = wname + ": with no plan, by 2040 " + (jobs < 1 ? "fewer than one in ten workers has" : "about " + jobs + " in 10 workers have") + " lost their jobs to machines, and pay for the work people still do moves to " + times(P.widx) + " today\u2019s, before prices change (one multiple for all remaining work).";
     if (world === "slow_adoption") ctx += " This future has three paths; the figures follow the middle one, and every run covers all three.";
     out.appendChild(el("p", { cls: "pf-ctx", text: ctx }));
-    if (r.v.sit === "working" && (P.widx > 3 || P.widx < 1 / 3)) out.appendChild(el("p", { cls: "pf-warn", text: "Read with care: as a worker who keeps the job, your figures assume your job is one of those left and your pay moves with all remaining work, to " + times(P.widx) + " today\u2019s before prices change. That is how the model works, not a forecast for your job. If your job could go, choose \u201cI lost my job, or expect to\u201d to see the other side." }));
+    if (r.v.sit === "working" && P.widx >= 1 / 3 && P.widx <= 10) out.appendChild(el("p", { cls: "pf-ctx", text: "As a worker who keeps the job, your figures assume your job is one of those left and that its pay moves with all the work that remains: a what-if, not a forecast for your job." }));
+    if (r.v.sit === "working" && (P.widx > 10 || P.widx < 1 / 3)) {
+      var why = P.widx < 1 / 3
+        ? "with no plan, in this future land, energy and materials take nearly all income, so the model pays almost nothing for any work that remains, by people or machines (" + times(P.widx) + " today\u2019s before prices change). Your figure is mostly what you would get without the job: what a plan pays, today\u2019s safety net and what your savings earn."
+        : "with no plan, in this future the model pays the work that remains " + times(P.widx) + " today\u2019s before prices change, the same multiple for every job that remains, and assumes yours is one of them. That is about " + Math.round(1 / (1 - P.jobs)) + " times what it would be if the people who lose their jobs shared the work that is left; we assume they never move into it.";
+      out.appendChild(el("p", { cls: "pf-warn" }, ["Read with care: " + why + " Plans with a cap on new chips and robots run in a slower economy, where this multiple is different. Your figure as a worker rests heavily on choices and settings nobody has measured well (", el("a", { href: "how-we-tested.html#what-the-work-that-remains-pays", text: "what the work that remains pays" }), "). If your job could go, choose \u201cI lost my job, or expect to\u201d to see the other side."]));
+    }
     if (r.neg) out.appendChild(el("p", { cls: "pf-ctx", text: "You owe more than you own: the finder counts your savings as zero." }));
     if (r.capped) out.appendChild(el("p", { cls: "pf-ctx", text: "Your home equity is more than your savings in all: the finder counts all of your savings as home equity." }));
     var hasToday = r.v.sit !== "never" && P.today > 0;
