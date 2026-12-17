@@ -127,9 +127,9 @@ def voiced(t):
 
 # ------------------------------------------------------------------ 1. the spoken script, read off the built page
 SKIP_TAGS = {"script", "style", "noscript", "svg", "nav", "pre", "sup", "button", "select", "label", "legend", "table", "footer"}
-SKIP_CLASSES = {"film", "tbl", "chart", "mini-fold", "astable", "tags", "crumb", "filter", "ph", "vh", "fold-x", "fold-s", "go", "more", "cast-flag", "sw", "byline", "pager", "au", "rc-legend", "rc-note"}
-NOTE_OF = {"tbl": "T", "astable": "T", "chart": "C", "sw": "S"}
-NOTES = {"T": "The full table is on the page.", "C": "The chart is on the page.", "CT": "The chart and the full table are on the page.", "S": "The switcher is on the page."}
+SKIP_CLASSES = {"film", "tbl", "chart", "mini-fold", "astable", "tags", "crumb", "filter", "ph", "vh", "fold-x", "fold-s", "go", "more", "cast-flag", "sw", "byline", "pager", "au", "rc-legend", "rc-note", "fy"}
+NOTE_OF = {"tbl": "T", "astable": "T", "chart": "C", "sw": "S", "fy": "F"}
+NOTES = {"T": "The full table is on the page.", "C": "The chart is on the page.", "CT": "The chart and the full table are on the page.", "S": "The switcher is on the page.", "F": "The household finder is on the page."}
 BLOCK = {"p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "dt", "dd", "summary", "blockquote", "figcaption", "div", "section", "ul", "ol", "dl", "details", "header", "article", "figure", "td", "th", "main"}
 VOID = {"meta", "link", "br", "img", "hr", "input", "source", "wbr", "use", "path", "circle"}
 HEAD = {"h1", "h2", "h3", "h4", "h5", "h6"}
@@ -153,7 +153,7 @@ class Script(HTMLParser):
         self.cur = {"kind": kind, "pos": pos, "title": title, "collapsed": collapsed, "blocks": []}; self.secs.append(self.cur)
     def flush_notes(self):
         if self.notes and self.cur is not None:
-            key = "".join(k for k in "CTS" if k in self.notes); key = key if key in NOTES else key[0]
+            key = "".join(k for k in "CTSF" if k in self.notes); key = key if key in NOTES else key[0]
             self.cur["blocks"].append(("note", NOTES[key], None))
         self.notes = ""
     def flush(self):

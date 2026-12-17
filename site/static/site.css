@@ -746,3 +746,61 @@ li[data-fam="levy"]{--fam:var(--f-levy)} li[data-fam="stakes"]{--fam:var(--f-sta
   .map-legend{grid-template-columns:1fr 1fr;gap:1.6rem}
 }
 @media print{.map-filter,.map-detail{display:none!important}}
+
+/* the household finder at the top of the home page */
+.fy{margin:1.1rem 0 0;padding:1rem .95rem 1.05rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);max-width:40rem}
+.fy-h{font:700 1.02rem/1.25 var(--sans);letter-spacing:0;margin:0 0 .3rem;color:var(--ink)}
+.fy-lede{font:400 .88rem/1.45 var(--sans);color:var(--muted);margin:0 0 .75rem}
+.fy-form{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .6rem}
+.fy-q label{display:block;font:700 .68rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.fy-q select{font:500 .95rem/1.2 var(--sans);width:100%;min-height:2.75rem;padding:0 .55rem;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.fy-q select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.fy-note{font:400 .76rem/1.4 var(--sans);color:var(--muted);margin:.7rem 0 0}
+.fy-hint{font:400 .86rem/1.45 var(--sans);color:var(--muted);margin:.8rem 0 0}
+.fy-links ul{margin:.2rem 0 0;padding-left:1.1rem;font:400 .92rem/1.5 var(--sans)}
+.fy-links li{margin:.15rem 0}
+.fy-card{margin-top:.9rem;padding-top:.85rem;border-top:1px solid var(--rule)}
+.fy-k{display:block;font:700 .68rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .25rem}
+.fy-match{margin:0 0 .3rem}
+.fy-match b{font:700 1.12rem/1.25 var(--sans);color:var(--ink)}
+.fy-diff{font:400 .86rem/1.45 var(--sans);color:var(--muted);margin:.3rem 0 .4rem}
+.fy-def{font:400 .84rem/1.45 var(--sans);color:var(--muted);margin:.2rem 0 .6rem}
+.fy-def summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:2.2rem;display:flex;align-items:center}
+.fy-wpick{margin:.7rem 0 .5rem}
+.fy-worlds .chip{min-height:2.4rem;padding:0 .75rem;font-size:.8rem}
+.hh{margin:1.4rem 0 2rem}
+.hh-h{font-size:1.15rem;margin:0 0 .35rem}
+.hh-today{font:600 .95rem/1.4 var(--sans);margin:.2rem 0 .3rem}
+.hh-def,.hh-how,.hh-caveat,.hh-more{font:400 .84rem/1.5 var(--sans);color:var(--muted);margin:.35rem 0}
+.hh-caveat{font-style:italic}
+.hh-wh{font:700 .74rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:1.1rem 0 .4rem}
+.hh-world{overflow-x:auto}
+.hh-t{font-size:.8rem;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.hh-t tbody th a{font-weight:600}
+.hh-t tbody tr>th{border-left:3px solid var(--fam,var(--rule))}
+.hh-t td:last-child,.hh-t th:last-child{white-space:nowrap}
+.hh-t td b{color:var(--ink)}
+.fy-card .hh-t{font-size:.78rem}
+@media (min-width:44rem){.fy{padding:1.2rem 1.3rem 1.3rem}.fy-form{grid-template-columns:repeat(4,1fr)}}
+.hero-grid>*{min-width:0}
+.fy{min-width:0}
+.fy-q{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.fy-card .hh-world,.hh-world{max-width:100%}
+.hh-t th,.hh-t td{white-space:normal}
+.hh-t td:last-child{white-space:nowrap}
+.hh-lab{display:none}
+@media (max-width:43.99rem){
+  .hh-t{border:0;background:none}
+  .hh-t thead{display:none}
+  .hh-t,.hh-t tbody,.hh-t tr,.hh-t th,.hh-t td{display:block;width:auto}
+  .hh-t tr{padding:.5rem .7rem .55rem;border:1px solid var(--rule-soft);border-left:3px solid var(--fam,var(--rule));border-radius:8px;margin:0 0 .4rem;background:var(--surface)}
+  .hh-t tbody tr>th{border:0;padding:0 0 .15rem;font-size:.88rem}
+  .hh-t td{border:0;padding:0;font-size:.84rem;white-space:normal}
+  .hh-t td:last-child{white-space:normal;color:var(--muted)}
+  .hh-lab{display:inline;color:var(--muted)}
+}
+.fy-match{font:inherit;margin:0 0 .3rem}
+.hh-extra{font:500 .88rem/1.5 var(--sans);color:var(--ink);margin:.35rem 0 .45rem;padding:.55rem .75rem;border-left:3px solid var(--warn);background:var(--warn-soft);border-radius:6px}
+.fy-card .hh-def{font-size:.8rem}
+.hh-t thead th:last-child{white-space:normal;min-width:7.5rem}
+.hh-t td:first-of-type{min-width:7.5rem}

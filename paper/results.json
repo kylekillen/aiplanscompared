@@ -300987,6 +300987,3434 @@
      }
     }
    }
+  },
+  "paired_vs_none": {
+   "note": "Each plan against doing nothing, run by run, in 2040: the plan's income for a household divided by what the same household has with no plan in the same world, with the same program switch and the same churn switch (no plan has no tax, so the leakage case does not change it). lowest and highest are the extremes over every own-scale variant we ran (slow adoption folds its three paths); below 1 means that run leaves the household worse off than doing nothing. Every run means every run we tried: a set of switches, not odds.",
+   "year": 2040,
+   "self_check": {
+    "published_2040_ranges_reproduced": 680,
+    "of": 680
+   },
+   "ratios": {
+    "pick": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.07,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.984,
+       "highest": 1.15,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.943,
+       "highest": 1.89,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.41,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.825,
+       "highest": 0.918,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.829,
+       "highest": 0.923,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.0,
+       "runs": 16
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.91,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.987,
+       "highest": 1.18,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3.89,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.774,
+       "highest": 1.54,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.06,
+       "highest": 1.79,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.8,
+       "highest": 0.913,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.791,
+       "highest": 0.916,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3.89,
+       "runs": 16
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 2.63,
+       "highest": 15.3,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.47,
+       "highest": 10.5,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 2.62,
+       "highest": 15.3,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.85,
+       "highest": 2.11,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.4,
+       "highest": 4.19,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.718,
+       "highest": 0.858,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.719,
+       "highest": 0.858,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 2.62,
+       "highest": 15.3,
+       "runs": 16
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 50.1,
+       "highest": 1370.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.939,
+       "highest": 3.66,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 220.0,
+       "highest": 1370.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.875,
+       "highest": 3.75,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 3.1,
+       "highest": 60.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.734,
+       "highest": 0.877,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.73,
+       "highest": 0.874,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 220.0,
+       "highest": 1370.0,
+       "runs": 16
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.85,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.984,
+       "highest": 1.47,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3.83,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.821,
+       "highest": 1.94,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.04,
+       "highest": 1.87,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.764,
+       "highest": 0.906,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.762,
+       "highest": 0.909,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3.83,
+       "runs": 48
+      }
+     }
+    },
+    "safety_pick": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.1,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.977,
+       "highest": 1.14,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.09,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.943,
+       "highest": 1.88,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.44,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.806,
+       "highest": 0.912,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.806,
+       "highest": 0.919,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.09,
+       "runs": 16
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 4.06,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.957,
+       "highest": 1.11,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 4.05,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.775,
+       "highest": 1.53,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.06,
+       "highest": 1.83,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.785,
+       "highest": 0.908,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.779,
+       "highest": 0.911,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 4.05,
+       "runs": 16
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 2.69,
+       "highest": 15.2,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.48,
+       "highest": 10.4,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 2.68,
+       "highest": 15.2,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.849,
+       "highest": 2.1,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.41,
+       "highest": 4.18,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.718,
+       "highest": 0.853,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.718,
+       "highest": 0.854,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 2.68,
+       "highest": 15.2,
+       "runs": 16
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 41.0,
+       "highest": 899.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.755,
+       "highest": 2.92,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 180.0,
+       "highest": 898.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.62,
+       "highest": 2.34,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 2.54,
+       "highest": 39.2,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.606,
+       "highest": 0.873,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.598,
+       "highest": 0.878,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 180.0,
+       "highest": 898.0,
+       "runs": 16
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 4.14,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.907,
+       "highest": 1.44,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 4.12,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.804,
+       "highest": 1.92,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.04,
+       "highest": 1.94,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.587,
+       "highest": 0.896,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.576,
+       "highest": 0.9,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 4.12,
+       "runs": 48
+      }
+     }
+    },
+    "planA": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.975,
+       "highest": 0.989,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.997,
+       "highest": 1.01,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 0.999,
+       "highest": 1.04,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.971,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.97,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.909,
+       "highest": 0.967,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.984,
+       "highest": 1.01,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 0.998,
+       "highest": 1.07,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.974,
+       "highest": 1.01,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.972,
+       "highest": 1.02,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.998,
+       "highest": 1.02,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.997,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.997,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.997,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 0.803,
+       "highest": 263.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 0.582,
+       "highest": 1.29,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.19,
+       "highest": 262.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 0.533,
+       "highest": 1.05,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 0.822,
+       "highest": 12.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 0.821,
+       "highest": 1.01,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 0.817,
+       "highest": 1.02,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.19,
+       "highest": 262.0,
+       "runs": 16
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.4,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.887,
+       "highest": 1.08,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.38,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.883,
+       "highest": 1.16,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 0.991,
+       "highest": 1.34,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.747,
+       "highest": 0.998,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.737,
+       "highest": 0.999,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.38,
+       "runs": 48
+      }
+     }
+    },
+    "altman": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.17,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.998,
+       "highest": 1.09,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.16,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.863,
+       "highest": 1.01,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.25,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.898,
+       "highest": 0.963,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.898,
+       "highest": 0.965,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.16,
+       "runs": 48
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.93,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.999,
+       "highest": 1.1,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.92,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.922,
+       "highest": 1.16,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.05,
+       "highest": 1.42,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.892,
+       "highest": 0.965,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.884,
+       "highest": 0.966,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.92,
+       "runs": 48
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.54,
+       "highest": 10.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.27,
+       "highest": 7.19,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.53,
+       "highest": 9.96,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.906,
+       "highest": 1.74,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.24,
+       "highest": 3.09,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.815,
+       "highest": 0.925,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.816,
+       "highest": 0.925,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.53,
+       "highest": 9.96,
+       "runs": 48
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 23.0,
+       "highest": 646.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.968,
+       "highest": 2.23,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 98.8,
+       "highest": 645.0,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.938,
+       "highest": 2.29,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.94,
+       "highest": 28.7,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.882,
+       "highest": 0.962,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.881,
+       "highest": 0.962,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 98.8,
+       "highest": 645.0,
+       "runs": 48
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.57,
+       "runs": 144
+      },
+      "median_worker": {
+       "lowest": 0.999,
+       "highest": 1.34,
+       "runs": 144
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.55,
+       "runs": 144
+      },
+      "displaced_professional": {
+       "lowest": 0.875,
+       "highest": 1.34,
+       "runs": 144
+      },
+      "retiree": {
+       "lowest": 1.04,
+       "highest": 1.61,
+       "runs": 144
+      },
+      "top_1_percent": {
+       "lowest": 0.836,
+       "highest": 0.952,
+       "runs": 144
+      },
+      "top_0_1_percent": {
+       "lowest": 0.832,
+       "highest": 0.954,
+       "runs": 144
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.55,
+       "runs": 144
+      }
+     }
+    },
+    "sanders": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 0.987,
+       "highest": 0.997,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.995,
+       "highest": 1.01,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.99,
+       "highest": 0.997,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.99,
+       "highest": 0.997,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 0.979,
+       "highest": 0.986,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.995,
+       "highest": 1.01,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.03,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.994,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.993,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.999,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.999,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 32
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 5.16,
+       "highest": 311.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 0.883,
+       "highest": 1.56,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 19.2,
+       "highest": 310.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.85,
+       "highest": 1.53,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 1.07,
+       "highest": 14.3,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.941,
+       "highest": 0.991,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.941,
+       "highest": 0.995,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 19.2,
+       "highest": 310.0,
+       "runs": 32
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.37,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 0.933,
+       "highest": 1.12,
+       "runs": 96
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.35,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.954,
+       "highest": 1.24,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.34,
+       "runs": 96
+      },
+      "top_1_percent": {
+       "lowest": 0.892,
+       "highest": 0.982,
+       "runs": 96
+      },
+      "top_0_1_percent": {
+       "lowest": 0.889,
+       "highest": 0.981,
+       "runs": 96
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.35,
+       "runs": 96
+      }
+     }
+    },
+    "citizens_equity": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 1.01,
+       "highest": 1.03,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.07,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.967,
+       "highest": 0.99,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.965,
+       "highest": 0.99,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 1.01,
+       "highest": 1.07,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.04,
+       "highest": 1.13,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.965,
+       "highest": 0.991,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.961,
+       "highest": 0.99,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.29,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.08,
+       "highest": 1.79,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.24,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 1.01,
+       "highest": 1.12,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.07,
+       "highest": 1.27,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.975,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.975,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.24,
+       "runs": 48
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 14.5,
+       "highest": 205.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.01,
+       "highest": 1.38,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 60.6,
+       "highest": 204.0,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.4,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.61,
+       "highest": 9.76,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.965,
+       "highest": 0.991,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.964,
+       "highest": 0.991,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 60.6,
+       "highest": 204.0,
+       "runs": 48
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 144
+      },
+      "median_worker": {
+       "lowest": 1.01,
+       "highest": 1.09,
+       "runs": 144
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 144
+      },
+      "displaced_professional": {
+       "lowest": 1.01,
+       "highest": 1.14,
+       "runs": 144
+      },
+      "retiree": {
+       "lowest": 1.03,
+       "highest": 1.19,
+       "runs": 144
+      },
+      "top_1_percent": {
+       "lowest": 0.944,
+       "highest": 0.987,
+       "runs": 144
+      },
+      "top_0_1_percent": {
+       "lowest": 0.941,
+       "highest": 0.987,
+       "runs": 144
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 144
+      }
+     }
+    },
+    "wealth_fund": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.05,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.982,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.982,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.03,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.03,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.13,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.972,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.972,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.23,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.61,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.18,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.09,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.41,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.958,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.957,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.18,
+       "runs": 8
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 200.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.37,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 405.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.41,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 9.55,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.931,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.929,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 405.0,
+       "runs": 8
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.31,
+       "runs": 24
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.15,
+       "runs": 24
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.29,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.11,
+       "runs": 24
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.31,
+       "runs": 24
+      },
+      "top_1_percent": {
+       "lowest": 0.924,
+       "highest": 0.997,
+       "runs": 24
+      },
+      "top_0_1_percent": {
+       "lowest": 0.922,
+       "highest": 0.997,
+       "runs": 24
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.29,
+       "runs": 24
+      }
+     }
+    },
+    "openai_gift": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 1.91,
+       "highest": 3.98,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.02,
+       "highest": 12.3,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.04,
+       "highest": 1.13,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 0.998,
+       "highest": 0.999,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 0.998,
+       "highest": 0.999,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.02,
+       "highest": 12.3,
+       "runs": 4
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 0.996,
+       "highest": 0.999,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 0.996,
+       "highest": 0.999,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      }
+     }
+    },
+    "tiers": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.998,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.998,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.5,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.999,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.999,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.05,
+       "highest": 1.95,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.0,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.0,
+       "runs": 8
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 13.5,
+       "highest": 57.0,
+       "runs": 8
+      },
+      "median_worker": {
+       "lowest": 1.02,
+       "highest": 1.11,
+       "runs": 8
+      },
+      "no_assets": {
+       "lowest": 56.1,
+       "highest": 56.1,
+       "runs": 8
+      },
+      "displaced_professional": {
+       "lowest": 1.02,
+       "highest": 1.12,
+       "runs": 8
+      },
+      "retiree": {
+       "lowest": 1.57,
+       "highest": 3.41,
+       "runs": 8
+      },
+      "top_1_percent": {
+       "lowest": 0.99,
+       "highest": 0.99,
+       "runs": 8
+      },
+      "top_0_1_percent": {
+       "lowest": 0.99,
+       "highest": 0.99,
+       "runs": 8
+      },
+      "never_hired": {
+       "lowest": 56.1,
+       "highest": 56.1,
+       "runs": 8
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.5,
+       "runs": 24
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.05,
+       "runs": 24
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.05,
+       "runs": 24
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.07,
+       "runs": 24
+      },
+      "top_1_percent": {
+       "lowest": 0.982,
+       "highest": 1.0,
+       "runs": 24
+      },
+      "top_0_1_percent": {
+       "lowest": 0.981,
+       "highest": 1.0,
+       "runs": 24
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 24
+      }
+     }
+    },
+    "bridge": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.04,
+       "highest": 3.09,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 2.31,
+       "highest": 5.14,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.61,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.03,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.65,
+       "highest": 3.96,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.26,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.15,
+       "highest": 2.76,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.2,
+       "highest": 2.63,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.02,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 1.12,
+       "highest": 2.56,
+       "runs": 4
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.03,
+       "runs": 4
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 4
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.07,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.01,
+       "highest": 1.06,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "displaced_professional": {
+       "lowest": 1.77,
+       "highest": 5.52,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.01,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      }
+     }
+    },
+    "ubs": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.13,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 0.997,
+       "highest": 1.04,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.12,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.982,
+       "highest": 1.19,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.11,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.939,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.934,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.12,
+       "runs": 96
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.12,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 0.995,
+       "highest": 1.04,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.1,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.98,
+       "highest": 1.32,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.2,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.933,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.926,
+       "highest": 0.993,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.1,
+       "runs": 96
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.43,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 1.01,
+       "highest": 1.81,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3.38,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.991,
+       "highest": 1.33,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.29,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.967,
+       "highest": 0.997,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.966,
+       "highest": 0.997,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3.38,
+       "runs": 96
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 0.992,
+       "highest": 403.0,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 0.982,
+       "highest": 1.28,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.01,
+       "highest": 402.0,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.973,
+       "highest": 1.87,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 0.988,
+       "highest": 7.61,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.965,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.965,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.01,
+       "highest": 402.0,
+       "runs": 96
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.44,
+       "runs": 288
+      },
+      "median_worker": {
+       "lowest": 0.99,
+       "highest": 1.07,
+       "runs": 144
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.42,
+       "runs": 288
+      },
+      "displaced_professional": {
+       "lowest": 0.981,
+       "highest": 1.3,
+       "runs": 288
+      },
+      "retiree": {
+       "lowest": 1.01,
+       "highest": 1.14,
+       "runs": 144
+      },
+      "top_1_percent": {
+       "lowest": 0.943,
+       "highest": 0.993,
+       "runs": 144
+      },
+      "top_0_1_percent": {
+       "lowest": 0.939,
+       "highest": 0.993,
+       "runs": 144
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.42,
+       "runs": 288
+      }
+     }
+    },
+    "falc": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.91,
+       "runs": 64
+      },
+      "median_worker": {
+       "lowest": 0.995,
+       "highest": 1.09,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.9,
+       "runs": 64
+      },
+      "displaced_professional": {
+       "lowest": 0.976,
+       "highest": 1.46,
+       "runs": 64
+      },
+      "retiree": {
+       "lowest": 1.03,
+       "highest": 1.29,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.876,
+       "highest": 0.957,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.866,
+       "highest": 0.956,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.9,
+       "runs": 64
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 5.46,
+       "runs": 64
+      },
+      "median_worker": {
+       "lowest": 0.99,
+       "highest": 1.11,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 5.44,
+       "runs": 64
+      },
+      "displaced_professional": {
+       "lowest": 0.974,
+       "highest": 1.81,
+       "runs": 64
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.5,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.863,
+       "highest": 0.978,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.849,
+       "highest": 0.977,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 5.44,
+       "runs": 64
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 8.9,
+       "runs": 64
+      },
+      "median_worker": {
+       "lowest": 1.02,
+       "highest": 3.14,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 8.85,
+       "runs": 64
+      },
+      "displaced_professional": {
+       "lowest": 0.99,
+       "highest": 1.89,
+       "runs": 64
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.75,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.932,
+       "highest": 0.994,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.931,
+       "highest": 0.994,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 8.85,
+       "runs": 64
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 0.98,
+       "highest": 1020.0,
+       "runs": 64
+      },
+      "median_worker": {
+       "lowest": 0.973,
+       "highest": 1.73,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.03,
+       "highest": 1010.0,
+       "runs": 64
+      },
+      "displaced_professional": {
+       "lowest": 0.952,
+       "highest": 3.18,
+       "runs": 64
+      },
+      "retiree": {
+       "lowest": 0.969,
+       "highest": 17.7,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.929,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.929,
+       "highest": 1.0,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.03,
+       "highest": 1010.0,
+       "runs": 64
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.66,
+       "runs": 192
+      },
+      "median_worker": {
+       "lowest": 0.978,
+       "highest": 1.18,
+       "runs": 96
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3.64,
+       "runs": 192
+      },
+      "displaced_professional": {
+       "lowest": 0.969,
+       "highest": 1.76,
+       "runs": 192
+      },
+      "retiree": {
+       "lowest": 1.02,
+       "highest": 1.36,
+       "runs": 96
+      },
+      "top_1_percent": {
+       "lowest": 0.884,
+       "highest": 0.967,
+       "runs": 96
+      },
+      "top_0_1_percent": {
+       "lowest": 0.875,
+       "highest": 0.966,
+       "runs": 96
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3.64,
+       "runs": 192
+      }
+     }
+    },
+    "nit": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 5.44,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.11,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 5.44,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.53,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 5.44,
+       "runs": 16
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 10.2,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.16,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 10.2,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.14,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 10.2,
+       "runs": 16
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 16.4,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 11.0,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 16.3,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.19,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 16.3,
+       "runs": 16
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1960.0,
+       "runs": 16
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 4.56,
+       "runs": 16
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1960.0,
+       "runs": 16
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 4.92,
+       "runs": 16
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 16
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1960.0,
+       "runs": 16
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 6.95,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.57,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 6.94,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.02,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 6.94,
+       "runs": 48
+      }
+     }
+    },
+    "job_guarantee": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 2.17,
+       "highest": 8.7,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 8.7,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 1.64,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 8.7,
+       "runs": 24
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 2.17,
+       "highest": 16.3,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.05,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 16.3,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.62,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 16.3,
+       "runs": 24
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 2.17,
+       "highest": 26.2,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 16.8,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 26.2,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.7,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 26.2,
+       "runs": 24
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3140.0,
+       "runs": 12
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 6.5,
+       "runs": 12
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3140.0,
+       "runs": 24
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 7.08,
+       "runs": 12
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 12
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3140.0,
+       "runs": 24
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 2.17,
+       "highest": 11.1,
+       "runs": 36
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.71,
+       "runs": 36
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 11.1,
+       "runs": 72
+      },
+      "displaced_professional": {
+       "lowest": 1.0,
+       "highest": 2.43,
+       "runs": 36
+      },
+      "retiree": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 36
+      },
+      "top_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 36
+      },
+      "top_0_1_percent": {
+       "lowest": 1.0,
+       "highest": 1.0,
+       "runs": 36
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 11.1,
+       "runs": 72
+      }
+     }
+    },
+    "planG": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.38,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.953,
+       "highest": 1.08,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.37,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.567,
+       "highest": 0.933,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 0.871,
+       "highest": 1.21,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.909,
+       "highest": 0.982,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.927,
+       "highest": 0.989,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.37,
+       "runs": 48
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.76,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.898,
+       "highest": 1.05,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.74,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.449,
+       "highest": 0.948,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 0.834,
+       "highest": 1.46,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.889,
+       "highest": 0.987,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.902,
+       "highest": 0.997,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.74,
+       "runs": 48
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 16.9,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.94,
+       "highest": 11.5,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 16.9,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.516,
+       "highest": 2.14,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 0.956,
+       "highest": 4.49,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.688,
+       "highest": 0.906,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.692,
+       "highest": 0.907,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 16.9,
+       "runs": 48
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 7.65,
+       "highest": 781.0,
+       "runs": 48
+      },
+      "median_worker": {
+       "lowest": 0.517,
+       "highest": 2.61,
+       "runs": 48
+      },
+      "no_assets": {
+       "lowest": 31.0,
+       "highest": 781.0,
+       "runs": 48
+      },
+      "displaced_professional": {
+       "lowest": 0.42,
+       "highest": 2.1,
+       "runs": 48
+      },
+      "retiree": {
+       "lowest": 1.05,
+       "highest": 34.2,
+       "runs": 48
+      },
+      "top_1_percent": {
+       "lowest": 0.645,
+       "highest": 0.951,
+       "runs": 48
+      },
+      "top_0_1_percent": {
+       "lowest": 0.643,
+       "highest": 0.957,
+       "runs": 48
+      },
+      "never_hired": {
+       "lowest": 31.0,
+       "highest": 781.0,
+       "runs": 48
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 3.06,
+       "runs": 144
+      },
+      "median_worker": {
+       "lowest": 0.856,
+       "highest": 1.28,
+       "runs": 144
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 3.04,
+       "runs": 144
+      },
+      "displaced_professional": {
+       "lowest": 0.406,
+       "highest": 1.05,
+       "runs": 144
+      },
+      "retiree": {
+       "lowest": 0.86,
+       "highest": 1.62,
+       "runs": 144
+      },
+      "top_1_percent": {
+       "lowest": 0.694,
+       "highest": 0.98,
+       "runs": 144
+      },
+      "top_0_1_percent": {
+       "lowest": 0.694,
+       "highest": 0.986,
+       "runs": 144
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 3.04,
+       "runs": 144
+      }
+     }
+    },
+    "land_tax": {
+     "little_happens": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.23,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.1,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.22,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.628,
+       "highest": 0.936,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 0.957,
+       "highest": 1.17,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.938,
+       "highest": 0.983,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.956,
+       "highest": 0.988,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.22,
+       "runs": 32
+      }
+     },
+     "fast": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 2.56,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 1.0,
+       "highest": 1.13,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 2.54,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.558,
+       "highest": 0.958,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 0.997,
+       "highest": 1.41,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.915,
+       "highest": 0.976,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.929,
+       "highest": 0.978,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 2.54,
+       "runs": 32
+      }
+     },
+     "very_fast": {
+      "entry_worker": {
+       "lowest": 1.77,
+       "highest": 17.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 1.31,
+       "highest": 11.5,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 1.75,
+       "highest": 17.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.806,
+       "highest": 2.15,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 1.26,
+       "highest": 4.51,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.69,
+       "highest": 0.907,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.693,
+       "highest": 0.907,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 1.75,
+       "highest": 17.0,
+       "runs": 32
+      }
+     },
+     "explosive": {
+      "entry_worker": {
+       "lowest": 28.5,
+       "highest": 1200.0,
+       "runs": 32
+      },
+      "median_worker": {
+       "lowest": 0.992,
+       "highest": 3.26,
+       "runs": 32
+      },
+      "no_assets": {
+       "lowest": 124.0,
+       "highest": 1200.0,
+       "runs": 32
+      },
+      "displaced_professional": {
+       "lowest": 0.956,
+       "highest": 3.47,
+       "runs": 32
+      },
+      "retiree": {
+       "lowest": 2.22,
+       "highest": 52.5,
+       "runs": 32
+      },
+      "top_1_percent": {
+       "lowest": 0.784,
+       "highest": 0.937,
+       "runs": 32
+      },
+      "top_0_1_percent": {
+       "lowest": 0.779,
+       "highest": 0.935,
+       "runs": 32
+      },
+      "never_hired": {
+       "lowest": 124.0,
+       "highest": 1200.0,
+       "runs": 32
+      }
+     },
+     "slow_adoption": {
+      "entry_worker": {
+       "lowest": 1.0,
+       "highest": 1.99,
+       "runs": 96
+      },
+      "median_worker": {
+       "lowest": 1.01,
+       "highest": 1.25,
+       "runs": 96
+      },
+      "no_assets": {
+       "lowest": 1.0,
+       "highest": 1.98,
+       "runs": 96
+      },
+      "displaced_professional": {
+       "lowest": 0.536,
+       "highest": 0.964,
+       "runs": 96
+      },
+      "retiree": {
+       "lowest": 0.972,
+       "highest": 1.34,
+       "runs": 96
+      },
+      "top_1_percent": {
+       "lowest": 0.922,
+       "highest": 0.983,
+       "runs": 96
+      },
+      "top_0_1_percent": {
+       "lowest": 0.935,
+       "highest": 0.987,
+       "runs": 96
+      },
+      "never_hired": {
+       "lowest": 1.0,
+       "highest": 1.98,
+       "runs": 96
+      }
+     }
+    }
+   }
+  },
+  "find_yourself": {
+   "note": "ASSUMED. Band edges for the home page's household finder. Income edges sit near the halfway point in ratio between neighboring example households' incomes in late-2026 dollars (the geometric means are in halfway_in_ratio); savings edges near the halfway point between the entry worker's, the retiree's and the professional's survey net worth; age edges are ours. The finder only points a reader to the nearest of the eight example households; it computes nothing new.",
+   "income_edges": {
+    "low_to_middle": 45000,
+    "middle_to_high": 130000,
+    "high_to_top_1_percent": 800000,
+    "top_1_to_top_0_1_percent": 5000000
+   },
+   "halfway_in_ratio": {
+    "entry_worker_and_median_worker": 46000.0,
+    "median_worker_and_displaced_professional": 130000.0,
+    "displaced_professional_and_top_1_percent": 810000.0,
+    "top_1_percent_and_top_0_1_percent": 4900000.0,
+    "savings_entry_worker_and_retiree": 50000.0,
+    "savings_retiree_and_displaced_professional": 460000.0
+   },
+   "savings_edges": {
+    "little_to_some": 50000,
+    "some_to_a_lot": 500000
+   },
+   "age_edges": {
+    "young_below": 30,
+    "middle_up_to": 64,
+    "older_from": 65
+   }
   }
  }
 }

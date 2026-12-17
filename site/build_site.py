@@ -502,6 +502,118 @@ def cast_section(intro):
 def lead_class(text):
     """Paragraphs in the panels that open with a bold lead-in are set as labelled facts. The words are untouched."""
     return ' class="fact"' if re.match(r"^\*\*[^*]+[.?]\*\*\s", text) else ""
+# ------------------------------------------------------------------ the household finder
+# Four questions at the top of the home page point a reader to the nearest of the eight example households. Every figure the
+# finder shows is a traced figure in this page's static HTML (checked by the verifier like any other): the questions' band edges
+# (site/find_yourself), and, lower down in the "someone like you" section, one card per household with every plan's 2040 range
+# in feels-like dollars (site/feels_like_2026/outcomes) and its lowest ratio to no plan, run for run (site/paired_vs_none). site.js
+# only scores the answers against each household and copies the closest household's card up to the finder. With JavaScript off
+# the finder is eight links to those cards. Nothing is sent anywhere.
+FYR = RESJ["site"].get("find_yourself"); PVN = RESJ["site"].get("paired_vs_none")
+FLO = RESJ["site"]["feels_like_2026"]
+def _fyfig(sub):
+    key = "site/find_yourself/" + sub; v = FYR
+    for p_ in sub.split("/"): v = v[p_]
+    return fig(f"${v:,.0f}" if ("income" in sub or "savings" in sub) else str(v), key, "ASSUMED")
+def _today(k):
+    key = "site/feels_like_2026/base_2025_income_in_2026_dollars/" + k
+    return fig(f"${FLO['base_2025_income_in_2026_dollars'][k]:,.0f}", key, "DERIVED")
+# Each household's place on the four questions, used by site.js to score the answers (income counts most, then situation, then
+# age and savings) and to say where the example differs. "any" = the household is a position on the income ladder, not a person
+# of one age or one balance sheet, so that question does not count against it.
+FY_PROFILE = {
+    "entry_worker": dict(age="young", inc="low", sav="little", sit="lost"),
+    "median_worker": dict(age="any", inc="middle", sav="any", sit="working"),
+    "no_assets": dict(age="any", inc="none", sav="little", sit="lost"),
+    "displaced_professional": dict(age="middle", inc="high", sav="alot", sit="lost"),
+    "retiree": dict(age="older", inc="low", sav="some", sit="retired"),
+    "top_1_percent": dict(age="any", inc="top1", sav="alot", sit="any"),
+    "top_0_1_percent": dict(age="any", inc="top01", sav="alot", sit="any"),
+    "never_hired": dict(age="young", inc="none", sav="little", sit="never"),
+}
+FY_TODAY = {   # how each household's income today reads, digit-free around the traced figure
+    "no_assets": ("Today: about ", " a year, from the safety net, in late-2026 dollars. The later figures are what the income would buy of this household's usual mix of things, housing included, so they can differ from what the safety net pays in cash."),
+    "never_hired": ("Measured against the first job this person did not get: about ", " a year, in late-2026 dollars."),
+}
+FY_EXTRA = {   # said in plain view on the card, because the finder may send a reader here who is not like this example
+    "median_worker": "This is whoever sits in the middle of the income ladder each year, not one person who keeps a job. In a future where many jobs go, the person in the middle can be someone out of work, and the middle adult with a plan and without one can be different people.",
+    "entry_worker": "This example loses the job and is never hired again, in every future we ran. With no plan it lives on the safety net in most runs, so the last column mostly measures what a plan pays on top of the net: read the dollars first. Later figures are what the income would buy of the household's usual mix of things, housing included, so the safety net can feel like less than it pays in cash.",
+    "displaced_professional": "This example loses the job and is never hired again, in every future we ran.",
+    "no_assets": "With no plan this adult lives on the safety net, so the last column mostly measures what a plan pays on top of the net: read the dollars first.",
+    "never_hired": "With no plan this person lives on the safety net, so the last column mostly measures what a plan pays on top of the net: read the dollars first. Later figures are what the income would buy of the household's usual mix of things, housing included, so the safety net can feel like less than it pays in cash.",
+}
+def _fy_questions():
+    e = lambda s: _fyfig("income_edges/" + s); sv = lambda s: _fyfig("savings_edges/" + s); ag = lambda s: _fyfig("age_edges/" + s)
+    qs = [("fy-sit", "sit", "Situation", [("working", "Working"), ("lost", "Lost a job, or expect to"), ("never", "Never had a paid job yet"), ("retired", "Retired")]),
+          ("fy-age", "age", "Age", [("young", f"Under {ag('young_below')}"), ("middle", f"{ag('young_below')} to {ag('middle_up_to')}"), ("older", f"{ag('older_from')} or older")]),
+          ("fy-inc", "inc", "Your own income a year, before tax", [("none", "None"), ("low", f"Under {e('low_to_middle')}"), ("middle", f"{e('low_to_middle')} to under {e('middle_to_high')}"),
+                                                     ("high", f"{e('middle_to_high')} to under {e('high_to_top_1_percent')}"), ("top1", f"{e('high_to_top_1_percent')} to under {e('top_1_to_top_0_1_percent')}"),
+                                                     ("top01", f"{e('top_1_to_top_0_1_percent')} or more")]),
+          ("fy-sav", "sav", "Savings and home equity, less debts", [("little", f"Under {sv('little_to_some')}"), ("some", f"{sv('little_to_some')} to under {sv('some_to_a_lot')}"), ("alot", f"{sv('some_to_a_lot')} or more")])]
+    out = ""
+    for iid, ctl, lab, opts in qs:
+        o = '<option value="">Choose</option>' + "".join(f'<option value="{v}">{t}</option>' for v, t in opts)
+        out += f'<div class="fy-q"><label for="{iid}">{esc(lab)}</label><select id="{iid}" data-fy="{ctl}" autocomplete="off">{o}</select></div>'
+    return out
+def finder():
+    if not FYR: raise SystemExit("results.json: site/find_yourself missing (run the model: paper/code/chooser_arm.py)")
+    links = "".join(f'<li><a href="#hh-{k}">{esc(META["classes"][k]["label"])}</a></li>' for k in CLASSES)
+    return (f'<section class="fy" id="find-yourself" aria-labelledby="fy-h">'
+            f'<h2 id="fy-h" class="fy-h">Find yourself, or someone you care about</h2>'
+            f'<p class="fy-lede" hidden data-js-only>Four questions point you to the closest of our eight example households (income counts most), and what every plan gives it in each future. A rough pointer, not a match.</p>'
+            f'<form class="fy-form" hidden data-js-only onsubmit="return false" autocomplete="off">{_fy_questions()}</form>'
+            f'<p id="fy-sum" class="vh" aria-live="polite"></p><div id="fy-out"></div>'
+            f'<div class="fy-links" data-fy-fallback><p class="fy-lede">Pick the household closest to yours, or to someone you care about, to see what every plan gives it in each future:</p><ul>{links}</ul></div>'
+            f'<p class="fy-note">Your answers are not sent anywhere.</p></section>')
+def _usd_fig(pid, w, k, end):
+    v = FLO["outcomes"][pid]["own_scale"][w][k]["in_2040"][end]
+    key = f"site/feels_like_2026/outcomes/{pid}/own_scale/{w}/{k}/in_2040/{end}"
+    return fig("none" if v is None else f"${v:,.0f}", key, "DERIVED")
+def _ratio(v):
+    """Three significant figures with trailing zeros (0.998, 1.00, 1.47, 10.5), as stored: a stored value below one never shows as one; 1.00 covers true values from 0.9995 to just under 1.005, which the page says."""
+    if v >= 100: return f"{int(round(v)):,}"
+    return f"{v:#.3g}"
+def _pv_fig(pid, w, k, end):
+    v = PVN["ratios"][pid][w][k][end]
+    return fig(_ratio(v), f"site/paired_vs_none/ratios/{pid}/{w}/{k}/{end}", "DERIVED") + "\u00d7"
+FY_HOW = ("How to read this. The dollars are what a year of income in 2040 would feel like: what it would buy, in late-2026 dollars, of the mix of things the household buys now. "
+          "The first is the worst run and the second the best: the lowest and highest 2040 result across every variant we ran for that plan in that future. "
+          "The sensitivity tests reported separately are not included. "
+          "The last column takes each of those runs, divides it by the no-plan run with the same switches in the same future, and shows the lowest of those ratios in 2040, to three figures. "
+          "It need not come from the same run as either dollar figure. {below} One point zero zero means somewhere from a twentieth of a percent below doing nothing to half a percent above it. "
+          "The plans with a cap (Plan A, Plan G and the composite with a cap) run in the slower economy their cap creates and are set against no plan in the uncapped one.")
+FY_POSITION = ("median_worker", "top_1_percent", "top_0_1_percent")   # positions on the income ladder, not people
+FY_BELOW = "Below one, at least one run leaves the household worse off than doing nothing."
+FY_BELOW_POS = "Below one, at least one run leaves this position on the income ladder lower than it is with no plan; the people in it can differ between the two."
+def household_cards():
+    """One card per household: for each world, every plan's 2040 range in feels-like dollars (worst run first) and its lowest ratio to no plan, run for run."""
+    if not PVN: raise SystemExit("results.json: site/paired_vs_none missing (run the model: paper/code/paired_arm.py)")
+    order = [BY["none"]] + [p for p in PLANS if p["id"] != "none"]
+    cards = ""
+    for k in CLASSES:
+        pre, post = FY_TODAY.get(k, ("Today: about ", " a year, in late-2026 dollars."))
+        worlds = ""
+        for w in PACES:
+            rows = ""
+            for p in order:
+                pv = "the baseline" if p["id"] == "none" else _pv_fig(p["id"], w, k, "lowest")
+                rows += (f'<tr class="fam-{FAM_OF[p["id"]]}"><th scope="row"><a href="{href(p)}">{esc(short_name(p))}</a></th>'
+                         f'<td><span class="hh-lab">Feels like in 2040: </span><b>{_usd_fig(p["id"], w, k, "low")}</b> to {_usd_fig(p["id"], w, k, "high")}</td>'
+                         f'<td><span class="hh-lab">Against no plan in 2040, lowest ratio: </span>{pv}</td></tr>')
+            worlds += (f'<div class="hh-world" data-world="{w}"><h4 class="hh-wh">{esc(SHORT_WORLD[w])}</h4>'
+                       f'<table class="hh-t"><thead><tr><th scope="col">Plan</th><th scope="col">Feels like in 2040, a year: worst run to best run</th>'
+                       f'<th scope="col">Against no plan in 2040: lowest ratio, run for run</th></tr></thead><tbody>{rows}</tbody></table></div>')
+        prof = FY_PROFILE[k]
+        extra = f'<p class="hh-extra">{FY_EXTRA[k]}</p>' if k in FY_EXTRA else ""
+        cards += (f'<div class="hh" id="hh-{k}" data-cls="{k}" data-age="{prof["age"]}" data-inc="{prof["inc"]}" data-sav="{prof["sav"]}" data-sit="{prof["sit"]}">'
+                  f'<h3 class="hh-h">{esc(META["classes"][k]["label"])}</h3>'
+                  f'<p class="hh-today">{pre}{_today(k)}{post}</p>{extra}'
+                  f'<p class="hh-def">{esc(META["classes"][k]["definition"])}</p>'
+                  f'{worlds}'
+                  f'<p class="hh-how">{FY_HOW.format(below=FY_BELOW_POS if k in FY_POSITION else FY_BELOW)}</p>'
+                  f'<p class="hh-caveat">Every run means every variant we ran: a set of switches, not odds. Each household is an example, not a forecast for any one person.</p>'
+                  f'<p class="hh-more"><a href="#five-futures-eight-households">The five futures and eight households</a><span class="hh-sw"> \u00b7 <a href="#you" data-fy-switch="{k}">This household in the full switcher</a></span></p></div>')
+    return cards
 INTRO = [("Why ask now", "why"), ("What has been proposed", "proposed"), ("What this site does", "does"), ("Who did the work, and how much to trust it", "trust"), ("How to read this site", "read")]
 def home():
     bs = blocks(load("home.md"))
@@ -514,7 +626,7 @@ def home():
     if len(q) != 2: raise SystemExit("home.md: The question must be the question and one paragraph")
     best_short = NAMES["pick"]["short"]; cap_short = NAMES["safety_pick"]["short"]; cap1 = lambda s: s[0].upper() + s[1:]
     hero = f"""<section class="hero" aria-label="The question"><div class="wrap wide"><div class="hero-grid">
-<div class="hero-txt"><p class="byline">{esc(CFG['byline'])}{ph('byline_is_placeholder')}</p><h1>{inline(q[0]['text'])}</h1>{AUDIO_PLACE}<p class="standfirst">{inline(q[1]['text'])}</p></div>
+<div class="hero-txt"><p class="byline">{esc(CFG['byline'])}{ph('byline_is_placeholder')}</p><h1>{inline(q[0]['text'])}</h1>{finder()}{AUDIO_PLACE}<p class="standfirst">{inline(q[1]['text'])}</p></div>
 <div>{film("The whole review, start to finish", "overview", compact=False)}</div>
 </div></div></section>"""
     # the answer first (are you better off, and by how much; why our choice), then the introduction
@@ -600,6 +712,7 @@ def home():
 <div><label for="sw-scale">Size of each plan</label><select id="sw-scale" data-ctl="scale"></select></div></div>
 <div id="sw-out" aria-live="polite"><noscript><p class="small">The switcher needs JavaScript. Every figure it shows is also on each plan's own page, in the same order.</p></noscript></div>
 </div>
+{fold('<span class="fold-t">Each household, every plan, every future, as tables</span>', household_cards(), cls="astable hh-fold")}
 {film("What it means for someone like you", "switcher")}
 </div></section>"""
     ru = [p for p in PLANS if p["tier"] == "runner_up"]

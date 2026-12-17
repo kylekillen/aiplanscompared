@@ -153,6 +153,108 @@
       });
     }
 
+    /* ---- the household finder: four answers are scored against the eight example households (income counts
+       most, then situation, then age and savings) and the closest household's card is copied up from the "someone like you"
+       section. Every figure shown is already on the page, traced. The answers are not sent anywhere and not saved. ---- */
+    var fy = doc.getElementById("find-yourself");
+    if (fy) {
+      var fyOut = doc.getElementById("fy-out"), fySum = doc.getElementById("fy-sum"), fyFb = fy.querySelector("[data-fy-fallback]"), fySel = {}, fyWorld = null;
+      if (fyFb) fyFb.hidden = true;
+      all("select[data-fy]", fy).forEach(function (s) { fySel[s.getAttribute("data-fy")] = s; s.value = ""; });
+      var FY_DIM = { sit: "situation", age: "age", inc: "income", sav: "savings" };
+      var FY_ORD = { inc: ["none", "low", "middle", "high", "top1", "top01"], age: ["young", "middle", "older"], sav: ["little", "some", "alot"] };
+      var FY_SIT = { working: { working: 0, lost: 1, never: 2, retired: 2 }, lost: { working: 1, lost: 0, never: 1, retired: 2 }, never: { working: 2, lost: 1, never: 0, retired: 2 }, retired: { working: 2, lost: 2, never: 2, retired: 0 } };
+      var FY_W = { inc: 3, sit: 2, age: 1, sav: 1 };
+      var fyGap = function (d, mine, theirs) {
+        if (!mine || theirs === "any") return 0;
+        if (d === "sit") return FY_SIT[mine][theirs];
+        return Math.abs(FY_ORD[d].indexOf(mine) - FY_ORD[d].indexOf(theirs));
+      };
+      var fyCards = all(".hh[data-cls]");
+      var fyTies = [];
+      var fyPick = function (a) {
+        var best = null; fyTies = [];
+        fyCards.forEach(function (c) {
+          var score = 0;
+          ["inc", "sit", "age", "sav"].forEach(function (d) { score += FY_W[d] * fyGap(d, a[d], c.getAttribute("data-" + d)); });
+          var sitGap = fyGap("sit", a.sit, c.getAttribute("data-sit"));
+          if (!best || score < best.score || (score === best.score && sitGap < best.sitGap)) { best = { c: c, score: score, sitGap: sitGap }; fyTies = []; }
+          else if (score === best.score && sitGap === best.sitGap) fyTies.push(c);   /* equally close: named and linked, never hidden */
+        });
+        return best ? best.c : null;
+      };
+      var fyList = function (xs) { return xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1]; };
+      var fyLink = function (cls) { var s = doc.getElementById("hh-" + cls), h = s && s.querySelector(".hh-h"); return el("a", { href: "#hh-" + cls, text: h ? h.textContent : cls }); };
+      var fyShow = function () {
+        var a = {}; Object.keys(fySel).forEach(function (k) { a[k] = fySel[k].value; });
+        fyOut.textContent = "";
+        if (!a.sit || !a.inc) { fyOut.appendChild(el("p", { cls: "fy-hint", text: "Choose at least your situation and your income to see the closest example." })); fySum.textContent = ""; return; }
+        var src = fyPick(a); if (!src) return;
+        var cls = src.getAttribute("data-cls");
+        var card = src.cloneNode(true); card.removeAttribute("id"); card.classList.add("fy-card");
+        var h = card.querySelector(".hh-h"), label = h ? h.textContent : "";
+        var diff = [], blank = [];
+        ["sit", "age", "inc", "sav"].forEach(function (d) {
+          var p = src.getAttribute("data-" + d);
+          if (!a[d]) blank.push(FY_DIM[d]); else if (p !== "any" && fyGap(d, a[d], p) > 0) diff.push(FY_DIM[d]);
+        });
+        var head = el("h3", { cls: "fy-match" }, [el("span", { cls: "fy-k", text: "Closest example, a rough pointer" }), el("b", { text: label })]);
+        if (h) h.parentNode.replaceChild(head, h);
+        var notes = [];
+        notes.push(diff.length ? "Where it differs from your answers: " + fyList(diff) + ". Read who this example is, below, and allow for the difference." : "On the questions you answered, nothing sets it apart from you, but it is still one example, not you.");
+        if (blank.length) notes.push("You left " + fyList(blank) + " blank, so the pointer ignores " + (blank.length > 1 ? "them" : "it") + ".");
+        var today = card.querySelector(".hh-today"), at = today;
+        notes.forEach(function (t) { var p = el("p", { cls: "fy-diff", text: t }); at.parentNode.insertBefore(p, at.nextSibling); at = p; });
+        if (fyTies.length) {
+          var tp = el("p", { cls: "fy-diff" }, ["Equally close on your answers: "]);
+          fyTies.forEach(function (c, i) { if (i) tp.appendChild(doc.createTextNode(i === fyTies.length - 1 ? " and " : ", ")); tp.appendChild(fyLink(c.getAttribute("data-cls"))); });
+          tp.appendChild(doc.createTextNode(". This shows the first."));
+          at.parentNode.insertBefore(tp, at.nextSibling); at = tp;
+        }
+        if (cls === "median_worker" && a.sit === "lost") {   /* no example has lost a mid-wage job: the two job-loss examples bracket it */
+          var br = el("p", { cls: "fy-diff" }, ["No example here has lost a job in the middle of the income range. The two examples who lose their jobs bracket that case: ", fyLink("entry_worker"), " and ", fyLink("displaced_professional"), "."]);
+          at.parentNode.insertBefore(br, at.nextSibling); at = br;
+        }
+        if ((cls === "entry_worker" || cls === "displaced_professional") && a.sit === "working") {
+          var un = el("p", { cls: "fy-diff", text: "If you keep your job, read these figures as the unlucky case." });
+          at.parentNode.insertBefore(un, at.nextSibling);
+        }
+        var sw = card.querySelector(".hh-sw"); if (sw) sw.parentNode.removeChild(sw);   /* the switcher remembers its household; the finder keeps nothing */
+        var worlds = all(".hh-world", card);
+        if (!fyWorld) fyWorld = worlds.length ? worlds[0].getAttribute("data-world") : null;
+        var chips = el("div", { cls: "chips fy-worlds", role: "radiogroup", "aria-label": "Future" });
+        var paint = function (focus) {
+          worlds.forEach(function (w) { w.hidden = w.getAttribute("data-world") !== fyWorld; });
+          all("button", chips).forEach(function (b) {
+            var on = b.getAttribute("data-world") === fyWorld; b.setAttribute("aria-checked", on ? "true" : "false"); b.tabIndex = on ? 0 : -1;
+            if (on && focus) b.focus();
+          });
+        };
+        var ids = worlds.map(function (w) { return w.getAttribute("data-world"); });
+        worlds.forEach(function (w, i) {
+          var t = w.querySelector(".hh-wh"), id = ids[i];
+          var b = el("button", { type: "button", cls: "chip", role: "radio", "data-world": id, text: t ? t.textContent : id });
+          b.addEventListener("click", function () { fyWorld = id; paint(true); });
+          b.addEventListener("keydown", function (e) {
+            var d = (e.key === "ArrowRight" || e.key === "ArrowDown") ? 1 : (e.key === "ArrowLeft" || e.key === "ArrowUp") ? -1 : 0; if (!d) return;
+            e.preventDefault(); fyWorld = ids[(ids.indexOf(fyWorld) + d + ids.length) % ids.length]; paint(true);
+          });
+          chips.appendChild(b);
+          if (t) t.classList.add("vh");
+        });
+        if (worlds.length) worlds[0].parentNode.insertBefore(el("div", { cls: "fy-wpick" }, [el("p", { cls: "fy-k", text: "Choose a future" }), chips]), worlds[0]);
+        paint(false);
+        fyOut.appendChild(card);
+        fySum.textContent = "Closest example: " + label + "." + (diff.length ? " It differs on " + fyList(diff) + "." : "") + (fyTies.length ? " " + fyTies.length + " other " + (fyTies.length > 1 ? "examples are" : "example is") + " equally close; the card names " + (fyTies.length > 1 ? "them" : "it") + "." : "");
+      };
+      Object.keys(fySel).forEach(function (k) { fySel[k].addEventListener("change", fyShow); });
+      doc.addEventListener("click", function (e) {
+        var lk = e.target.closest ? e.target.closest("a[data-fy-switch]") : null; if (!lk) return;
+        var src = doc.getElementById("hh-" + lk.getAttribute("data-fy-switch")), h = src && src.querySelector(".hh-h"), want = h ? h.textContent : "";
+        all('#switcher [data-ctl="cls"] button').forEach(function (b) { if (b.textContent === want) b.click(); });
+      });
+    }
+
     /* ---- the switcher ---- */
     var sw = doc.getElementById("switcher"), D = window.SWITCHER_DATA;
     if (sw && D) {

@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 17, 2026: Find yourself: four questions at the top of the home page
+
+Version 1.7.
+
+**What changed.** The home page now opens with a household finder. A reader answers four questions (situation, age, own income before tax, savings and home equity) and is pointed to the closest of the eight example households, with where it differs from the answers. For each of the five futures the finder shows what every plan gives that household in 2040 in feels-like dollars, worst run to best run, no plan first, and a new column: each run of the plan divided by the no-plan run with the same switches in the same future, in 2040, showing the lowest of those ratios. Below one, at least one run leaves the household worse off than doing nothing. The lowest ratio need not come from the same run as the lowest dollars. The same figures sit as tables in the section on what it means for someone like you, and with JavaScript off the finder is a list of links to them. The answers are not sent anywhere. No earlier figure changed.
+
+**Why.** Readers arrive not knowing which example household is closest to theirs, and one headline range may not apply to them. The ratio column is shown for every plan, not only our choice, so that no plan is singled out; where a household lives on the safety net with no plan, the finder says to read the dollars first, because the ratio there mostly measures what a plan pays on top of the net.
+
+**Prompted by.** Our own review of how readers find their household.
+
+**Pages touched.** [the home page](index.md), this page.
+
 ## December 14, 2026: Plan G (Progress and Poverty) over the long run, as one of its authors sees it
 
 Version 1.6.
