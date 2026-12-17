@@ -112,6 +112,7 @@ def para(md, start):
         if p.strip().startswith(start): return p.strip()
     return ""
 
+PF_CHECK = {}
 def build_all():
     cl, rel_info = release()
     data = json.load(open(os.path.join(CONTENT, "site-data.json")))
@@ -193,6 +194,16 @@ def build_all():
                                  "sources": [{"id": k, "figure": {"value": v["value"], "key": f"site/sources_read/{k}/value", "tag": "READ"}, "found_in_saved_text": v.get("found_in_saved_text"),
                                               "context": v.get("context")} for k, v in sorted(srcs.items())]})
     out["data/site-data.json"] = open(os.path.join(CONTENT, "site-data.json")).read()
+    # the home page's personal finder: its data file is derived here, so the verifier compares the built copy with what
+    # results.json gives; and the site's arithmetic (personal.py, and the built assets/personal.js under node) must reproduce the model's samples.
+    import personal as _PF
+    _res = json.load(open(os.path.join(HERE, "..", "paper", "results.json")))
+    out["assets/personal-data.js"] = _PF.data_js(_res)
+    _pjs = os.path.join(HERE, "build", "assets", "personal.js")
+    _bad, _w, _wn = _PF.check(_res, _pjs if os.path.exists(_pjs) else os.path.join(HERE, "static", "personal.js"))
+    if os.path.exists(_pjs) and open(_pjs).read() != open(os.path.join(HERE, "static", "personal.js")).read(): _bad.append("build/assets/personal.js differs from site/static/personal.js")
+    if _bad: raise SystemExit("personal finder: the site's arithmetic does not reproduce the model: " + "; ".join(_bad[:8]))
+    PF_CHECK.update(samples=len(_res["site"]["personal_finder"]["samples"]), largest_gap_python=_w, largest_gap_js=_wn)
     num = {"type": "object", "required": ["value", "key", "tag"], "properties": {"value": {"type": ["number", "null"]}, "key": {"type": "string"}, "tag": {"enum": ["READ", "DERIVED", "ASSUMED"]}}}
     out["data/plans.schema.json"] = J({"$schema": "https://json-schema.org/draft/2020-12/schema", "$id": BASE + "data/plans.schema.json", "title": "Plans, as reviewed on " + CFG["site_name"],
         "type": "object", "required": ["version", "updated", "plans"], "$defs": {"number": num, "range": {"type": "object", "properties": {"low": {"$ref": "#/$defs/number"}, "high": {"$ref": "#/$defs/number"}, "low_when": {"type": "string"}, "high_when": {"type": "string"}}}},
@@ -279,6 +290,7 @@ def main():
     for path, text in out.items():
         full = os.path.join(BUILD, path); os.makedirs(os.path.dirname(full), exist_ok=True); open(full, "w").write(text)
     n = heads(twins, rel_info)
+    print(f"personal finder: {PF_CHECK.get('samples')} model samples reproduced; largest gap Python {PF_CHECK.get('largest_gap_python'):.1e}, JavaScript " + (f"{PF_CHECK['largest_gap_js']:.1e}" if PF_CHECK.get('largest_gap_js') is not None else "not checked (no node)"))
     size = sum(len(t.encode()) for t in out.values())
     print(f"machine layer: {len(twins)} markdown twins, llms.txt, llms-full.txt ({len(out['llms-full.txt'].encode())/1e3:.0f} KB), {sum(1 for p in out if p.startswith('data/'))} data files, "
           f"changelog.json/xml, robots.txt, sitemap.xml | {len(out)} files, {size/1e6:.2f} MB | heads on {n} pages | version {rel_info['version']}")

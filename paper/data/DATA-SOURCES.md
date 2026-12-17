@@ -10,7 +10,7 @@ Summary:
 | Plan A explorer output (`explorer_*.json`) | 3 | No license published. The explorer page carries a banner: "Work-in-progress draft — do not share without permission from romeo@ai-futures.org". | **Not shipped** until the authors give permission (they have been asked). The model cannot run without these three files: get them with `tools/fetch_explorer.py` (see below). |
 | World Inequality Database via Our World in Data (`raw/owid_*.csv`) | 4 | Our World in Data: CC BY 4.0 for its own processing; its metadata records WID's license as CC BY 4.0. | **Ship** the 4 files, with attribution. `fetch_data.py` re-downloads them. |
 | Federal Reserve Distributional Financial Accounts (`raw/dfa*`) | 1 | Public domain ("Unless otherwise indicated, information on Board's website is in the public domain and may be copied and distributed without permission. Please cite to the Board as the source"). | **Ship** `dfa-networth-levels.csv`. Leave out the 3 unused DFA files. |
-| Federal Reserve Survey of Consumer Finances 2025 (not shipped) | 0 | Public domain (the Board's disclaimer, as for the Distributional Financial Accounts). | **Not shipped.** The example households' holdings are typed into `paper/code/site_arm.py` (`AM["HOLD"]`) with the survey figures they come from; `tools/scf_groups.py` re-derives them from the public extract. See section 3a. |
+| Federal Reserve Survey of Consumer Finances 2025 (not shipped) | 0 | Public domain (the Board's disclaimer, as for the Distributional Financial Accounts). | **Not shipped.** The example households' holdings are typed into `paper/code/site_arm.py` (`AM["HOLD"]`) with the survey figures they come from; `tools/scf_groups.py` re-derives them from the public extract. The personal finder's savings and balance-sheet mix by age and income ships as `scf_mix_2025.json` (a summary the repository derives, not the survey file); `tools/scf_mix.py` re-derives it. See section 3a. |
 | Everything else in `raw/` | 0 | — | **Not needed; leave out** (44 files: 38 failed downloads holding a 404 message, 2 duplicates, 4 unused series). |
 
 ## 1. The Plan A authors' explorer output
@@ -162,6 +162,12 @@ member's balance sheet (members between the 25th and 75th percentile of net wort
 200 to 300 thousand dollars and head aged 40 to 54 (also 30 to 39, a stated variant); 22-year-old, head aged 20 to 25 with a
 wage of 20 to 50 thousand dollars; mid-wage worker, families between the 40th and 60th income percentile with wages; retiree,
 retired head aged 65 to 79 with Social Security and pension income of 15 to 45 thousand dollars.
+
+The home page's personal finder reads `paper/data/scf_mix_2025.json` (shipped): for six age bands and six family-income
+bands, the cell's median income, median net worth and the balance-sheet mix of a typical member, by the same rule. The
+finder uses it to guess what a reader's savings are made of (and, when the reader leaves savings blank, how much they are).
+`paper/code/personal_arm.py` reads only this file, never the survey extract. To re-derive it:
+`python tools/scf_mix.py sources/scf2025/extract/SCFP2025.csv paper/data/scf_mix_2025.json` (needs pandas).
 
 The split of every wealth group's net worth into housing and everything else is read from `raw/dfa-networth-levels.csv`
 (real estate less home mortgages over net worth, latest quarter), the file in section 3.

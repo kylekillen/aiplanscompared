@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 17, 2026: The finder now takes your own numbers
+
+Version 1.8.
+
+**What changed.** The finder at the top of the home page no longer points you to the nearest of our eight example households. You type your own age, pay, savings and situation (working, lost a job, never had one, retired), and the model works out, in your browser, what your income would feel like in 2040 in each of the five futures: one figure per plan for your whole income under that plan, in feels-like dollars, against your income today. The figure is one run with three switches set where we start them, not a forecast: whether a later Congress cuts the program, whether part of the tax escapes, and whether new firms take today's owners' share of company income. Flip them to see how much rests on each. Every run we tried, worst to best, is one click away. If you leave your home equity blank, your savings are split like the typical household of your age and income in the Federal Reserve's Survey of Consumer Finances. Nothing you type is sent anywhere. The build checks the page's arithmetic against the model itself on hundreds of households drawn at random, and the same arithmetic reproduces exactly the published figures of the five example households it covers (the middle adult and the top income groups are positions in the whole population, not single households). The eight example households keep their tables further down the page.
+
+**Why.** Pointing a reader to the nearest example gave ranges too wide to say anything about one person: a household that may not be yours, across every switch at once. Your own numbers, with the switches named one at a time, answer the question a reader actually has, and keep apart what depends on you from what depends on politics and on who owns tomorrow's companies.
+
+**Prompted by.** The site's owner, on reading the finder: ranges that wide are not specific to anyone.
+
+**Pages touched.** [the home page](index.md).
+
 ## December 17, 2026: Find yourself: four questions at the top of the home page
 
 Version 1.7.

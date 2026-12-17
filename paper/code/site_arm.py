@@ -338,23 +338,25 @@ def asset_income(hold, corp, land):
 
 exec(open(os.path.join(ROOT, "code", "rank_arm.py")).read())    # rank, spread, what it buys, feels-like dollars (adds keys only)
 
-def _site_arch(wd, eqs, tgs, mult=None, ainc=None):
+def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
     """Astra round (2026-12-06).  The four asset-less examples, computed here and not in cmp_archetypes, with three changes:
     (1) the two "loses the job" examples lose it in every world: the year displacement passes 2 percent of the workforce, or
     SA['DISPLACED_FALLBACK_YEAR'] where it never does (before, they silently kept the job in the "little happens" world);
     (2) one rule for today's safety net for all four: it fills income up to $8,000 and is not paid on top of a plan's
     payment (before, the adult with no work got it on top and the two displaced examples did not);
-    (3) mult: services aimed at the poorest fifth reach anyone with no job and no assets at the time, not one example only."""
+    (3) mult: services aimed at the poorest fifth reach anyone with no job and no assets at the time, not one example only.
+    people / keep (the personal finder): other (name, 2025 wage) pairs, and a worker who keeps the job; the defaults are
+    the four examples, unchanged."""
     d = wd["d"]; td0 = next((t for t in range(TC) if d[t] >= 0.02), None); td = td0 if td0 is not None else ix(SA["DISPLACED_FALLBACK_YEAR"])
-    if RP.get("NO_HISTORY"): td = TC       # round 2: hiring freeze, nobody is laid off, so the examples with a job keep it
+    if RP.get("NO_HISTORY") or keep: td = TC       # round 2: hiring freeze, nobody is laid off, so the examples with a job keep it
     out = {}
-    for nm, wage in ((ENTRY, 35e3), (DISP60, 60e3), (PROF, 250e3), (NOAS, 0.0)):
+    for nm, wage in (people or ((ENTRY, 35e3), (DISP60, 60e3), (PROF, 250e3), (NOAS, 0.0))):
         path = []
         for t in range(TC):
             tg = tgs[t]; nojob = (wage == 0) or t >= td; e = eqs[t] * (mult if (mult is not None and nojob) else 1.0)
             a = float(ainc[nm][t]) if (ainc is not None and nm in ainc) else 0.0     # asset mix: income from what the household owns
             fl = exist_floor(wd, t)      # today's safety net that year (compare.py; kept at its buying power since this change)
-            if wage == 0: y = max(float(_nit(np.array([e]), tg)[0]), fl)
+            if wage == 0: y = max(float(_nit(np.array([e + a]), tg)[0]), fl)     # a = 0 for the example with no assets; the personal finder's never-hired reader may own something
             elif t >= td: y = float(_targeted(np.array([wage]), np.array([e + a]), e, t - td < 2, tg, fl)[0])
             else:
                 widx = (wd["W"][t] / max(1 - d[t], 1e-9)) / wd["W"][0]
@@ -819,5 +821,6 @@ exec(open(os.path.join(ROOT, "code", "georgist_arm.py")).read())
 exec(open(os.path.join(ROOT, "code", "paired_arm.py")).read())
 # the home page household finder's band edges: adds site/find_yourself only
 exec(open(os.path.join(ROOT, "code", "chooser_arm.py")).read())
+exec(open(os.path.join(ROOT, "code", "personal_arm.py")).read())     # the home page's personal finder (adds site/personal_finder only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

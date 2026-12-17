@@ -1,0 +1,861 @@
+{
+ "source": "Federal Reserve, 2025 Survey of Consumer Finances, summary extract SCFP2025.csv; 2025 dollars; five implicates pooled (records = rows / 5 families each)",
+ "ages": [
+  [
+   18,
+   34
+  ],
+  [
+   35,
+   44
+  ],
+  [
+   45,
+   54
+  ],
+  [
+   55,
+   64
+  ],
+  [
+   65,
+   74
+  ],
+  [
+   75,
+   120
+  ]
+ ],
+ "income_pct": [
+  [
+   0.0,
+   0.2
+  ],
+  [
+   0.2,
+   0.4
+  ],
+  [
+   0.4,
+   0.6
+  ],
+  [
+   0.6,
+   0.8
+  ],
+  [
+   0.8,
+   0.9
+  ],
+  [
+   0.9,
+   1.0001
+  ]
+ ],
+ "cells": [
+  [
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 664,
+    "median_income": 22595,
+    "median_net_worth": 5131,
+    "mix": {
+     "retirement": 0.087,
+     "equity": 0.0,
+     "cash": 0.205,
+     "home": 0.148,
+     "other_re": 0.0,
+     "business": 0.004
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 883,
+    "median_income": 49297,
+    "median_net_worth": 20471,
+    "mix": {
+     "retirement": 0.138,
+     "equity": 0.189,
+     "cash": 0.243,
+     "home": 0.057,
+     "other_re": 0.008,
+     "business": 0.007
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 689,
+    "median_income": 82162,
+    "median_net_worth": 47408,
+    "mix": {
+     "retirement": 0.277,
+     "equity": 0.1,
+     "cash": 0.196,
+     "home": 0.263,
+     "other_re": 0.083,
+     "business": 0.037
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 579,
+    "median_income": 128378,
+    "median_net_worth": 109271,
+    "mix": {
+     "retirement": 0.26,
+     "equity": 0.057,
+     "cash": 0.162,
+     "home": 0.376,
+     "other_re": 0.051,
+     "business": 0.025
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 205,
+    "median_income": 200270,
+    "median_net_worth": 243150,
+    "mix": {
+     "retirement": 0.237,
+     "equity": 0.092,
+     "cash": 0.185,
+     "home": 0.349,
+     "other_re": 0.015,
+     "business": 0.069
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     18,
+     34
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 120,
+    "median_income": 390855,
+    "median_net_worth": 969451,
+    "mix": {
+     "retirement": 0.203,
+     "equity": 0.232,
+     "cash": 0.061,
+     "home": 0.334,
+     "other_re": 0.298,
+     "business": 0.082
+    },
+    "positive_net_worth": true
+   }
+  ],
+  [
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 659,
+    "median_income": 26703,
+    "median_net_worth": 2670,
+    "mix": {
+     "retirement": 0.344,
+     "equity": 0.006,
+     "cash": 0.304,
+     "home": 0.065,
+     "other_re": 0.0,
+     "business": 0.013
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 707,
+    "median_income": 50324,
+    "median_net_worth": 27757,
+    "mix": {
+     "retirement": 0.092,
+     "equity": 0.01,
+     "cash": 0.1,
+     "home": 0.562,
+     "other_re": 0.008,
+     "business": 0.026
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 654,
+    "median_income": 83189,
+    "median_net_worth": 106932,
+    "mix": {
+     "retirement": 0.227,
+     "equity": 0.01,
+     "cash": 0.138,
+     "home": 0.49,
+     "other_re": 0.042,
+     "business": 0.027
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 834,
+    "median_income": 127351,
+    "median_net_worth": 254886,
+    "mix": {
+     "retirement": 0.22,
+     "equity": 0.033,
+     "cash": 0.084,
+     "home": 0.642,
+     "other_re": 0.024,
+     "business": 0.026
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 440,
+    "median_income": 205405,
+    "median_net_worth": 705408,
+    "mix": {
+     "retirement": 0.302,
+     "equity": 0.047,
+     "cash": 0.131,
+     "home": 0.35,
+     "other_re": 0.164,
+     "business": 0.047
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     35,
+     44
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 601,
+    "median_income": 398486,
+    "median_net_worth": 1726261,
+    "mix": {
+     "retirement": 0.29,
+     "equity": 0.18,
+     "cash": 0.085,
+     "home": 0.267,
+     "other_re": 0.131,
+     "business": 0.069
+    },
+    "positive_net_worth": true
+   }
+  ],
+  [
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 567,
+    "median_income": 22595,
+    "median_net_worth": 18169,
+    "mix": {
+     "retirement": 0.043,
+     "equity": 0.0,
+     "cash": 0.126,
+     "home": 0.576,
+     "other_re": 0.011,
+     "business": 0.117
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 578,
+    "median_income": 49297,
+    "median_net_worth": 35210,
+    "mix": {
+     "retirement": 0.084,
+     "equity": 0.032,
+     "cash": 0.126,
+     "home": 0.647,
+     "other_re": 0.0,
+     "business": 0.032
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 616,
+    "median_income": 82162,
+    "median_net_worth": 170500,
+    "mix": {
+     "retirement": 0.24,
+     "equity": 0.038,
+     "cash": 0.098,
+     "home": 0.537,
+     "other_re": 0.034,
+     "business": 0.038
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 728,
+    "median_income": 133135,
+    "median_net_worth": 314751,
+    "mix": {
+     "retirement": 0.301,
+     "equity": 0.03,
+     "cash": 0.063,
+     "home": 0.512,
+     "other_re": 0.055,
+     "business": 0.049
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 462,
+    "median_income": 204378,
+    "median_net_worth": 881840,
+    "mix": {
+     "retirement": 0.304,
+     "equity": 0.068,
+     "cash": 0.099,
+     "home": 0.392,
+     "other_re": 0.124,
+     "business": 0.025
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     45,
+     54
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 1209,
+    "median_income": 361240,
+    "median_net_worth": 2317482,
+    "mix": {
+     "retirement": 0.38,
+     "equity": 0.138,
+     "cash": 0.08,
+     "home": 0.251,
+     "other_re": 0.083,
+     "business": 0.063
+    },
+    "positive_net_worth": true
+   }
+  ],
+  [
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 563,
+    "median_income": 22595,
+    "median_net_worth": 11210,
+    "mix": {
+     "retirement": 0.041,
+     "equity": 0.001,
+     "cash": 0.073,
+     "home": 0.54,
+     "other_re": 0.072,
+     "business": 0.054
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 550,
+    "median_income": 49297,
+    "median_net_worth": 88799,
+    "mix": {
+     "retirement": 0.211,
+     "equity": 0.004,
+     "cash": 0.078,
+     "home": 0.548,
+     "other_re": 0.113,
+     "business": 0.042
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 552,
+    "median_income": 82162,
+    "median_net_worth": 260002,
+    "mix": {
+     "retirement": 0.209,
+     "equity": 0.015,
+     "cash": 0.061,
+     "home": 0.6,
+     "other_re": 0.041,
+     "business": 0.011
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 581,
+    "median_income": 137622,
+    "median_net_worth": 720163,
+    "mix": {
+     "retirement": 0.318,
+     "equity": 0.026,
+     "cash": 0.119,
+     "home": 0.382,
+     "other_re": 0.089,
+     "business": 0.052
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 383,
+    "median_income": 198768,
+    "median_net_worth": 1488400,
+    "mix": {
+     "retirement": 0.408,
+     "equity": 0.12,
+     "cash": 0.093,
+     "home": 0.282,
+     "other_re": 0.06,
+     "business": 0.018
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     55,
+     64
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 1576,
+    "median_income": 461135,
+    "median_net_worth": 4245984,
+    "mix": {
+     "retirement": 0.35,
+     "equity": 0.216,
+     "cash": 0.093,
+     "home": 0.19,
+     "other_re": 0.075,
+     "business": 0.07
+    },
+    "positive_net_worth": true
+   }
+  ],
+  [
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 689,
+    "median_income": 21568,
+    "median_net_worth": 54810,
+    "mix": {
+     "retirement": 0.011,
+     "equity": 0.057,
+     "cash": 0.054,
+     "home": 0.641,
+     "other_re": 0.013,
+     "business": 0.002
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 638,
+    "median_income": 51351,
+    "median_net_worth": 266390,
+    "mix": {
+     "retirement": 0.105,
+     "equity": 0.016,
+     "cash": 0.076,
+     "home": 0.657,
+     "other_re": 0.056,
+     "business": 0.011
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 588,
+    "median_income": 82162,
+    "median_net_worth": 448289,
+    "mix": {
+     "retirement": 0.168,
+     "equity": 0.06,
+     "cash": 0.075,
+     "home": 0.516,
+     "other_re": 0.073,
+     "business": 0.045
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 462,
+    "median_income": 128188,
+    "median_net_worth": 1071100,
+    "mix": {
+     "retirement": 0.295,
+     "equity": 0.047,
+     "cash": 0.086,
+     "home": 0.393,
+     "other_re": 0.12,
+     "business": 0.044
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 245,
+    "median_income": 208486,
+    "median_net_worth": 2291549,
+    "mix": {
+     "retirement": 0.397,
+     "equity": 0.099,
+     "cash": 0.069,
+     "home": 0.242,
+     "other_re": 0.157,
+     "business": 0.013
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     65,
+     74
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 1258,
+    "median_income": 407730,
+    "median_net_worth": 6725681,
+    "mix": {
+     "retirement": 0.311,
+     "equity": 0.228,
+     "cash": 0.071,
+     "home": 0.139,
+     "other_re": 0.108,
+     "business": 0.132
+    },
+    "positive_net_worth": true
+   }
+  ],
+  [
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.0,
+     0.2
+    ],
+    "records": 516,
+    "median_income": 21568,
+    "median_net_worth": 138767,
+    "mix": {
+     "retirement": 0.037,
+     "equity": 0.02,
+     "cash": 0.046,
+     "home": 0.835,
+     "other_re": 0.021,
+     "business": 0.008
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.2,
+     0.4
+    ],
+    "records": 322,
+    "median_income": 48270,
+    "median_net_worth": 245956,
+    "mix": {
+     "retirement": 0.077,
+     "equity": 0.035,
+     "cash": 0.122,
+     "home": 0.682,
+     "other_re": 0.012,
+     "business": 0.001
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.4,
+     0.6
+    ],
+    "records": 275,
+    "median_income": 84216,
+    "median_net_worth": 676861,
+    "mix": {
+     "retirement": 0.075,
+     "equity": 0.129,
+     "cash": 0.147,
+     "home": 0.556,
+     "other_re": 0.05,
+     "business": 0.001
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.6,
+     0.8
+    ],
+    "records": 333,
+    "median_income": 128378,
+    "median_net_worth": 1145462,
+    "mix": {
+     "retirement": 0.262,
+     "equity": 0.174,
+     "cash": 0.128,
+     "home": 0.328,
+     "other_re": 0.054,
+     "business": 0.01
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.8,
+     0.9
+    ],
+    "records": 196,
+    "median_income": 198216,
+    "median_net_worth": 1906400,
+    "mix": {
+     "retirement": 0.347,
+     "equity": 0.169,
+     "cash": 0.08,
+     "home": 0.24,
+     "other_re": 0.124,
+     "business": 0.039
+    },
+    "positive_net_worth": true
+   },
+   {
+    "age": [
+     75,
+     120
+    ],
+    "income_pct": [
+     0.9,
+     1.0
+    ],
+    "records": 878,
+    "median_income": 398486,
+    "median_net_worth": 6390251,
+    "mix": {
+     "retirement": 0.373,
+     "equity": 0.271,
+     "cash": 0.076,
+     "home": 0.154,
+     "other_re": 0.101,
+     "business": 0.022
+    },
+    "positive_net_worth": true
+   }
+  ]
+ ]
+}
