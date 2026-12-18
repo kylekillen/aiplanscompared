@@ -195,12 +195,6 @@
     "key": "site/matched_scale/target_paid_to_households_share_of_GDP_2032_40",
     "tag": "DERIVED"
    }
-  },
-  "placeholders": {
-   "site_name": "%%SITE_NAME%%",
-   "byline": "%%BYLINE%%",
-   "feedback_channel": "%%FEEDBACK_CHANNEL%%",
-   "code_location": "%%CODE_LOCATION%%"
   }
  },
  "plans": [

@@ -1,12 +1,14 @@
 {
-  "_note": "The ONE place for site-wide wording that is not decided yet: the site name, the byline, the feedback channel, the working name of the composite design, the labels on the plans, and the plan families. Edit here, then run: python3 site/build_content.py && python3 site/build_site.py. Avoid digits in these strings: the verifier treats any number outside a traced marker as an error.",
+  "_note": "The ONE place for site-wide wording: the site name, the byline, the feedback channel, the name of the composite design, the labels on the plans, and the plan families. All are decided and live (December). Edit here, then run: python3 site/build_content.py && python3 site/build_site.py. Avoid digits in these strings: the verifier treats any number outside a traced marker as an error. A flag ending in _is_placeholder prints a visible 'placeholder' tag on every page; the build now refuses to ship one.",
   "site_name": "AI Transition Plans, Reviewed",
-  "site_name_is_placeholder": true,
-  "byline": "Byline to be decided",
-  "byline_is_placeholder": true,
+  "site_name_is_placeholder": false,
+  "byline": "Kyle Killen and Claude",
+  "byline_is_placeholder": false,
+  "_films_note": "films_enabled: false hides every film slot (the 'Film coming' boxes) and closes the gap they leave. The owner pulled the films until after feedback (December); set true when films exist.",
+  "films_enabled": false,
   "_site_url_note": "The site's public address, used for canonical links, the sitemap, llms.txt and the data files. Change it here if the site moves.",
   "site_url": "https://aiplanscompared.killentime.org/",
-  "_composite_note": "Our choice is a composite this review assembled; nobody published it. Its name is a WORKING name and is the owner's to change. 'short' is used in running text everywhere, 'full' at first mention on each page, 'title' as a heading. Keep 'short' as the opening words of 'full' and 'title'. December round: the full name now says what the design is, with its tax on land and resource rents; still a placeholder for the owner.",
+  "_composite_note": "Our choice is a composite this review assembled; nobody published it. 'short' is used in running text everywhere, 'full' at first mention on each page, 'title' as a heading. Keep 'short' as the opening words of 'full' and 'title'. The name is decided (December).",
   "composite": {
     "short": "the composite design",
     "full": "the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)",
@@ -17,7 +19,7 @@
     "full": "the composite with a cap (the composite design plus a limit on new AI chips and robots)",
     "title": "The composite with a cap: the composite design plus a limit on new AI chips and robots"
   },
-  "composite_name_is_placeholder": true,
+  "composite_name_is_placeholder": false,
   "_slow_adoption_world_note": "Name of the fifth growth world, added in December from Matt Clancy's post. The owner ruled in December that it keeps this name. Used in the switcher, the tables and the running text.",
   "slow_adoption_world": {
     "short": "Slow adoption"
@@ -98,7 +100,7 @@
     "also_ran": "Also tested",
     "no_plan": "The baseline"
   },
-  "tier_labels_are_placeholders": true,
+  "tier_labels_are_placeholders": false,
   "findings_heading": "Our choice, and what the test shows",
   "cap_heading": "If you want a cap on AI"
 }

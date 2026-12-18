@@ -176,7 +176,7 @@ main{display:block;min-width:0}
 .hero .closer{font-family:var(--serif);font-style:italic;font-size:clamp(1.55rem,5.6vw,2.15rem);line-height:1.2;color:var(--accent);margin:1.4rem 0 0;font-weight:500}
 @media (min-width:60rem){.hero{padding:4.5rem 0 4rem}}
 .hero-grid{display:grid;gap:2.2rem}
-@media (min-width:60rem){.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:3rem;align-items:end}}
+@media (min-width:60rem){.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:3rem;align-items:end}.hero-grid.solo{grid-template-columns:minmax(0,46rem)}}
 
 /* the color code */
 .keysec{padding:1.6rem 0 2.4rem;border-top:1px solid var(--rule);background:var(--bg)}

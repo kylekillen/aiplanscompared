@@ -281,6 +281,7 @@ SPRITE = ('<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="p
 AUDIO_PLACE = "<!--AUDIO-->"   # build_audio.py puts the listen control here (and does nothing if it has not run)
 def ph(flag): return '<span class="ph">placeholder</span>' if CFG.get(flag) else ""
 def film(title, fid, compact=True):
+    if not CFG.get("films_enabled", True): return ""   # the owner pulled the films until after feedback
     return (f'<figure class="film rv{" compact" if compact else ""}" data-film="{esc(fid)}" aria-label="Film coming: {esc(title)}">{ic("play", "film-ic")}'
             f'<figcaption><span class="film-k">Film coming</span><span class="film-t">{esc(title)}</span></figcaption></figure>')
 def feedback_block(up, heading=True):
@@ -638,9 +639,9 @@ def home():
     q = [b for b in S["The question"] if b["t"] == "p"]
     if len(q) != 2: raise SystemExit("home.md: The question must be the question and one paragraph")
     best_short = NAMES["pick"]["short"]; cap_short = NAMES["safety_pick"]["short"]; cap1 = lambda s: s[0].upper() + s[1:]
-    hero = f"""<section class="hero" aria-label="The question"><div class="wrap wide"><div class="hero-grid">
+    hero = f"""<section class="hero" aria-label="The question"><div class="wrap wide"><div class="hero-grid{'' if CFG.get('films_enabled', True) else ' solo'}">
 <div class="hero-txt"><p class="byline">{esc(CFG['byline'])}{ph('byline_is_placeholder')}</p><h1>{inline(q[0]['text'])}</h1>{finder()}{AUDIO_PLACE}<p class="standfirst">{inline(q[1]['text'])}</p></div>
-<div>{film("The whole review, start to finish", "overview", compact=False)}</div>
+{('<div>' + film("The whole review, start to finish", "overview", compact=False) + '</div>') if CFG.get('films_enabled', True) else ''}
 </div></div></section>"""
     # the answer first (are you better off, and by how much; why our choice), then the introduction
     def _sec(name, sid, kicker, cls="sec rv", wide=False, fold_tables=False):

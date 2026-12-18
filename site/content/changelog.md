@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 17, 2026: The byline names the authors, and the empty film boxes are gone
+
+Version 1.11.
+
+**What changed.** Every page said its byline was still to be decided and carried a placeholder tag; the byline now names the site's owner and Claude, the AI model that does much of the work, and the tags are gone. The empty boxes that said a film was coming are gone too, since the films are on hold until readers have had their say. The page on what we got wrong no longer has a section on things said in public: its one entry was an early draft film that was never published. No figure moved.
+
+**Why.** The owner asked for a byline and for a sweep of anything else that still looked unfinished.
+
+**Prompted by.** The site's owner.
+
+**Pages touched.** [the home page](index.md), [what we got wrong](what-we-got-wrong.md), this page.
+
 ## December 17, 2026: People who lose their jobs now compete for the work that remains
 
 Version 1.10.

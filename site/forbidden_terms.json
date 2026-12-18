@@ -8,5 +8,12 @@
  "pairs": [
   "57956bcd3651fb8ba44d8de33de337addbdd32044242d9a01adc84282c6a5770",
   "a3e373a73b934444d4593b79bd634b38ebef93d7f4ac525a52d80a6105ee116c"
+ ],
+ "_allowed_note": "allowed_phrases: sha256 of a lowercased token run (tokens joined by one space) that is exempt, the site's byline, which the owner chose in December; allowed_phrases_exact: sha256 of the same run exactly as written (case, single spaces). Both must match, and the run must not sit inside a longer name or slug; the same terms anywhere else still fail.",
+ "allowed_phrases": [
+  "da238b5be82a505459a20f3866451c55e850f9ea31c100a7e0976f3803bf0fb6"
+ ],
+ "allowed_phrases_exact": [
+  "ddeb7f406e17af9e427a183ac0253f54bcd7cd82fa793739fea1133233c92e5e"
  ]
 }

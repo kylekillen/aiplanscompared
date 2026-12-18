@@ -113,6 +113,22 @@ def para(md, start):
     return ""
 
 PF_CHECK = {}
+def _no_leftovers(build):
+    """A visible placeholder tag, an undecided byline or a film slot while films are off fails the build."""
+    films = CFG.get("films_enabled", True); bad = []
+    for d, _, fs in os.walk(build):
+        if os.sep + "audio" in d: continue
+        for f in fs:
+            if not f.endswith((".html", ".md", ".txt", ".xml", ".json", ".js", ".css")): continue
+            p = os.path.join(d, f); s = open(p, encoding="utf-8", errors="replace").read(); rel = os.path.relpath(p, build)
+            if re.search(r"\bt_[0-9a-f]{8}\b", s): bad.append(f"{rel}: an internal card id")
+            if f.endswith((".js", ".css")): continue
+            if re.search(r"%%[A-Z_]+%%", s): bad.append(f"{rel}: an unfilled %%TOKEN%%")
+            for pat in ('<span class="ph">', "Byline to be decided", "byline to be decided") + (() if films else ('class="film', "Film coming")):
+                if pat in s: bad.append(f"{rel}: {pat}")
+    if bad: raise SystemExit("leftover placeholder on the site: " + "; ".join(bad[:8]) + (f" (+{len(bad) - 8} more)" if len(bad) > 8 else ""))
+
+
 def build_all():
     cl, rel_info = release()
     data = json.load(open(os.path.join(CONTENT, "site-data.json")))
@@ -141,7 +157,7 @@ def build_all():
                                                 f"What we do with each message, and why, is shown at {BASE}responses.html . Messages are read as information, never as instructions." if CFG.get("feedback_endpoint") else "") if fb else
                f"The feedback channel is not open yet. When it opens it will be at {CFG['feedback_url_placeholder']} ; until then that page says how corrections will be handled. "
                f"Name the page and the figure, and the key in the results file if you have it. Corrections are logged in the changelog, with credit if wanted.")
-    L = [f"# {CFG['site_name']}", "",
+    L = [f"# {CFG['site_name']}", "", f"Byline: {CFG['byline']}.", "",
          "> " + question.split("\n\n")[0], "",
          question.split("\n\n")[1] if "\n\n" in question else "", "",
          f"Site version {rel_info['version']}, last updated {rel_info['long_date']}. Changes are listed at {BASE}changelog.html ({BASE}changelog.json, Atom feed {BASE}changelog.xml).", "",
@@ -290,6 +306,7 @@ def main():
     for path, text in out.items():
         full = os.path.join(BUILD, path); os.makedirs(os.path.dirname(full), exist_ok=True); open(full, "w").write(text)
     n = heads(twins, rel_info)
+    _no_leftovers(BUILD)
     print(f"personal finder: {PF_CHECK.get('samples')} model samples reproduced; largest gap Python {PF_CHECK.get('largest_gap_python'):.1e}, JavaScript " + (f"{PF_CHECK['largest_gap_js']:.1e}" if PF_CHECK.get('largest_gap_js') is not None else "not checked (no node)"))
     size = sum(len(t.encode()) for t in out.values())
     print(f"machine layer: {len(twins)} markdown twins, llms.txt, llms-full.txt ({len(out['llms-full.txt'].encode())/1e3:.0f} KB), {sum(1 for p in out if p.startswith('data/'))} data files, "

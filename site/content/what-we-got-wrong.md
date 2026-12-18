@@ -220,10 +220,6 @@ What moved, in this case only. The worst year of the 22-year-old who loses a fir
 
 Who ends up with the saving matters. We split the profit between AI companies and other companies in the shares of income they already earn, which puts nearly all of the profit with ordinary firms; most of the running cost goes to AI companies. If instead it all went to AI companies, the plans that own stakes in them would pay more in this case, the fund in the Sanders bill and OpenAI's gift nearly three times as much and Altman's fund somewhat more, and by 2040 the composite design and Altman's fund would be mixed for the adult in the middle (we checked that last point before adding running costs, not since). A second assumption matters as much. As everywhere on this site, we assume half of what ordinary companies earn comes through company shares and half does not. Altman's fund holds shares, so it reaches only the first half of the saving, while the composite design's tax reaches all of it; that is a large part of why the composite design stays ahead in this case. With the same wage bridge added to Altman's fund, the composite design is now ahead for the adult in the middle through 2035 in this case, and the two are mixed by 2040, where before Altman's fund with the bridge was ahead by 2040. The technical write-up has the figures.
 
-## Things said in public that are now wrong
-
-An earlier film about this work quotes figures that these rounds overturned, including a check size and a line calling Plan A the best plan. It has not been corrected yet. If the film and this site disagree, the site is right.
-
 ## What has never been checked
 
 Nobody outside this project has reviewed any of it. The referees were separate runs of the same kind of AI system that built the model, told to attack it. That is better than nothing and worse than a hostile economist. If you are one: %%FEEDBACK_CHANNEL%%.

@@ -364,7 +364,7 @@ def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
                     y = max(y, float(_nit(np.array([wage * wre * (1 - tg.get("wtax", 0.0)) + eqs[t] + a]), tg)[0]), tg.get("floor_work", 0.0), fl)
             else:
                 widx = work_pay(wd, t)["open"]    # free entry: the pay of open work, shared with everyone who moved into it
-                y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)     # wtax: card t_ce23e2fe
+                y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)     # wtax: a tax on wages
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
     return out, YEARS[min(td, TC - 1)], td0 is not None

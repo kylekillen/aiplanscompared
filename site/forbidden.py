@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(HERE, "forbidden_terms.json")) as _f:
     _T = json.load(_f)
 TOKENS = set(_T["tokens"]); PAIRS = set(_T["pairs"])
+ALLOWED = set(_T.get("allowed_phrases", [])); ALLOWED_EXACT = set(_T.get("allowed_phrases_exact", []))   # exact token runs exempt (the byline), hashed like the terms
 WORD = re.compile(r"[a-z]+")
 TEXT_EXTS = (".html", ".js", ".css", ".json", ".txt", ".md", ".xml", ".py", ".svg", ".yml", ".yaml", ".toml", ".cfg", ".ini", ".sh", ".csv", ".tex", ".bib")
 SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", ".venv-paper"}
@@ -30,9 +31,23 @@ def _mask(text, a, b, spans):
 
 def scan_text(text):
     low = text.lower(); toks = [(m.group(0), m.start(), m.end()) for m in WORD.finditer(low)]; found = []
+    skip = set()
+    if ALLOWED:
+        for i in range(len(toks)):
+            for n in range(2, 7):
+                if i + n > len(toks) or _h(" ".join(t for t, _, _ in toks[i:i + n])) not in ALLOWED: continue
+                a0, b0 = toks[i][1], toks[i + n - 1][2]
+                if _h(text[a0:b0]) not in ALLOWED_EXACT: continue          # exact case and single spaces, as the byline is written
+                # Only where the byline stands alone: a whole paragraph or element (<p>...</p>, Atom <name>...</name>), a markdown emphasis
+                # line (*...*), the llms.txt label line ("Byline: ...."), or the config's own "byline" value. Anything else, including a
+                # sentence-start "By ...", stays flagged.
+                before, after = text[max(0, a0 - 40):a0], text[b0:b0 + 40]
+                if not re.search(r"(?:^|\n|<p>|<p class=\"byline\">|<name>|\n\*|^\*|Byline: |\"byline\": \")$", before): continue
+                if not re.match(r"(?:</p>|</name>|\*(?:\n|$)|\.(?:\n|$)|\",?\n)", after): continue
+                skip.update(range(i, i + n))
     for i, (t, a, b) in enumerate(toks):
-        if _h(t) in TOKENS: found.append((a, b, "token"))
-        if i + 1 < len(toks) and _h(t + " " + toks[i + 1][0]) in PAIRS: found.append((a, toks[i + 1][2], "pair"))
+        if _h(t) in TOKENS and i not in skip: found.append((a, b, "token"))
+        if i + 1 < len(toks) and not (i in skip and i + 1 in skip) and _h(t + " " + toks[i + 1][0]) in PAIRS: found.append((a, toks[i + 1][2], "pair"))
     spans = [(a, b) for a, b, _ in found]
     return [{"offset": a, "kind": k, "context": _mask(text, a, b, spans)} for a, b, k in found]
 
