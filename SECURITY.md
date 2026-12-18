@@ -10,6 +10,6 @@ The CI workflow (`.github/workflows/ci.yml`) runs only on `pull_request` and on 
 
 ## Reporting a vulnerability
 
-Please report security problems privately, not in a public issue: use GitHub's private vulnerability reporting on this repository, or write to **[SECURITY-CONTACT-PLACEHOLDER]**. Include what you found, how to reproduce it and what it affects. We will acknowledge the report and tell you what we plan to do.
+Please report security problems privately, not in a public issue: use GitHub's private vulnerability reporting on this repository (the "Report a vulnerability" button under the Security tab). Include what you found, how to reproduce it and what it affects. We will acknowledge the report and tell you what we plan to do.
 
 Errors in the model's numbers or in how a plan is described are not security issues; please file them as public issues so others can see the correction.

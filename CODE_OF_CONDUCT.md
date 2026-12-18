@@ -6,4 +6,4 @@ Disagreement about the model, its assumptions or its conclusions is welcome; tha
 
 ## Reporting
 
-Report unacceptable behavior privately to the maintainers at **[CONTACT-PLACEHOLDER]**. Reports will be reviewed promptly and kept confidential as far as possible. Maintainers will act as described in the Contributor Covenant's enforcement guidelines.
+Report unacceptable behavior privately to the maintainers through the feedback form at https://aiplanscompared.killentime.org/feedback.html and say it is a conduct report. Reports will be reviewed promptly and kept confidential as far as possible. Maintainers will act as described in the Contributor Covenant's enforcement guidelines.
