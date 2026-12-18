@@ -827,5 +827,6 @@ exec(open(os.path.join(ROOT, "code", "paired_arm.py")).read())
 exec(open(os.path.join(ROOT, "code", "chooser_arm.py")).read())
 exec(open(os.path.join(ROOT, "code", "personal_arm.py")).read())     # the home page's personal finder (adds site/personal_finder only)
 exec(open(os.path.join(ROOT, "code", "freeentry_arm.py")).read())    # free entry into the remaining work: what work pays, and the closed-work sweep (adds site/free_entry only)
+exec(open(os.path.join(ROOT, "code", "induced_arm.py")).read())     # bottlenecks attract invention: a named variant (adds site/induced_invention only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

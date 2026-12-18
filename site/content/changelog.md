@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 17, 2026: Testing whether invention eases the scarcity of energy and materials
+
+Version 1.12.
+
+**What changed.** A new section on the methods page asks whether the things that hold growth back in the very fast future stay scarce. We ran a version of the model in which energy and materials get more efficient the more of income they take, at a generous reading of the record after the oil shocks and at ten times that pace, and a bound in which they become as plentiful as the machines, while land, which cannot be made, stays fixed. The economy grows more, but land becomes the bottleneck and its owners take a larger part; work still pays almost nothing in that future, and the plans that do best for the middle adult stay the same, except that in the bound the top two swap places in the explosive future. Under the rule the other futures move less, but in the bound the explosive future grows far more. This is a named variant: every other figure on the site is as it was. The finder adds a short note in the very fast future.
+
+**Why.** The site's owner pointed out that bottlenecks attract the most effort to solve them, so treating land, energy and materials as permanently scarce needed testing.
+
+**Prompted by.** The site's owner.
+
+**Pages touched.** [how we tested](how-we-tested.md), [the home page](index.md), this page.
+
 ## December 17, 2026: The byline names the authors, and the empty film boxes are gone
 
 Version 1.11.

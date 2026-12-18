@@ -76,6 +76,17 @@ DEF = dict(
     sigma_Z=0.9,     # ASSUMED central; swept 0.3..1.1
     sigma_T=0.9,     # DERIVED below so human share of labour income ~15% at beta=.95 (READ Plan A)
     gA=0.012,        # ASSUMED residual TFP growth
+    # Induced invention on energy and materials (a named variant, 0 = off in every published world).
+    # The fixed factor is split into land (location: cannot be made) and energy and materials (can be engineered).  When on,
+    # the efficiency of energy and materials, B, grows each year by induce_kappa x log2(its income share induce_lag years
+    # earlier / its 2025 share), at most induce_gmax a year: the more of income the bottleneck takes, the more invention goes
+    # to it (Hicks 1932; Acemoglu 2002; Popp 2002).  B multiplies energy and materials inside the fixed-factor nest; land
+    # stays at 1.  With induce_kappa = 0 the code path is the original one, number for number.
+    induce_kappa=0.0,    # ASSUMED; swept.  Points of extra efficiency growth a year per doubling of the share
+    induce_lag=4,        # READ Popp 2002 mean lag of energy patents behind energy prices 3.71 years, rounded
+    induce_gmax=0.5,     # ASSUMED ceiling on efficiency growth a year
+    induce_keep_pace=False,   # bound, not a world: energy and materials' efficiency moves one for one with the machine-and-worker composite
+    energy_frac=0.057 / 0.125,   # READ: energy 5.7 of the 12.5 percent fixed-factor share (land 6.8)
     N0=0.16,         # DERIVED: explorer 2025 machine human-equivalents (25.6M AI + 1.5M robots) / 168.6M workers
 )
 
@@ -101,6 +112,10 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
     H, Z = 1.0, 1.0
     N, K = q["N0"], q["KY0"] * Y0
     out = {k: [] for k in ("Y", "K", "N", "r", "sZ", "sK", "sN", "sH", "s", "g")}
+    kap = q.get("induce_kappa", 0.0) if rz != 0.0 else 0.0
+    kp = bool(q.get("induce_keep_pace")) and rz != 0.0      # bound: energy and materials keep pace with the machines and workers (B = m)
+    on = kap > 0 or kp
+    if on: out.update(sE=[], B=[]); phiE = phi * q["energy_frac"]; phiL = phi - phiE; B = 1.0
     L0, _ = task_labor(N, H, beta_path[0], q["sigma_T"]); M0 = K ** a * L0 ** (1 - a)
     A = 1.0
     r0 = None
@@ -109,6 +124,10 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         m = (K ** a * L ** (1 - a)) / M0
         if rz == 0.0:
             Y = Y0 * A * m ** (1 - phi); sZ = phi
+        elif on:     # induced invention: land fixed at 1, energy and materials at efficiency B
+            inner = (1 - phi) * m ** rz + phiL * Z ** rz + phiE * B ** rz
+            Y = Y0 * A * inner ** (1 / rz); sZ = (phiL * Z ** rz + phiE * B ** rz) / inner
+            out["sE"].append(phiE * B ** rz / inner); out["B"].append(B)
         else:
             inner = (1 - phi) * m ** rz + phi * Z ** rz
             Y = Y0 * A * inner ** (1 / rz); sZ = phi * Z ** rz / inner
@@ -122,6 +141,11 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         K = (1 - q["dK"]) * K + s * Y
         N = N * gN_path[t]
         A *= (1 + q["gA"])
+        if kp: B = m      # keep pace: next year energy and materials stand where machines and work stand this year
+        elif kap > 0:
+            sE0 = out["sE"][0]; j = t - int(q["induce_lag"]) + 1     # the share induce_lag years before next year
+            sl = out["sE"][j] if j >= 0 else sE0
+            B *= 1 + min(q["induce_gmax"], kap * max(math.log2(sl / sE0), 0.0))
     for k in out: out[k] = np.array(out[k]) if k != "g" else out[k]
     out["g"] = np.append(out["Y"][1:] / out["Y"][:-1] - 1, np.nan)
     return out
