@@ -87,6 +87,13 @@ DEF = dict(
     induce_gmax=0.5,     # ASSUMED ceiling on efficiency growth a year
     induce_keep_pace=False,   # bound, not a world: energy and materials' efficiency moves one for one with the machine-and-worker composite
     energy_frac=0.057 / 0.125,   # READ: energy 5.7 of the 12.5 percent fixed-factor share (land 6.8)
+    # Location stops being scarce (Aschenbrenner's arc; a named variant, None = off in every published world).
+    # From zrelax_from, the part zrelax_frac of the fixed factor that relaxes (1.0 = all of it; energy_frac = energy and materials
+    # only, land fixed) has an efficiency B that closes zrelax_catch of its log gap to the machine-and-worker composite m each
+    # year: B = m x r0 ** ((1 - catch) ** (year - zrelax_from)), r0 = B / m in the start year.  2025 is untouched.
+    zrelax_from=None,    # ASSUMED (arc: 2031, robotic industry sited much more flexibly, asteroid metals)
+    zrelax_frac=1.0,
+    zrelax_catch=0.0,    # ASSUMED (arc: a third of the gap a year)
     N0=0.16,         # DERIVED: explorer 2025 machine human-equivalents (25.6M AI + 1.5M robots) / 168.6M workers
 )
 
@@ -114,14 +121,19 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
     out = {k: [] for k in ("Y", "K", "N", "r", "sZ", "sK", "sN", "sH", "s", "g")}
     kap = q.get("induce_kappa", 0.0) if rz != 0.0 else 0.0
     kp = bool(q.get("induce_keep_pace")) and rz != 0.0      # bound: energy and materials keep pace with the machines and workers (B = m)
-    on = kap > 0 or kp
-    if on: out.update(sE=[], B=[]); phiE = phi * q["energy_frac"]; phiL = phi - phiE; B = 1.0
+    zf = q.get("zrelax_from") if rz != 0.0 else None     # location relaxes; None in every published world
+    on = kap > 0 or kp or zf is not None
+    if on: out.update(sE=[], B=[]); phiE = phi * (q["zrelax_frac"] if zf is not None else q["energy_frac"]); phiL = phi - phiE; B = 1.0
+    m_prev = None
     L0, _ = task_labor(N, H, beta_path[0], q["sigma_T"]); M0 = K ** a * L0 ** (1 - a)
     A = 1.0
     r0 = None
     for t in range(len(YEARS)):
         L, eN = task_labor(N, H, beta_path[t], q["sigma_T"])
         m = (K ** a * L ** (1 - a)) / M0
+        if zf is not None and YEARS[t] >= zf:
+            if m_prev is None: m_prev = B / m      # r0: the relaxing part's scarcity in the start year
+            B = m * m_prev ** ((1 - q["zrelax_catch"]) ** (YEARS[t] - zf))
         if rz == 0.0:
             Y = Y0 * A * m ** (1 - phi); sZ = phi
         elif on:     # induced invention: land fixed at 1, energy and materials at efficiency B
@@ -141,7 +153,8 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         K = (1 - q["dK"]) * K + s * Y
         N = N * gN_path[t]
         A *= (1 + q["gA"])
-        if kp: B = m      # keep pace: next year energy and materials stand where machines and work stand this year
+        if zf is not None: pass
+        elif kp: B = m      # keep pace: next year energy and materials stand where machines and work stand this year
         elif kap > 0:
             sE0 = out["sE"][0]; j = t - int(q["induce_lag"]) + 1     # the share induce_lag years before next year
             sl = out["sE"][j] if j >= 0 else sE0
@@ -190,13 +203,15 @@ def required_fixed_share(ratio=0.5, a=0.43, eN=0.85, gK_over_gN=0.5):
 #     V_t = sum_{k>=1} q_{t+k} (1-dN)^{k-1} / prod_{j=1..k}(1+r_{t+j})  -  c_t
 #   q = machine rental = sN*Y/N.  Revenue_t = eta * V_t * (N_{t+1} - (1-dN) N_t).
 # ----------------------------------------------------------------------------
-def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_override=None, leak=0.0, lag=1.0):
+def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_override=None, leak=0.0, lag=1.0, binds=None):
     """g = output of run_growth.  dN: 0.25 ASSUMED (explorer: chips 1/3, robots 1/5 READ).
     cost_share: build cost as share of one year's rental (READ supplement: 'comparatively negligible'; ASSUMED 5%).
     leak: share of new units that escape the fee (static evasion).
     lag: years between paying for the permit and the unit earning rentals.
       lag=0 is the authors' booking convention (a unit permitted in year t earns year t's rental, undiscounted);
-      lag=1 is a one-year build-and-deploy lag; values in between interpolate."""
+      lag=1 is a one-year build-and-deploy lag; values in between interpolate.
+    binds: optional boolean array by year: the cap holds machine growth below what would be built anyway.
+      Where it is False the permit sells for about nothing (R = 0): under a cap looser than the actual pace, anyone may build."""
     Y, N, sN = g["Y"], g["N"], g["sN"]
     r = g["r"] if r_override is None else np.full(len(Y), r_override)
     T = len(Y); q = sN * Y / N
@@ -216,6 +231,7 @@ def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_over
         newN = N[t + 1] - (1 - dN) * N[t]
         R[t] = eta * V[t] * newN * (1 - leak) if YEARS[t] >= 2032 else 0.0
     R[-1] = R[-2] * (R[-2] / R[-3]) if R[-3] > 0 else 0.0     # extrapolate terminal year
+    if binds is not None: R = np.where(np.asarray(binds, bool), R, 0.0)
     Yn = np.append(Y[1:], Y[-1] * Y[-1] / Y[-2]); Ywin = (Yn - Y) / np.log(Yn / Y)
     return dict(V=V, R=R, R_over_Ywin=R / Ywin, Ywin=Ywin, q=q)
 

@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 18, 2026: Aschenbrenner's arc: a limit on computing power, then robot-built plenty
+
+Version 1.13.
+
+**What changed.** A new section on the methods page runs the path Leopold Aschenbrenner describes in his fund's investor letter, as a variant of our explosive future: the supply of chips and power limits how fast machines can grow, then robots take over building them, and, on our reading of his argument, land, energy and materials stop being scarce. On our calendar the limit binds only once machines would otherwise multiply fastest, years after his own dates. The same four plans lead the middle adult's results as in the explosive future, in a different order: the land and resource tax, first there, falls to third or fourth. What changes most is who earns what: land, energy and materials take far less, and work's share comes back once computing power is plentiful. A short window of scarcity makes no lasting fortunes in our model; a long one can, if its holders reinvest. With the limit but nothing easing, the results stay close to the explosive future: most of the difference comes from land, energy and materials ceasing to be scarce. A permit under a cap is now valued only when the cap holds machines below what would be built anyway, so in this run the permits under Plan A (AI Futures Project) sell for nothing while the limit is tighter than the cap; this rule changes no figure published before. The technical write-up gives the letter's pages. This is a named variant: every other figure on the site is as it was.
+
+**Why.** His letter is a widely read forecast, and it tests why land, energy and materials take most of income in our fastest futures.
+
+**Prompted by.** The site's owner.
+
+**Pages touched.** [how we tested](how-we-tested.md), [Plan A](plans/planA.md), [the technical write-up](technical.md), this page.
+
 ## December 17, 2026: Testing whether invention eases the scarcity of energy and materials
 
 Version 1.12.
@@ -36,7 +48,7 @@ Version 1.10.
 
 **Prompted by.** The site's owner, who pointed out that people out of work would compete away the pay of the jobs that remain.
 
-**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), [for experts](for-experts.md), [feedback](feedback.md), [what we got wrong](what-we-got-wrong.md), [Altman's American Equity Fund](plans/altman.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [no plan](plans/none.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A (AI Futures Project)](plans/planA.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)](plans/composite.md).
+**Pages touched.** [the home page](index.md), [how we tested](how-we-tested.md), [the technical write-up](technical.md), [for experts](for-experts.md), [feedback](feedback.md), [what we got wrong](what-we-got-wrong.md), [Altman's American Equity Fund](plans/altman.md), [Garman's Citizens' Equity](plans/citizens-equity.md), [the composite with a cap (the composite design plus a limit on new AI chips and robots)](plans/composite-with-cap.md), [Bastani's Fully Automated Luxury Communism](plans/falc.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [no plan](plans/none.md), [OpenAI's reported five percent equity proposal](plans/openai-gift.md), [Plan A](plans/planA.md), [the triggered tiers (Anthropic; Jacobs and Imas)](plans/tiers.md), [OpenAI's Public Wealth Fund](plans/wealth-fund.md), [the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)](plans/composite.md).
 
 ## December 17, 2026: Why a job's pay goes to extremes in the two fastest futures
 

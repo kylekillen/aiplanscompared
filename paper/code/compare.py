@@ -115,15 +115,21 @@ def work_pay(wd, t):
     op = wb * (1.0 - g) / max(units, 1e-9)
     return dict(open=op, re=op * (1.0 - REENTRY_LOSS), gated=gated, searching=s)
 
+# Binding-cap permit rule (standard, env PLANS_PERMIT_BIND=0 prices a permit whether or not the cap binds):
+# a permit sells for something only in a year the cap holds machine growth below what would be built under the plan anyway.
+# It changes no published figure (the cap binds from 2032 in every published world); it matters where fabs and power, not
+# the cap, set the pace.
+PERMIT_BIND = [os.environ.get("PLANS_PERMIT_BIND", "1") == "1"]
 _WCACHE = {}
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
-    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
+    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, PERMIT_BIND[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
     if key in _WCACHE: return _WCACHE[key]
     spec = PACE_C[pname]; p = dict(spec["p"])
     if tauK > 0: p["s0"] = M.DEF["s0"] * (1 - tauK) ** CP["EPS"]
     if spec.get("paths") is not None: b, g_u, g_c = spec["paths"]()      # round 2 (2026-12-07): a world that states its own adoption and machine paths; default None changes nothing
     else: b, g_c = M.paths(spec["pace"], cap=4.0); _, g_u = M.paths(spec["pace"], cap=CP["G_UNCAPPED"])
     g_u = np.where(YRS_C < (2029 if RP["PRE2032"] else 2032), g_u, 1 + (g_u - 1) * (1 - tauM) ** CP["EPS"])      # taxed machines are built more slowly when nothing caps them
+    if spec.get("fab_bound") is not None: g_u = np.where(spec["fab_bound"], spec["paths"]()[1], g_u)     # Aschenbrenner's arc: in years fabs and power set the pace, a tax falls on the rent, not on how many get built
     g_cap = np.minimum(g_c, g_u)
     if cap and not decay: g = g_cap
     elif cap and decay: g = np.where(YRS_C < CP["DECAY_YEAR"], g_cap, g_u)
@@ -143,7 +149,7 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
     R = np.zeros(TC)
     if cap:
         oh = M.run_growth(b, g_cap, p) if decay else o                              # decay is unanticipated: permits priced on the cap-holds path
-        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"])["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
+        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"], binds=(g_cap < g_u - 1e-6) if PERMIT_BIND[0] else None)["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
         if decay: R[YRS_C >= CP["DECAY_YEAR"]] = 0.0
     wd["R"] = R
     wd["churn_phase"] = churn_phase(b)
