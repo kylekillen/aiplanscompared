@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
  "generated": "2026-12-18",
- "count": 212,
+ "count": 235,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1698,6 +1698,190 @@
    "pattern": "Evidence\\s+on\\s+how\\s+saving\\s+rates\\s+vary\\s+with\\s+income\\s+and\\s+wealth\\s+is\\s+mixed",
    "found_in_saved_text": true,
    "context": "lds and the government (Mian et al., 2025), raising their debt rather than 24 Evidence on how saving rates vary with income and wealth is mixed: some studies find that richer households save a larger share of their income",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "mrr_returns_rise_permanently": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "this\\s+demand\\s+shift\\s+permanently\\s+increases\\s+returns\\s+to\\s+wealth",
+   "found_in_saved_text": true,
+   "context": "e demand for capital relative to labor and, be- cause supply is upward-sloping, this demand shift permanently increases returns to wealth. The first part, that automation directly increases wealth and income inequalit",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_grow_fortunes": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "households\\s+receive\\s+a\\s+higher\\s+return\\s+to\\s+their\\s+assets\\s+and\\s+grow\\s+their\\s+fortunes\\s+more\\s+rapidly",
+   "found_in_saved_text": true,
+   "context": "omation directly increases wealth and income inequality, then fol- lows because households receive a higher return to their assets and grow their fortunes more rapidly. The second part—that wages are more likely to stagnate—follows because some of",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_slow_transition": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "it\\s+cannot\\s+generate\\s+rapid\\s+transition\\s+dynamics\\s+of\\s+top\\s+income\\s+inequality",
+   "found_in_saved_text": true,
+   "context": "our theory can account for large changes in in- equality between steady states, it cannot generate rapid transition dynamics of top income inequality. That theories like ours cannot generate fast transition dynamics is a known re",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_tail_inverse_measure": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "tail\\s+income\\s+inequality\\s+\\(measured\\s+by\\s+the\\s+inverse\\s+of\\s+the\\s+Pareto\\s+index\\)",
+   "found_in_saved_text": true,
+   "context": "2649 automation generates an increase in tail income inequality (measured by the inverse of the Pareto index) from 0.54 to 0.65, about 75% of the increase estimated by Piketty, Saez, and Zu",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_higher_return_fatter_tail": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "A\\s+higher\\s+return\\s+means\\s+more\\s+rapid\\s+accumulation\\s+and\\s+a\\s+fatter\\s+tail",
+   "found_in_saved_text": true,
+   "context": "FIGURE 4.—Dynamics of effective wealth accumulation. distribution over time. A higher return means more rapid accumulation and a fatter tail. Although our model delivers this insight in a stylized way, we see dissipation",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_tail_equals_net_capital_share": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "shape\\s+parameter.equals\\s+the\\s+net\\s+capital\\s+share",
+   "found_in_saved_text": true,
+   "context": "conditional on wages. Tail inequality—as measured by the inverse of the Pareto shape parameter—equals the net capital share αnet , meaning that both top income and wealth inequality increase with automat",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_lucky_investors": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "generates\\s+a\\s+fatter\\s+tail,\\s+as\\s+some\\s+investors\\s+are\\s+lucky\\s+to\\s+obtain\\s+high\\s+returns\\s+consistently",
+   "found_in_saved_text": true,
+   "context": "ined by α\u0011 and given by κ∗ = α∗net /χ. This extra source of capital income risk generates a fatter tail, as some investors are lucky to obtain high returns consistently.27 For example, taking ν = 7\u00057%, p = 4\u00055%, and χ = 6\u00056% (our calibrated paramet",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_average_constant": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "the\\s+average\\s+household\\s+retains\\s+a\\s+con-?\\s*stant\\s+level\\s+of\\s+wealth",
+   "found_in_saved_text": true,
+   "context": "net capital share α∗net . The reason why we get a Pareto tail is that, while the average household retains a con- stant level of wealth due to the dissipation shocks, some fortunate households manage to accumulate w",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_tail_index_coincides": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "the\\s+tail\\s+index\\s+of\\s+the\\s+wealth\\s+distribution\\s+and\\s+the\\s+income\\s+distribution\\s+coincides",
+   "found_in_saved_text": true,
+   "context": "3)), which implies a tail index of 0.54 in 1980 and 0.7 in 2007. In this model, the tail index of the wealth distribution and the income distribution coincides, and so by matching the tail of the income distribution we cannot match the thi",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_same_return": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "all\\s+households\\s+earn\\s+the\\s+same\\s+return\\s+to\\s+their\\s+wealth",
+   "found_in_saved_text": true,
+   "context": "UNEVEN GROWTH 2647 economy and all households earn the same return to their wealth. We obtain two main analytical results that illustrate how automation affects i",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "mrr_fortunate_households": {
+   "value": null,
+   "file": "sources/mrr-2022/UG.txt",
+   "pattern": "some\\s+fortunate\\s+households\\s+manage\\s+to\\s+accumulate\\s+wealth\\s+exponentially",
+   "found_in_saved_text": true,
+   "context": "e household retains a con- stant level of wealth due to the dissipation shocks, some fortunate households manage to accumulate wealth exponentially at a rate (r ∗ − ρ)/σ > 0, populating the tail of the wealth 2660",
+   "saved_sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145"
+  },
+  "aidtool_top1_wealth_before": {
+   "value": 0.269,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"baseline\":[\\s\\S]*?\"top1_wealth\":\\s+0\\.26896",
+   "found_in_saved_text": true,
+   "context": "m_a\": 1.0, \"lam_p\": 0.5, \"c_p\": 0.25, \"tier\": \"broad\", \"xi\": 1.0, \"chi\": null}, \"baseline\": {\"output\": 1.0000000000000007, \"capital\": 2.9742435155021223, \"capital_rental\": 0.07800302792652575, \"r_risky\": 0.0643147823061153, \"r_safe\": 0.04883532633469889, \"risky_share\": 1.305401920342082, \"tail_inverse\": 0.5332235361973504, \"chi\": 0.066, \"shares\": {\"labor\": 0.66, \"ordinary_capital\": 0.23199999999999998, \"markdown_profit\": 0.07799999999999979, \"product_profit\": 0.030000000000000138, \"automation_capital\": 0.23199999999999993, \"augmentation_capital\": 0.0}, \"gini\": {\"labor\": 0.2717958342837967, \"capital\": 0.7367830465207486, \"total\": 0.33794461287804656, \"wealth\": 0.7233283502421874, \"equity\": 0.9647244639323387}, \"top10_income\": 0.2723079723366201, \"top1_income\": 0.08112821382610766, \"top1_equity\": 0.4657551392952235, \"top10_equity\": 1.0, \"top1_wealth\": 0.2689684884490237, \"top10_wealth\": 0.5759493457770362, \"top10_capital_income_share_of_",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_top1_wealth_after": {
+   "value": 0.371,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"scenario\":[\\s\\S]*?\"top1_wealth\":\\s+0\\.37089",
+   "found_in_saved_text": true,
+   "context": "0189143677779413, 1.3187701430523686, 1.8083222295344705, 6.906346063121439]}}, \"scenario\": {\"output\": 1.2480082210049612, \"capital\": 5.147362591515637, \"capital_rental\": 0.1038580527404921, \"r_risky\": 0.07495380230600528, \"r_safe\": 0.05577317896165545, \"risky_share\": 1.6175260030654264, \"tail_inverse\": 0.7498449952936939, \"chi\": 0.066, \"shares\": {\"labor\": 0.484632779790787, \"ordinary_capital\": 0.4283586009342017, \"markdown_profit\": 0.05700861927501111, \"product_profit\": 0.030000000000000134, \"automation_capital\": 0.42787467642375737, \"augmentation_capital\": 0.0004839245104443216}, \"gini\": {\"labor\": 0.2612119158317352, \"capital\": 0.7830676195703006, \"total\": 0.42199958457269715, \"wealth\": 0.7510364547312209, \"equity\": 0.9769514969435935}, \"top10_income\": 0.3641423842479146, \"top1_income\": 0.17899588988807666, \"top1_equity\": 0.6510618280754974, \"top10_equity\": 1.0, \"top1_wealth\": 0.37089089288857713, \"top10_wealth\": 0.636394319486233, \"top10_capital_income_share_of_",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_tail_before": {
+   "value": 0.53,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"baseline\":[\\s\\S]*?\"tail_inverse\":\\s+0\\.53322",
+   "found_in_saved_text": true,
+   "context": "m_a\": 1.0, \"lam_p\": 0.5, \"c_p\": 0.25, \"tier\": \"broad\", \"xi\": 1.0, \"chi\": null}, \"baseline\": {\"output\": 1.0000000000000007, \"capital\": 2.9742435155021223, \"capital_rental\": 0.07800302792652575, \"r_risky\": 0.0643147823061153, \"r_safe\": 0.04883532633469889, \"risky_share\": 1.305401920342082, \"tail_inverse\": 0.5332235361973504, \"chi\": 0.066, \"shares\": {\"labor\": 0.66, \"ordinary_capital\": 0.23199",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_tail_after": {
+   "value": 0.75,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"scenario\":[\\s\\S]*?\"tail_inverse\":\\s+0\\.74984",
+   "found_in_saved_text": true,
+   "context": "0189143677779413, 1.3187701430523686, 1.8083222295344705, 6.906346063121439]}}, \"scenario\": {\"output\": 1.2480082210049612, \"capital\": 5.147362591515637, \"capital_rental\": 0.1038580527404921, \"r_risky\": 0.07495380230600528, \"r_safe\": 0.05577317896165545, \"risky_share\": 1.6175260030654264, \"tail_inverse\": 0.7498449952936939, \"chi\": 0.066, \"shares\": {\"labor\": 0.484632779790787, \"ordinary_capi",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_equity_holders_share": {
+   "value": 0.066,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"baseline\":[\\s\\S]*?\"chi\":\\s+0\\.066",
+   "found_in_saved_text": true,
+   "context": "m_a\": 1.0, \"lam_p\": 0.5, \"c_p\": 0.25, \"tier\": \"broad\", \"xi\": 1.0, \"chi\": null}, \"baseline\": {\"output\": 1.0000000000000007, \"capital\": 2.9742435155021223, \"capital_rental\": 0.07800302792652575, \"r_risky\": 0.0643147823061153, \"r_safe\": 0.04883532633469889, \"risky_share\": 1.305401920342082, \"tail_inverse\": 0.5332235361973504, \"chi\": 0.066, \"shares\": {\"labor\": 0.66, \"ordinary_capital\": 0.23199999999999998, \"markdown_p",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_capital_before": {
+   "value": 2.97,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"baseline\":\\s+\\{\"output\":\\s+[0-9.]+,\\s+\"capital\":\\s+2\\.9742",
+   "found_in_saved_text": true,
+   "context": "m_a\": 1.0, \"lam_p\": 0.5, \"c_p\": 0.25, \"tier\": \"broad\", \"xi\": 1.0, \"chi\": null}, \"baseline\": {\"output\": 1.0000000000000007, \"capital\": 2.9742435155021223, \"capital_rental\": 0.07800302792652575, \"r_risky\": 0.06431478230611",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_capital_after": {
+   "value": 5.15,
+   "file": "sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "pattern": "\"scenario\":\\s+\\{\"output\":\\s+[0-9.]+,\\s+\"capital\":\\s+5\\.1473",
+   "found_in_saved_text": true,
+   "context": "0189143677779413, 1.3187701430523686, 1.8083222295344705, 6.906346063121439]}}, \"scenario\": {\"output\": 1.2480082210049612, \"capital\": 5.147362591515637, \"capital_rental\": 0.1038580527404921, \"r_risky\": 0.0749538023060052",
+   "saved_sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19"
+  },
+  "aidtool_long_run_comparison": {
+   "value": null,
+   "file": "sources/moll-2026/site-index.html",
+   "pattern": "Each\\s+result\\s+compares\\s+the\\s+calibrated\\s+pre-AI\\s+economy\\s+with\\s+a\\s+long-run\\s+equilibrium",
+   "found_in_saved_text": true,
+   "context": "epo (2022), keeping their household and asset-market calibration. Each result compares the calibrated pre-AI economy with a long-run equilibrium under your assumptions. Advanced settings and the paper presets s",
+   "saved_sha256": "b39bfa0bfc624cb0907cb17f9dd728555c5aa87cf499b2d0758d2f3b187f8662"
+  },
+  "aidtool_builds_on_mrr": {
+   "value": null,
+   "file": "sources/moll-2026/site-index.html",
+   "pattern": "We\\s+build\\s+on\\s+Moll,\\s+Rachel,\\s+and\\s+Restrepo\\s+\\(2022\\),\\s+keeping\\s+their\\s+household\\s+and\\s+asset-market\\s+calibration",
+   "found_in_saved_text": true,
+   "context": "\"background:#eef0f4;color:#4a5262\"></div><h3>The comparison</h3> <p>We build on Moll, Rachel, and Restrepo (2022), keeping their household and asset-market calibration. Each result compares the calibrated pre-AI economy with a long-r",
+   "saved_sha256": "b39bfa0bfc624cb0907cb17f9dd728555c5aa87cf499b2d0758d2f3b187f8662"
+  },
+  "aidtool_only_some_own": {
+   "value": null,
+   "file": "sources/moll-2026/site-index.html",
+   "pattern": "held\\s+as\\s+risky\\s+equity\\s+that\\s+only\\s+some\\s+households\\s+own",
+   "found_in_saved_text": true,
+   "context": "div><h3>Ownership</h3> <p>Capital, AI, and both kinds of profit are held as risky equity that only some households own; the rest save in safe bonds. Equity returns, borrowing, and savi",
+   "saved_sha256": "b39bfa0bfc624cb0907cb17f9dd728555c5aa87cf499b2d0758d2f3b187f8662"
+  },
+  "moll_returns_risky_assets": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "if\\s+capital\\s+supply\\s+is\\s+not\\s+perfectly\\s+elastic,\\s+automation\\s+increases\\s+returns\\s+to\\s+wealth\\s+more\\s+broadly.especially\\s+on\\s+risky\\s+assets.disproportionately\\s+benefiting\\s+wealthy\\s+households\\s+that\\s+hold\\s+these\\s+assets",
+   "found_in_saved_text": true,
+   "context": "s, automation is likely to increase capital- income concentration. In addition, if capital supply is not perfectly elastic, automation increases returns to wealth more broadly—especially on risky assets—disproportionately benefiting wealthy households that hold these assets (Moll et al., 2022). (v) Who Captures the Productivity Gains Finally, aut",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "moll_saving_considerable_debate": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "Wealthy\\s+households\\s+may\\s+also\\s+save\\s+a\\s+larger\\s+share\\s+of\\s+their\\s+incomes[\\s\\S]{0,120}?there\\s+is\\s+considerable\\s+debate\\s+about\\s+this\\s+point",
+   "found_in_saved_text": true,
+   "context": "for capital and poten- tially increasing returns to wealth (Moll et al., 2022). Wealthy households may also save a larger share of their incomes and therefore accumulate wealth more rapidly, further in- creasing wealth inequality, though there is considerable debate about this point (Straub, 2019; Mian et al., 2025; Fagereng et al., 2025). Looking ahead: Ca",
    "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
   }
  }

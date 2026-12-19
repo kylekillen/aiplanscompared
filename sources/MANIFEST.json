@@ -2,11 +2,11 @@
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
  "generated": "2026-12-18",
  "counts": {
-  "sources": 78,
-  "sources_with_claims": 72,
-  "claims": 212,
+  "sources": 81,
+  "sources_with_claims": 75,
+  "claims": 235,
   "by_redistribution": {
-   "copyrighted-link-only": 52,
+   "copyrighted-link-only": 55,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 17
@@ -2349,6 +2349,152 @@
     },
     {
      "id": "moll_saving_evidence_mixed",
+     "value": null
+    },
+    {
+     "id": "moll_returns_risky_assets",
+     "value": null
+    },
+    {
+     "id": "moll_saving_considerable_debate",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "mrr-2022",
+   "title": "Uneven Growth: Automation's Impact on Income and Wealth Inequality",
+   "author": "Benjamin Moll, Lukasz Rachel and Pascual Restrepo, Econometrica 90(6), 2022, 2645-2683 (author's version)",
+   "url": "https://benjaminmoll.com/wp-content/uploads/2019/07/UG.pdf",
+   "saved_file": "mrr-2022/UG.txt",
+   "sha256": "e6ac2b1717a5a01a7e41c241ce3363aae59184220b4ab43e77d3a850d7038145",
+   "bytes": 139805,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Inequality",
+   "fetch": "pdf",
+   "note": "Read for the mechanism by which automation raises returns to wealth and fattens the top of the wealth distribution (random growth, tail inequality and the net capital share), the calibrated extension's risky-return channel, and the slow transition, which set the wealth-drift sensitivity (compare.py DRIFT).",
+   "claims": [
+    {
+     "id": "mrr_returns_rise_permanently",
+     "value": null
+    },
+    {
+     "id": "mrr_grow_fortunes",
+     "value": null
+    },
+    {
+     "id": "mrr_slow_transition",
+     "value": null
+    },
+    {
+     "id": "mrr_tail_inverse_measure",
+     "value": null
+    },
+    {
+     "id": "mrr_higher_return_fatter_tail",
+     "value": null
+    },
+    {
+     "id": "mrr_tail_equals_net_capital_share",
+     "value": null
+    },
+    {
+     "id": "mrr_lucky_investors",
+     "value": null
+    },
+    {
+     "id": "mrr_average_constant",
+     "value": null
+    },
+    {
+     "id": "mrr_tail_index_coincides",
+     "value": null
+    },
+    {
+     "id": "mrr_same_return",
+     "value": null
+    },
+    {
+     "id": "mrr_fortunate_households",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "aidtool-2026-run",
+   "title": "AI and the Distribution of Prosperity calculator: broad tier, full automation, saved answer",
+   "author": "Lichtinger, Hosseini, Imas and Moll, ai-distribution.org, December 2026 (solver answer saved 18 Dec 2026)",
+   "url": "https://ai-distribution.org/",
+   "saved_file": "moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json",
+   "sha256": "77ad55aba94c771c4bcf1d2138c0cc5f7c9cedc6ef7fb697759aa85b050c3b19",
+   "bytes": 8927,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "dataset",
+   "redistribution": "copyrighted-link-only",
+   "group": "Inequality",
+   "fetch": "json",
+   "note": "Read for the top 1 percent's wealth share before and after, the tail index, the equity-holding share and capital, at the most automation the calculator allows with ownership unchanged; sets the size of the wealth-drift sensitivity.",
+   "claims": [
+    {
+     "id": "aidtool_top1_wealth_before",
+     "value": 0.269
+    },
+    {
+     "id": "aidtool_top1_wealth_after",
+     "value": 0.371
+    },
+    {
+     "id": "aidtool_tail_before",
+     "value": 0.53
+    },
+    {
+     "id": "aidtool_tail_after",
+     "value": 0.75
+    },
+    {
+     "id": "aidtool_equity_holders_share",
+     "value": 0.066
+    },
+    {
+     "id": "aidtool_capital_before",
+     "value": 2.97
+    },
+    {
+     "id": "aidtool_capital_after",
+     "value": 5.15
+    }
+   ]
+  },
+  {
+   "id": "aidtool-2026-site",
+   "title": "AI and the Distribution of Prosperity: interactive calculator",
+   "author": "Lichtinger, Hosseini, Imas and Moll, ai-distribution.org, December 2026",
+   "url": "https://ai-distribution.org/",
+   "saved_file": "moll-2026/site-index.html",
+   "sha256": "b39bfa0bfc624cb0907cb17f9dd728555c5aa87cf499b2d0758d2f3b187f8662",
+   "bytes": 56041,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "web",
+   "redistribution": "copyrighted-link-only",
+   "group": "Inequality",
+   "fetch": "html",
+   "note": "Read for what the calculator compares (the pre-AI economy with a long-run equilibrium), that it keeps the 2022 model's calibration, and that risky equity is held by only some households.",
+   "claims": [
+    {
+     "id": "aidtool_long_run_comparison",
+     "value": null
+    },
+    {
+     "id": "aidtool_builds_on_mrr",
+     "value": null
+    },
+    {
+     "id": "aidtool_only_some_own",
      "value": null
     }
    ]

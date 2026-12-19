@@ -326,6 +326,7 @@ def asset_paths(wd, take, zr, churn):
     kh, ke = np.zeros(TC), np.zeros(TC)
     for t in range(TC): kh[t], ke[t] = class_income(wd, t, take[t], zr[t])
     keep = np.array([churn_keep(wd, t, churn) for t in range(TC)])
+    if not churn and DRIFT[0] != 0.0: keep = keep * np.array([drift_factors(wd, t)[0] for t in range(TC)])     # this change: the wealth-drift sensitivity (off in every published run); the examples are all below the top 1 percent
     return ke / ke[0] * keep, kh / kh[0]
 def asset_income(hold, corp, land):
     """Income from a holding in each year, 2025 dollars before the consumer-price deflator."""
@@ -830,5 +831,6 @@ exec(open(os.path.join(ROOT, "code", "freeentry_arm.py")).read())    # free entr
 exec(open(os.path.join(ROOT, "code", "induced_arm.py")).read())     # bottlenecks attract invention: a named variant (adds site/induced_invention only)
 exec(open(os.path.join(ROOT, "code", "arc_arm.py")).read())         # Aschenbrenner's arc: a named variant of the explosive world (adds site/aschenbrenner_arc only)
 exec(open(os.path.join(ROOT, "code", "svc_arm.py")).read())         # the rich's spending buys human services: a named variant (adds site/human_services only)
+exec(open(os.path.join(ROOT, "code", "drift_arm.py")).read())       # wealth drifts to the top as returns rise: a named sensitivity (adds site/wealth_drift only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

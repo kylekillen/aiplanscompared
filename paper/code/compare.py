@@ -348,7 +348,7 @@ def churn_keep(wd, t, churn):
 
 def _cells_t(wd, t, churn):
     """Household cells in year t.  _cells is linear in the capture share, so the phased cells are an exact blend."""
-    if not churn: return CELLS[False]
+    if not churn: return drift_cells(wd, t, CELLS[False])      # this change: unchanged unless the wealth-drift sensitivity is on
     ph = float(_phase(wd)[t]); (lc, c0), (_, c1) = CELLS[False], CELLS[True]
     if ph >= 1.0: return CELLS[True]          # exactly the pre-fix cells at full strength
     return lc, c0 + ph * (c1 - c0)
@@ -389,10 +389,57 @@ def _cells_mix(capture):
     return lc, hc, ec
 CELLS_MIX = {False: _cells_mix(1.0), True: _cells_mix(CHURN_KEEP_FULL)}
 def _cells_mix_t(wd, t, churn):
-    if not churn: return CELLS_MIX[False]
+    if not churn: return drift_cells(wd, t, CELLS_MIX[False])      # this change: unchanged unless the wealth-drift sensitivity is on
     ph = float(_phase(wd)[t]); (lc, hc, e0), (_, _, e1) = CELLS_MIX[False], CELLS_MIX[True]
     if ph >= 1.0: return CELLS_MIX[True]
     return lc, hc, e0 + ph * (e1 - e0)
+# ------------------------------------------------------------------ wealth drift (a named sensitivity, OFF in every published run)
+# Moll, Rachel and Restrepo (2022, Econometrica 90(6), "Uneven Growth"): automation raises the demand for capital and, because the
+# supply of capital slopes up, "permanently increases returns to wealth"; households "receive a higher return to their assets and
+# grow their fortunes more rapidly" (sources/mrr-2022/UG.txt), so wealth concentrates at the top.  In the published model each
+# wealth group's share of company wealth is fixed unless churn moves it, so the "today's owners keep their share" runs have no such
+# drift.  With DRIFT[0] > 0, in runs where today's owners keep their share (churn off) ONLY:
+#   - the top 1 percent's share of company wealth (the corporate class of the asset mix; all wealth when ASSET_MIX is off) is raised
+#     by the ratio the companion tool of Lichtinger, Hosseini, Imas and Moll (2026, ai-distribution.org, built on Moll, Rachel and
+#     Restrepo's household and asset-market calibration) gives at the most automation it allows, ownership unchanged: READ top 1
+#     percent wealth share 0.269 before, 0.371 after (sources/moll-2026/runs/broad_tier__full_automation__max_the_tool_allows_.json),
+#     a ratio of 1.38, raised to the power DRIFT[0] (1 = the tool's figure; 2 = twice its change in logs, ASSUMED as an extrapolation
+#     for worlds that automate far more than the tool can, which tops out near 44 percent of tasks done by machines);
+#   - ASSUMED: it phases in with churn's own phase (zero in 2025, in full once half of tasks are automatable).  The tool's figure is
+#     a comparison of long-run equilibria, and Moll, Rachel and Restrepo say their theory "cannot generate rapid transition dynamics
+#     of top income inequality", so reaching it within a few years overstates the drift by 2040 (the direction of the error);
+#   - applying the ratio to our higher starting share (0.36 of company wealth from the Fed's Distributional Financial Accounts,
+#     against the tool's 0.27) moves more points than the tool's own change (ASSUMED; overstates);
+#   - the share gained comes from every group below the top 1 percent in proportion to its holding, and is split within the top 1
+#     percent as today (ASSUMED; understates the top 0.1 percent's part, since the tool's Pareto tail also steepens);
+#   - the example households (all below the top 1 percent) see their company holdings earn the same fall (asset_paths, site_arm.py).
+# Total capital income, output and every plan's take are unchanged: only who among today's owners receives company income moves.
+DRIFT = [float(os.environ.get("PLANS_WEALTH_DRIFT", "0"))]
+DRIFT_TOP1_BEFORE = 0.269
+DRIFT_TOP1_AFTER = 0.371
+DRIFT_RATIO = DRIFT_TOP1_AFTER / DRIFT_TOP1_BEFORE
+DRIFT_TOOL_CHI = 0.066                     # READ: the share of the calculator's households that can hold company shares (same file)
+DRIFT_TOOL_K_BEFORE, DRIFT_TOOL_K_AFTER = 2.97, 5.15   # READ: the calculator's capital before and after (same file); reported, not used
+DRIFT_TOP = (3, 4)
+def _drift_corp_shares():
+    cs = cap_sh / cap_sh.sum()
+    return cs * (1 - H_SH) / np.sum(cs * (1 - H_SH)) if ASSET_MIX else cs
+DRIFT_S1_0 = float(np.sum(_drift_corp_shares()[list(DRIFT_TOP)]))     # DERIVED: the top 1 percent's share of company wealth in 2025 (0.36)
+def drift_top1_share(wd, t):
+    """The top 1 percent's share of company wealth in year t of a run where today's owners keep their share."""
+    if DRIFT[0] == 0.0: return DRIFT_S1_0
+    ph = float(_phase(wd)[t])
+    return min(DRIFT_S1_0 * DRIFT_RATIO ** (DRIFT[0] * ph), 0.95)
+def drift_factors(wd, t):
+    """(below the top 1 percent, the top 1 percent): each group's company income as a multiple of what it is without the drift."""
+    s1 = drift_top1_share(wd, t)
+    return (1.0 - s1) / (1.0 - DRIFT_S1_0), s1 / DRIFT_S1_0
+def drift_cells(wd, t, cells):
+    """Household cells with the corporate (last) cell scaled by the drift; the cells are unchanged when DRIFT is off."""
+    if DRIFT[0] == 0.0: return cells
+    kb, kt = drift_factors(wd, t)
+    f = np.where(pop[2] >= DRIFT_TOP[0], kt, kb)
+    return tuple(cells[:-1]) + (cells[-1] * f,)
 def class_income(wd, t, take, zr):
     """(housing, corporate) capital income in year t, $T.  zr: share of land rent the plan's land taxes take that year."""
     KI = max(wd["Yw"][t] - wd["W"][t] - take, 0.0)

@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 18, 2026: Does wealth drift to the top as returns rise? A new sensitivity
+
+Version 1.15.
+
+**What changed.** A new section on the methods page tests a way wealth can gather at the top that our main runs leave out. In the model of Moll, Rachel and Restrepo, when machines raise the return on wealth, the fortunes that keep compounding pull further ahead. We took the size of that drift from a calculator built on their model, and ran it, and a second setting with the calculator's proportional rise applied twice, in the runs where today's owners keep their share. In the faster futures, everyone below the top who owns company shares, funds or a pension loses some income, up to about a fifth by the end, and up to about half in the second setting; in the little-happens future the drift has barely begun. People who own nothing are unaffected. Our case in which new firms take a growing share of what companies earn already moves wealth to the top much further than the drift does; we did not run the two together. The same four plans lead. This is a named sensitivity: every other figure on the site is as it was.
+
+**Why.** A December paper on AI and the distribution of prosperity argues that if the supply of capital is not perfectly elastic, automation raises returns to wealth, especially on risky assets, favoring the wealthy households that hold them, and its companion calculator finds the top's share of wealth rising with no change in who may own company shares; in our runs where today's owners keep their share, each group's share of company wealth was fixed.
+
+**Prompted by.** [Uneven Growth: Automation's Impact on Income and Wealth Inequality, by Benjamin Moll, Lukasz Rachel and Pascual Restrepo](https://doi.org/10.3982/ECTA19417); [AI and the Distribution of Prosperity, by Guy Lichtinger, Seyed Hosseini, Alex Imas and Benjamin Moll](https://benjaminmoll.com/wp-content/uploads/2026/12/AIDP.pdf).
+
+**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
 ## December 18, 2026: Does the spending of the rich create paid work? A new variant
 
 Version 1.14.
