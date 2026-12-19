@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "counts": {
-  "sources": 75,
-  "sources_with_claims": 69,
-  "claims": 198,
+  "sources": 78,
+  "sources_with_claims": 72,
+  "claims": 212,
   "by_redistribution": {
-   "copyrighted-link-only": 49,
+   "copyrighted-link-only": 52,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 17
@@ -2239,6 +2239,116 @@
    "claims": [
     {
      "id": "autor_expertise_premium_scarce",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "hubmer-2023",
+   "title": "The Race Between Preferences and Technology",
+   "author": "Joachim Hubmer, Econometrica 91(1), 2023 (author's version, October 2022)",
+   "url": "https://joachimhubmer.github.io/assets/papers/Hubmer_RPT.pdf",
+   "saved_file": "hubmer-2023/Hubmer_RPT.txt",
+   "sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07",
+   "bytes": 239916,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Spending and labor demand",
+   "fetch": "pdf",
+   "note": "Read for the rise of the labor share of the consumption basket with household income (the 90-10 gap, near-linearity except at the top, the income-effect reading and its history), which sets the human-services variant (compare.py SVC).",
+   "claims": [
+    {
+     "id": "hubmer_p90_p10_gap_low",
+     "value": 6
+    },
+    {
+     "id": "hubmer_p90_p10_gap_high",
+     "value": 8
+    },
+    {
+     "id": "hubmer_richer_spend_labor_intensive",
+     "value": null
+    },
+    {
+     "id": "hubmer_linear_except_top",
+     "value": null
+    },
+    {
+     "id": "hubmer_within_category_stronger",
+     "value": null
+    },
+    {
+     "id": "hubmer_under_some_assumptions",
+     "value": null
+    },
+    {
+     "id": "hubmer_offset_until_early_1980s",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "dsz-2004",
+   "title": "Do the Rich Save More?",
+   "author": "Karen E. Dynan, Jonathan Skinner and Stephen P. Zeldes, Journal of Political Economy 112(2), 2004",
+   "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1253/resolve.pdf",
+   "saved_file": "hubmer-2023/dynan-skinner-zeldes-2004.txt",
+   "sha256": "ef73f8756a76d7d17a58a68d0b6144d75417526c52fe7d35358f69b59f463689",
+   "bytes": 151454,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Spending and labor demand",
+   "fetch": "pdf",
+   "note": "Read for the saving rates of the top 5 and top 1 percent used in the human-services variant (compare.py SVC_SAVE).",
+   "claims": [
+    {
+     "id": "dsz_saving_top_5_percent",
+     "value": 37
+    },
+    {
+     "id": "dsz_saving_top_1_percent",
+     "value": 51
+    }
+   ]
+  },
+  {
+   "id": "lhim-2026",
+   "title": "AI and the Distribution of Prosperity",
+   "author": "Guy Lichtinger, Seyed Hosseini, Alex Imas and Benjamin Moll, December 2026",
+   "url": "https://benjaminmoll.com/wp-content/uploads/2026/12/AIDP.pdf",
+   "saved_file": "moll-2026/AIDP.txt",
+   "sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f",
+   "bytes": 157840,
+   "retrieved": "2026-12-18",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Spending and labor demand",
+   "fetch": "pdf",
+   "note": "Quoted on the methods page for its argument that what the winners spend on shapes which workers new demand reaches (section 3.3), and for its note that evidence on saving by the rich is mixed.",
+   "claims": [
+    {
+     "id": "moll_richer_labor_intensive",
+     "value": null
+    },
+    {
+     "id": "moll_in_person_low_middle",
+     "value": null
+    },
+    {
+     "id": "moll_high_income_skill_tilt",
+     "value": null
+    },
+    {
+     "id": "moll_skill_intensive",
+     "value": null
+    },
+    {
+     "id": "moll_saving_evidence_mixed",
      "value": null
     }
    ]

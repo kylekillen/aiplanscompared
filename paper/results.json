@@ -134217,6 +134217,104 @@
     "found_in_saved_text": true,
     "context": "ew tasks changes the task content of production in favor of labor because of a reinstatement effect, and always raises the labor share and labor demand. We show how the role of changes in the task content of produc"
    },
+   "hubmer_p90_p10_gap_low": {
+    "value": 6,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "the\\s+gap\\s+between\\s+the\\s+90th\\s+and\\s+10th\\s+percentile\\s+amounts\\s+to\\s+6\\S8\\s+percentage\\s+points",
+    "found_in_saved_text": true,
+    "context": "ction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10th percentile amounts to 6\u20138 percentage points\u2014for comparison, this is similar in size to the decline in the aggregate U.S. la"
+   },
+   "hubmer_p90_p10_gap_high": {
+    "value": 8,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "the\\s+gap\\s+between\\s+the\\s+90th\\s+and\\s+10th\\s+percentile\\s+amounts\\s+to\\s+6\\S8\\s+percentage\\s+points",
+    "found_in_saved_text": true,
+    "context": "ction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10th percentile amounts to 6\u20138 percentage points\u2014for comparison, this is similar in size to the decline in the aggregate U.S. la"
+   },
+   "hubmer_richer_spend_labor_intensive": {
+    "value": null,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "richer\\s+households\\s+spend\\s+relatively\\s+more\\s+on\\s+labor-intensive\\s+goods\\s+and\\s+services\\s+as\\s+a\\s+fraction\\s+of\\s+their\\s+total\\s+expenditure",
+    "found_in_saved_text": true,
+    "context": "es, averaged by income percentile and decade. We see that for each time period, richer households spend relatively more on labor-intensive goods and services as a fraction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10t"
+   },
+   "hubmer_linear_except_top": {
+    "value": null,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "The\\s+shape\\s+of\\s+these\\s+relations\\s+is\\s+close\\s+to\\s+linear,\\s+except\\s+for\\s+the\\s+top\\s+percentiles",
+    "found_in_saved_text": true,
+    "context": "seholds\u2019 consumption labor shares against log income and log total expenditure. The shape of these relations is close to linear, except for the top percentiles. Under exact linearity, it is possible to derive an analytic expression for the"
+   },
+   "hubmer_within_category_stronger": {
+    "value": null,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "one\\s+would\\s+expect\\s+the\\s+effect\\s+to\\s+be\\s+even\\s+stronger",
+    "found_in_saved_text": true,
+    "context": "le incorporating within-category heterogeneity comprehensively is not feasible, one would expect the effect to be even stronger when taking such additional heterogeneity into account. What are the implic"
+   },
+   "dsz_saving_top_5_percent": {
+    "value": 37,
+    "file": "sources/hubmer-2023/dynan-skinner-zeldes-2004.txt",
+    "pattern": "37\\s+percent\\s+for\\s+those\\s+in\\s+the\\s+top\\s+5\\s+percent\\s+of\\s+the\\s+income\\s+distribution",
+    "found_in_saved_text": true,
+    "context": "in the top quintile.26 Saving rates are even larger for the richest households: 37 percent for those in the top 5 percent of the income distribution and 51 percent for those in the top 25 We are able to estimate fairly"
+   },
+   "dsz_saving_top_1_percent": {
+    "value": 51,
+    "file": "sources/hubmer-2023/dynan-skinner-zeldes-2004.txt",
+    "pattern": "and\\s+51\\s+percent\\s+for\\s+those\\s+in\\s+the\\s+top\\s+25\\s+We\\s+are\\s+able[\\s\\S]{0,2000}?\\n1\\s+percent\\.",
+    "found_in_saved_text": true,
+    "context": "ouseholds: 37 percent for those in the top 5 percent of the income distribution and 51 percent for those in the top 25 We are able to estimate fairly precise saving rates for households in the highest part of the income distribution because the SCF disproportionately samples high-income house- holds: out of a total of 728 households in the age 30\u201359 sample, 193 have income above the ninety-fifth percentile and 86 have income above the ninety-ninth percentile. 26 Because median saving rates within quintiles are calculated using population weights, the saving rates of the fifth quintile in the SCF (in this and subsequent tables) will be biased upward because of the very high income households in this group. Since median income in this quintile will be higher as well, however, the slope of the line in fig. 2 below will convey the true relationship between saving rates and income. 418 journal of political economy 27 1 percent. The coefficient from the linear regression suggests that the saving rate rises"
+   },
+   "moll_richer_labor_intensive": {
+    "value": null,
+    "file": "sources/moll-2026/AIDP.txt",
+    "pattern": "Richer\\s+house-\\s*holds\\s+devote\\s+larger\\s+shares\\s+of\\s+their\\s+budgets\\s+to\\s+labor-intensive\\s+services",
+    "found_in_saved_text": true,
+    "context": "d? The third question concerns the composition of the additional spending. Richer house- holds devote larger shares of their budgets to labor-intensive services, including restau- rants, travel, and education, and smaller shares to necessit"
+   },
+   "moll_in_person_low_middle": {
+    "value": null,
+    "file": "sources/moll-2026/AIDP.txt",
+    "pattern": "expands\\s+in\\s+labor-intensive,\\s+in-person\\s+services\\s+such\\s+as\\s+education,\\s+care,\\s+hospitality,\\s+and\\s+food\\s+service,\\s+gains\\s+are\\s+more\\s+likely\\s+to\\s+reach\\s+low-\\s+and\\s+middle-income\\s+workers",
+    "found_in_saved_text": true,
+    "context": "ard skill-intensive services and highly educated work- ers. If spending instead expands in labor-intensive, in-person services such as education, care, hospitality, and food service, gains are more likely to reach low- and middle-income workers. Distributional Implications of the Economy-Wide Demand Effects Taken to"
+   },
+   "moll_high_income_skill_tilt": {
+    "value": null,
+    "file": "sources/moll-2026/AIDP.txt",
+    "pattern": "demand\\s+may\\s+tilt\\s+toward\\s+skill-intensive\\s+services\\s+and\\s+highly\\s+educated\\s+work-\\s*ers",
+    "found_in_saved_text": true,
+    "context": "tronger labor demand. If AI\u2019s gains accrue primarily to high-income households, demand may tilt toward skill-intensive services and highly educated work- ers. If spending instead expands in labor-intensive, in-person services such as edu"
+   },
+   "hubmer_under_some_assumptions": {
+    "value": null,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "Under\\s+some\\s+assumptions\\s+formalized\\s+in\\s+Section\\s+5\\.1,\\s+the\\s+relation\\s+can\\s+be\\s+interpreted\\s+as\\s+an\\s+income\\s+effect",
+    "found_in_saved_text": true,
+    "context": "e the implications of this fact for the evolution of the aggregate labor share? Under some assumptions formalized in Section 5.1, the relation can be interpreted as an income effect. Intuitively, the vertical difference between high-income and low-income househ"
+   },
+   "hubmer_offset_until_early_1980s": {
+    "value": null,
+    "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+    "pattern": "until\\s+the\\s+early\\s+1980s\\s+K-L\\s+substitution\\s+in\\s+production\\s+was\\s+offset\\s+by\\s+the\\s+income\\s+effect",
+    "found_in_saved_text": true,
+    "context": "played only a minor role (\u22121.3 pp). Looking at the two subperiods, I find that until the early 1980s K-L substitution in production was offset by the income effect, shifting consumer demand towards labor-intensive goods in proportion to overal"
+   },
+   "moll_saving_evidence_mixed": {
+    "value": null,
+    "file": "sources/moll-2026/AIDP.txt",
+    "pattern": "Evidence\\s+on\\s+how\\s+saving\\s+rates\\s+vary\\s+with\\s+income\\s+and\\s+wealth\\s+is\\s+mixed",
+    "found_in_saved_text": true,
+    "context": "lds and the government (Mian et al., 2025), raising their debt rather than 24 Evidence on how saving rates vary with income and wealth is mixed: some studies find that richer households save a larger share of their income"
+   },
+   "moll_skill_intensive": {
+    "value": null,
+    "file": "sources/moll-2026/AIDP.txt",
+    "pattern": "their\\s+spending\\s+tilts\\s+toward\\s+skill-\\s*intensive\\s+services\\s+such\\s+as\\s+medicine,\\s+education,\\s+finance,\\s+and\\s+business\\s+services",
+    "found_in_saved_text": true,
+    "context": "s such as utilities and food consumed at home (Hubmer, 2023). At the same time, their spending tilts toward skill- intensive services such as medicine, education, finance, and business services (Buera et al., 2022). These spending patterns determine which sectors expan"
+   },
    "cpi_u_2025_annual_average": {
     "value": 321.943,
     "file": "sources/inequality/bls-CUUR0000SA0-2025-2026.json",
@@ -417818,6 +417916,4950 @@
      "none": 13,
      "nit": 13,
      "job_guarantee": 13
+    }
+   }
+  },
+  "human_services": {
+   "note": "The rich's spending buys human services: a named variant, off in every published figure. The top 10 percent's pre-plan spending (income less a saving rate) carries more labor as their income grows: slope points of labor share per log point of income growth since 2025, at most cap log points; that labor is paid as wages, shared under free entry over everyone in open work, and taken from machine, capital and fixed-factor income in their shares. open_work_pay: multiple of 2025 pay. added_wages_share_of_income: the added wage bill over national income. plans: each plan's first listed design, program kept, owners keep, a middling share escapes (as site/task_elasticity_sensitivity), 2040 income as a multiple of the same household's 2025 income. ineq_2040: whole population, no plan and the composite design. finder: the two finder examples at its starting switches, 2040 feels-like dollars (as site/free_entry).",
+   "settings": {
+    "off": {
+     "slope": 0.0,
+     "cap_log_points": 2.0
+    },
+    "central": {
+     "slope": 0.033,
+     "cap_log_points": 2.0
+    },
+    "half_slope": {
+     "slope": 0.0165,
+     "cap_log_points": 2.0
+    },
+    "high": {
+     "slope": 0.05,
+     "cap_log_points": null
+    }
+   },
+   "saving_rates": {
+    "next_9": 0.37,
+    "top_1": 0.51,
+    "top_0_1": 0.51
+   },
+   "worlds": {
+    "off": {
+     "little_happens": {
+      "2030": {
+       "open_work_pay": 1.09,
+       "moved_in_pay": 0.819,
+       "wage_share": 0.5729,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.09
+      },
+      "2035": {
+       "open_work_pay": 1.21,
+       "moved_in_pay": 0.91,
+       "wage_share": 0.5763,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.2
+      },
+      "2040": {
+       "open_work_pay": 1.43,
+       "moved_in_pay": 1.07,
+       "wage_share": 0.563,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.43
+      }
+     },
+     "fast": {
+      "2030": {
+       "open_work_pay": 1.11,
+       "moved_in_pay": 0.835,
+       "wage_share": 0.5772,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.1
+      },
+      "2035": {
+       "open_work_pay": 1.61,
+       "moved_in_pay": 1.21,
+       "wage_share": 0.5679,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.58
+      },
+      "2040": {
+       "open_work_pay": 3.15,
+       "moved_in_pay": 2.36,
+       "wage_share": 0.5493,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 3.19
+      }
+     },
+     "very_fast": {
+      "2030": {
+       "open_work_pay": 1.29,
+       "moved_in_pay": 0.965,
+       "wage_share": 0.5262,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.36
+      },
+      "2035": {
+       "open_work_pay": 0.12,
+       "moved_in_pay": 0.0898,
+       "wage_share": 0.0098,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 5.35
+      },
+      "2040": {
+       "open_work_pay": 0.00646,
+       "moved_in_pay": 0.00484,
+       "wage_share": 0.0005,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 5.98
+      }
+     },
+     "explosive": {
+      "2030": {
+       "open_work_pay": 1.37,
+       "moved_in_pay": 1.03,
+       "wage_share": 0.5523,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 1.38
+      },
+      "2035": {
+       "open_work_pay": 11.4,
+       "moved_in_pay": 8.55,
+       "wage_share": 0.1011,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 49.4
+      },
+      "2040": {
+       "open_work_pay": 334.0,
+       "moved_in_pay": 251.0,
+       "wage_share": 0.1469,
+       "added_wages_share_of_income": 0.0,
+       "income_over_2025": 958.0
+      }
+     }
+    },
+    "central": {
+     "little_happens": {
+      "2030": {
+       "open_work_pay": 1.09,
+       "moved_in_pay": 0.82,
+       "wage_share": 0.5737,
+       "added_wages_share_of_income": 0.0007,
+       "income_over_2025": 1.09
+      },
+      "2035": {
+       "open_work_pay": 1.22,
+       "moved_in_pay": 0.913,
+       "wage_share": 0.5778,
+       "added_wages_share_of_income": 0.0015,
+       "income_over_2025": 1.2
+      },
+      "2040": {
+       "open_work_pay": 1.43,
+       "moved_in_pay": 1.08,
+       "wage_share": 0.5663,
+       "added_wages_share_of_income": 0.0033,
+       "income_over_2025": 1.43
+      }
+     },
+     "fast": {
+      "2030": {
+       "open_work_pay": 1.12,
+       "moved_in_pay": 0.836,
+       "wage_share": 0.578,
+       "added_wages_share_of_income": 0.0008,
+       "income_over_2025": 1.1
+      },
+      "2035": {
+       "open_work_pay": 1.62,
+       "moved_in_pay": 1.22,
+       "wage_share": 0.572,
+       "added_wages_share_of_income": 0.0041,
+       "income_over_2025": 1.58
+      },
+      "2040": {
+       "open_work_pay": 3.21,
+       "moved_in_pay": 2.41,
+       "wage_share": 0.5601,
+       "added_wages_share_of_income": 0.0107,
+       "income_over_2025": 3.19
+      }
+     },
+     "very_fast": {
+      "2030": {
+       "open_work_pay": 1.29,
+       "moved_in_pay": 0.971,
+       "wage_share": 0.5294,
+       "added_wages_share_of_income": 0.0032,
+       "income_over_2025": 1.36
+      },
+      "2035": {
+       "open_work_pay": 0.445,
+       "moved_in_pay": 0.334,
+       "wage_share": 0.0365,
+       "added_wages_share_of_income": 0.0267,
+       "income_over_2025": 5.35
+      },
+      "2040": {
+       "open_work_pay": 0.387,
+       "moved_in_pay": 0.29,
+       "wage_share": 0.0273,
+       "added_wages_share_of_income": 0.0268,
+       "income_over_2025": 5.98
+      }
+     },
+     "explosive": {
+      "2030": {
+       "open_work_pay": 1.38,
+       "moved_in_pay": 1.03,
+       "wage_share": 0.5553,
+       "added_wages_share_of_income": 0.0031,
+       "income_over_2025": 1.38
+      },
+      "2035": {
+       "open_work_pay": 14.3,
+       "moved_in_pay": 10.7,
+       "wage_share": 0.1266,
+       "added_wages_share_of_income": 0.0255,
+       "income_over_2025": 49.4
+      },
+      "2040": {
+       "open_work_pay": 391.0,
+       "moved_in_pay": 293.0,
+       "wage_share": 0.1718,
+       "added_wages_share_of_income": 0.0249,
+       "income_over_2025": 958.0
+      }
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "2030": {
+       "open_work_pay": 1.09,
+       "moved_in_pay": 0.819,
+       "wage_share": 0.5733,
+       "added_wages_share_of_income": 0.0004,
+       "income_over_2025": 1.09
+      },
+      "2035": {
+       "open_work_pay": 1.22,
+       "moved_in_pay": 0.912,
+       "wage_share": 0.5771,
+       "added_wages_share_of_income": 0.0008,
+       "income_over_2025": 1.2
+      },
+      "2040": {
+       "open_work_pay": 1.43,
+       "moved_in_pay": 1.07,
+       "wage_share": 0.5646,
+       "added_wages_share_of_income": 0.0016,
+       "income_over_2025": 1.43
+      }
+     },
+     "fast": {
+      "2030": {
+       "open_work_pay": 1.11,
+       "moved_in_pay": 0.836,
+       "wage_share": 0.5776,
+       "added_wages_share_of_income": 0.0004,
+       "income_over_2025": 1.1
+      },
+      "2035": {
+       "open_work_pay": 1.62,
+       "moved_in_pay": 1.21,
+       "wage_share": 0.5699,
+       "added_wages_share_of_income": 0.0021,
+       "income_over_2025": 1.58
+      },
+      "2040": {
+       "open_work_pay": 3.18,
+       "moved_in_pay": 2.38,
+       "wage_share": 0.5547,
+       "added_wages_share_of_income": 0.0054,
+       "income_over_2025": 3.19
+      }
+     },
+     "very_fast": {
+      "2030": {
+       "open_work_pay": 1.29,
+       "moved_in_pay": 0.968,
+       "wage_share": 0.5278,
+       "added_wages_share_of_income": 0.0016,
+       "income_over_2025": 1.36
+      },
+      "2035": {
+       "open_work_pay": 0.283,
+       "moved_in_pay": 0.212,
+       "wage_share": 0.0231,
+       "added_wages_share_of_income": 0.0133,
+       "income_over_2025": 5.35
+      },
+      "2040": {
+       "open_work_pay": 0.197,
+       "moved_in_pay": 0.148,
+       "wage_share": 0.0139,
+       "added_wages_share_of_income": 0.0134,
+       "income_over_2025": 5.98
+      }
+     },
+     "explosive": {
+      "2030": {
+       "open_work_pay": 1.37,
+       "moved_in_pay": 1.03,
+       "wage_share": 0.5538,
+       "added_wages_share_of_income": 0.0015,
+       "income_over_2025": 1.38
+      },
+      "2035": {
+       "open_work_pay": 12.8,
+       "moved_in_pay": 9.63,
+       "wage_share": 0.1138,
+       "added_wages_share_of_income": 0.0128,
+       "income_over_2025": 49.4
+      },
+      "2040": {
+       "open_work_pay": 363.0,
+       "moved_in_pay": 272.0,
+       "wage_share": 0.1594,
+       "added_wages_share_of_income": 0.0124,
+       "income_over_2025": 958.0
+      }
+     }
+    },
+    "high": {
+     "little_happens": {
+      "2030": {
+       "open_work_pay": 1.09,
+       "moved_in_pay": 0.82,
+       "wage_share": 0.574,
+       "added_wages_share_of_income": 0.0011,
+       "income_over_2025": 1.09
+      },
+      "2035": {
+       "open_work_pay": 1.22,
+       "moved_in_pay": 0.914,
+       "wage_share": 0.5786,
+       "added_wages_share_of_income": 0.0023,
+       "income_over_2025": 1.2
+      },
+      "2040": {
+       "open_work_pay": 1.44,
+       "moved_in_pay": 1.08,
+       "wage_share": 0.5679,
+       "added_wages_share_of_income": 0.0049,
+       "income_over_2025": 1.43
+      }
+     },
+     "fast": {
+      "2030": {
+       "open_work_pay": 1.12,
+       "moved_in_pay": 0.837,
+       "wage_share": 0.5784,
+       "added_wages_share_of_income": 0.0012,
+       "income_over_2025": 1.1
+      },
+      "2035": {
+       "open_work_pay": 1.63,
+       "moved_in_pay": 1.22,
+       "wage_share": 0.5741,
+       "added_wages_share_of_income": 0.0062,
+       "income_over_2025": 1.58
+      },
+      "2040": {
+       "open_work_pay": 3.24,
+       "moved_in_pay": 2.43,
+       "wage_share": 0.5656,
+       "added_wages_share_of_income": 0.0162,
+       "income_over_2025": 3.19
+      }
+     },
+     "very_fast": {
+      "2030": {
+       "open_work_pay": 1.3,
+       "moved_in_pay": 0.974,
+       "wage_share": 0.5311,
+       "added_wages_share_of_income": 0.0049,
+       "income_over_2025": 1.36
+      },
+      "2035": {
+       "open_work_pay": 0.638,
+       "moved_in_pay": 0.478,
+       "wage_share": 0.0522,
+       "added_wages_share_of_income": 0.0424,
+       "income_over_2025": 5.35
+      },
+      "2040": {
+       "open_work_pay": 0.646,
+       "moved_in_pay": 0.484,
+       "wage_share": 0.0455,
+       "added_wages_share_of_income": 0.045,
+       "income_over_2025": 5.98
+      }
+     },
+     "explosive": {
+      "2030": {
+       "open_work_pay": 1.38,
+       "moved_in_pay": 1.03,
+       "wage_share": 0.5569,
+       "added_wages_share_of_income": 0.0046,
+       "income_over_2025": 1.38
+      },
+      "2035": {
+       "open_work_pay": 20.7,
+       "moved_in_pay": 15.5,
+       "wage_share": 0.1838,
+       "added_wages_share_of_income": 0.0828,
+       "income_over_2025": 49.4
+      },
+      "2040": {
+       "open_work_pay": 644.0,
+       "moved_in_pay": 483.0,
+       "wage_share": 0.2831,
+       "added_wages_share_of_income": 0.1362,
+       "income_over_2025": 958.0
+      }
+     }
+    }
+   },
+   "plans": {
+    "off": {
+     "little_happens": {
+      "none": {
+       "entry_worker": 0.992,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "pick": {
+       "entry_worker": 1.3,
+       "median_worker": 1.44,
+       "no_assets": 1.48,
+       "displaced_professional": 0.992,
+       "retiree": 1.34,
+       "top_1_percent": 1.04,
+       "top_0_1_percent": 1.06,
+       "never_hired": 0.338
+      },
+      "safety_pick": {
+       "entry_worker": 1.31,
+       "median_worker": 1.43,
+       "no_assets": 1.61,
+       "displaced_professional": 0.975,
+       "retiree": 1.37,
+       "top_1_percent": 1.02,
+       "top_0_1_percent": 1.03,
+       "never_hired": 0.369
+      },
+      "planA": {
+       "entry_worker": 0.99,
+       "median_worker": 1.28,
+       "no_assets": 0.991,
+       "displaced_professional": 0.999,
+       "retiree": 1.06,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.227
+      },
+      "altman": {
+       "entry_worker": 1.18,
+       "median_worker": 1.39,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.22,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.11,
+       "never_hired": 0.227
+      },
+      "sanders": {
+       "entry_worker": 0.987,
+       "median_worker": 1.29,
+       "no_assets": 0.991,
+       "displaced_professional": 1.01,
+       "retiree": 1.04,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "citizens_equity": {
+       "entry_worker": 1.02,
+       "median_worker": 1.32,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.06,
+       "top_1_percent": 1.18,
+       "top_0_1_percent": 1.18,
+       "never_hired": 0.226
+      },
+      "wealth_fund": {
+       "entry_worker": 1.03,
+       "median_worker": 1.33,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.08,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.18,
+       "never_hired": 0.226
+      },
+      "openai_gift": {
+       "entry_worker": 0.993,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "tiers": {
+       "entry_worker": 0.992,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "bridge": {
+       "entry_worker": 0.992,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.2,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "ubs": {
+       "entry_worker": 1.06,
+       "median_worker": 1.34,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.12,
+       "top_1_percent": 1.14,
+       "top_0_1_percent": 1.14,
+       "never_hired": 0.226
+      },
+      "falc": {
+       "entry_worker": 1.17,
+       "median_worker": 1.39,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.25,
+       "top_1_percent": 1.09,
+       "top_0_1_percent": 1.09,
+       "never_hired": 0.227
+      },
+      "nit": {
+       "entry_worker": 0.992,
+       "median_worker": 1.3,
+       "no_assets": 1.98,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.453
+      },
+      "job_guarantee": {
+       "entry_worker": 1.47,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "planG": {
+       "entry_worker": 1.21,
+       "median_worker": 1.38,
+       "no_assets": 1.09,
+       "displaced_professional": 0.973,
+       "retiree": 1.2,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.13,
+       "never_hired": 0.248
+      },
+      "land_tax": {
+       "entry_worker": 1.21,
+       "median_worker": 1.4,
+       "no_assets": 0.991,
+       "displaced_professional": 0.998,
+       "retiree": 1.17,
+       "top_1_percent": 1.14,
+       "top_0_1_percent": 1.15,
+       "never_hired": 0.226
+      }
+     },
+     "fast": {
+      "none": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.221
+      },
+      "pick": {
+       "entry_worker": 2.38,
+       "median_worker": 2.55,
+       "no_assets": 2.82,
+       "displaced_professional": 1.78,
+       "retiree": 1.75,
+       "top_1_percent": 1.46,
+       "top_0_1_percent": 1.48,
+       "never_hired": 0.646
+      },
+      "safety_pick": {
+       "entry_worker": 2.27,
+       "median_worker": 2.4,
+       "no_assets": 3.06,
+       "displaced_professional": 1.64,
+       "retiree": 1.8,
+       "top_1_percent": 1.42,
+       "top_0_1_percent": 1.44,
+       "never_hired": 0.698
+      },
+      "planA": {
+       "entry_worker": 1.66,
+       "median_worker": 2.1,
+       "no_assets": 0.969,
+       "displaced_professional": 1.67,
+       "retiree": 1.17,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.66,
+       "never_hired": 0.221
+      },
+      "altman": {
+       "entry_worker": 2.09,
+       "median_worker": 2.44,
+       "no_assets": 1.37,
+       "displaced_professional": 1.82,
+       "retiree": 1.45,
+       "top_1_percent": 1.57,
+       "top_0_1_percent": 1.58,
+       "never_hired": 0.314
+      },
+      "sanders": {
+       "entry_worker": 1.77,
+       "median_worker": 2.25,
+       "no_assets": 0.966,
+       "displaced_professional": 1.8,
+       "retiree": 1.13,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "citizens_equity": {
+       "entry_worker": 1.84,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.18,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "wealth_fund": {
+       "entry_worker": 1.92,
+       "median_worker": 2.36,
+       "no_assets": 0.966,
+       "displaced_professional": 1.84,
+       "retiree": 1.26,
+       "top_1_percent": 1.64,
+       "top_0_1_percent": 1.65,
+       "never_hired": 0.221
+      },
+      "openai_gift": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.221
+      },
+      "tiers": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.221
+      },
+      "bridge": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.221
+      },
+      "ubs": {
+       "entry_worker": 1.92,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.28,
+       "top_1_percent": 1.62,
+       "top_0_1_percent": 1.63,
+       "never_hired": 0.221
+      },
+      "falc": {
+       "entry_worker": 2.12,
+       "median_worker": 2.45,
+       "no_assets": 1.52,
+       "displaced_professional": 1.83,
+       "retiree": 1.52,
+       "top_1_percent": 1.55,
+       "top_0_1_percent": 1.55,
+       "never_hired": 0.347
+      },
+      "nit": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 1.93,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.441
+      },
+      "job_guarantee": {
+       "entry_worker": 1.8,
+       "median_worker": 2.29,
+       "no_assets": 0.966,
+       "displaced_professional": 1.83,
+       "retiree": 1.12,
+       "top_1_percent": 1.69,
+       "top_0_1_percent": 1.7,
+       "never_hired": 0.221
+      },
+      "planG": {
+       "entry_worker": 2.09,
+       "median_worker": 2.33,
+       "no_assets": 2.13,
+       "displaced_professional": 1.64,
+       "retiree": 1.51,
+       "top_1_percent": 1.55,
+       "top_0_1_percent": 1.57,
+       "never_hired": 0.486
+      },
+      "land_tax": {
+       "entry_worker": 2.25,
+       "median_worker": 2.51,
+       "no_assets": 1.99,
+       "displaced_professional": 1.81,
+       "retiree": 1.48,
+       "top_1_percent": 1.58,
+       "top_0_1_percent": 1.6,
+       "never_hired": 0.454
+      }
+     },
+     "very_fast": {
+      "none": {
+       "entry_worker": 0.215,
+       "median_worker": 0.56,
+       "no_assets": 0.942,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.36,
+       "never_hired": 0.215
+      },
+      "pick": {
+       "entry_worker": 2.61,
+       "median_worker": 2.02,
+       "no_assets": 11.4,
+       "displaced_professional": 0.816,
+       "retiree": 4.23,
+       "top_1_percent": 2.64,
+       "top_0_1_percent": 2.61,
+       "never_hired": 2.6
+      },
+      "safety_pick": {
+       "entry_worker": 2.65,
+       "median_worker": 2.05,
+       "no_assets": 11.6,
+       "displaced_professional": 0.818,
+       "retiree": 4.28,
+       "top_1_percent": 2.62,
+       "top_0_1_percent": 2.59,
+       "never_hired": 2.65
+      },
+      "planA": {
+       "entry_worker": 0.215,
+       "median_worker": 0.562,
+       "no_assets": 0.942,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.37,
+       "top_0_1_percent": 3.35,
+       "never_hired": 0.215
+      },
+      "altman": {
+       "entry_worker": 1.6,
+       "median_worker": 1.46,
+       "no_assets": 6.97,
+       "displaced_professional": 0.769,
+       "retiree": 3.12,
+       "top_1_percent": 2.93,
+       "top_0_1_percent": 2.9,
+       "never_hired": 1.59
+      },
+      "sanders": {
+       "entry_worker": 0.215,
+       "median_worker": 0.561,
+       "no_assets": 0.942,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.35,
+       "never_hired": 0.215
+      },
+      "citizens_equity": {
+       "entry_worker": 0.215,
+       "median_worker": 0.631,
+       "no_assets": 0.942,
+       "displaced_professional": 0.695,
+       "retiree": 1.48,
+       "top_1_percent": 3.34,
+       "top_0_1_percent": 3.32,
+       "never_hired": 0.215
+      },
+      "wealth_fund": {
+       "entry_worker": 0.483,
+       "median_worker": 0.828,
+       "no_assets": 2.06,
+       "displaced_professional": 0.72,
+       "retiree": 1.89,
+       "top_1_percent": 3.24,
+       "top_0_1_percent": 3.21,
+       "never_hired": 0.47
+      },
+      "openai_gift": {
+       "entry_worker": 0.215,
+       "median_worker": 0.56,
+       "no_assets": 0.942,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.36,
+       "never_hired": 0.215
+      },
+      "tiers": {
+       "entry_worker": 0.43,
+       "median_worker": 0.755,
+       "no_assets": 1.88,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.36,
+       "never_hired": 0.431
+      },
+      "bridge": {
+       "entry_worker": 0.486,
+       "median_worker": 0.922,
+       "no_assets": 0.942,
+       "displaced_professional": 1.1,
+       "retiree": 1.34,
+       "top_1_percent": 3.44,
+       "top_0_1_percent": 3.43,
+       "never_hired": 0.215
+      },
+      "ubs": {
+       "entry_worker": 0.227,
+       "median_worker": 0.68,
+       "no_assets": 0.942,
+       "displaced_professional": 0.699,
+       "retiree": 1.59,
+       "top_1_percent": 3.3,
+       "top_0_1_percent": 3.27,
+       "never_hired": 0.215
+      },
+      "falc": {
+       "entry_worker": 0.563,
+       "median_worker": 0.874,
+       "no_assets": 2.41,
+       "displaced_professional": 0.726,
+       "retiree": 1.98,
+       "top_1_percent": 3.21,
+       "top_0_1_percent": 3.19,
+       "never_hired": 0.55
+      },
+      "nit": {
+       "entry_worker": 0.43,
+       "median_worker": 0.56,
+       "no_assets": 1.88,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.36,
+       "never_hired": 0.431
+      },
+      "job_guarantee": {
+       "entry_worker": 1.4,
+       "median_worker": 0.856,
+       "no_assets": 0.942,
+       "displaced_professional": 0.686,
+       "retiree": 1.34,
+       "top_1_percent": 3.38,
+       "top_0_1_percent": 3.36,
+       "never_hired": 0.215
+      },
+      "planG": {
+       "entry_worker": 2.95,
+       "median_worker": 2.21,
+       "no_assets": 12.9,
+       "displaced_professional": 0.82,
+       "retiree": 4.58,
+       "top_1_percent": 2.55,
+       "top_0_1_percent": 2.52,
+       "never_hired": 2.95
+      },
+      "land_tax": {
+       "entry_worker": 2.97,
+       "median_worker": 2.23,
+       "no_assets": 13.0,
+       "displaced_professional": 0.822,
+       "retiree": 4.6,
+       "top_1_percent": 2.55,
+       "top_0_1_percent": 2.52,
+       "never_hired": 2.97
+      }
+     },
+     "explosive": {
+      "none": {
+       "entry_worker": 47.9,
+       "median_worker": 30.1,
+       "no_assets": 0.376,
+       "displaced_professional": 64.9,
+       "retiree": 9.89,
+       "top_1_percent": 8.58,
+       "top_0_1_percent": 8.63,
+       "never_hired": 0.0861
+      },
+      "pick": {
+       "entry_worker": 128.0,
+       "median_worker": 47.4,
+       "no_assets": 395.0,
+       "displaced_professional": 60.7,
+       "retiree": 115.0,
+       "top_1_percent": 6.89,
+       "top_0_1_percent": 6.9,
+       "never_hired": 90.3
+      },
+      "safety_pick": {
+       "entry_worker": 69.7,
+       "median_worker": 29.3,
+       "no_assets": 269.0,
+       "displaced_professional": 23.0,
+       "retiree": 77.7,
+       "top_1_percent": 5.85,
+       "top_0_1_percent": 5.82,
+       "never_hired": 61.6
+      },
+      "planA": {
+       "entry_worker": 25.1,
+       "median_worker": 15.5,
+       "no_assets": 73.1,
+       "displaced_professional": 20.1,
+       "retiree": 25.1,
+       "top_1_percent": 7.37,
+       "top_0_1_percent": 7.38,
+       "never_hired": 16.7
+      },
+      "altman": {
+       "entry_worker": 82.8,
+       "median_worker": 37.2,
+       "no_assets": 180.0,
+       "displaced_professional": 61.6,
+       "retiree": 58.0,
+       "top_1_percent": 7.85,
+       "top_0_1_percent": 7.88,
+       "never_hired": 41.2
+      },
+      "sanders": {
+       "entry_worker": 40.8,
+       "median_worker": 25.1,
+       "no_assets": 42.1,
+       "displaced_professional": 47.8,
+       "retiree": 20.0,
+       "top_1_percent": 8.29,
+       "top_0_1_percent": 8.33,
+       "never_hired": 9.62
+      },
+      "citizens_equity": {
+       "entry_worker": 53.8,
+       "median_worker": 31.1,
+       "no_assets": 35.6,
+       "displaced_professional": 63.2,
+       "retiree": 19.3,
+       "top_1_percent": 8.44,
+       "top_0_1_percent": 8.49,
+       "never_hired": 8.13
+      },
+      "wealth_fund": {
+       "entry_worker": 82.6,
+       "median_worker": 38.1,
+       "no_assets": 152.0,
+       "displaced_professional": 67.4,
+       "retiree": 50.9,
+       "top_1_percent": 7.98,
+       "top_0_1_percent": 8.01,
+       "never_hired": 34.8
+      },
+      "openai_gift": {
+       "entry_worker": 49.0,
+       "median_worker": 30.3,
+       "no_assets": 4.62,
+       "displaced_professional": 65.0,
+       "retiree": 11.1,
+       "top_1_percent": 8.56,
+       "top_0_1_percent": 8.61,
+       "never_hired": 1.06
+      },
+      "tiers": {
+       "entry_worker": 52.7,
+       "median_worker": 31.2,
+       "no_assets": 21.1,
+       "displaced_professional": 65.2,
+       "retiree": 15.6,
+       "top_1_percent": 8.5,
+       "top_0_1_percent": 8.54,
+       "never_hired": 4.83
+      },
+      "bridge": {
+       "entry_worker": 47.9,
+       "median_worker": 30.1,
+       "no_assets": 0.376,
+       "displaced_professional": 64.9,
+       "retiree": 9.89,
+       "top_1_percent": 8.58,
+       "top_0_1_percent": 8.63,
+       "never_hired": 0.0861
+      },
+      "ubs": {
+       "entry_worker": 55.9,
+       "median_worker": 31.5,
+       "no_assets": 44.1,
+       "displaced_professional": 63.3,
+       "retiree": 21.6,
+       "top_1_percent": 8.36,
+       "top_0_1_percent": 8.4,
+       "never_hired": 10.1
+      },
+      "falc": {
+       "entry_worker": 68.0,
+       "median_worker": 33.9,
+       "no_assets": 110.0,
+       "displaced_professional": 61.5,
+       "retiree": 39.2,
+       "top_1_percent": 8.14,
+       "top_0_1_percent": 8.17,
+       "never_hired": 25.2
+      },
+      "nit": {
+       "entry_worker": 47.9,
+       "median_worker": 30.1,
+       "no_assets": 0.753,
+       "displaced_professional": 64.9,
+       "retiree": 9.89,
+       "top_1_percent": 8.58,
+       "top_0_1_percent": 8.63,
+       "never_hired": 0.172
+      },
+      "job_guarantee": {
+       "entry_worker": 47.9,
+       "median_worker": 30.1,
+       "no_assets": 0.376,
+       "displaced_professional": 64.9,
+       "retiree": 9.89,
+       "top_1_percent": 8.58,
+       "top_0_1_percent": 8.63,
+       "never_hired": 0.0861
+      },
+      "planG": {
+       "entry_worker": 61.2,
+       "median_worker": 26.6,
+       "no_assets": 231.0,
+       "displaced_professional": 22.7,
+       "retiree": 67.5,
+       "top_1_percent": 6.19,
+       "top_0_1_percent": 6.17,
+       "never_hired": 52.9
+      },
+      "land_tax": {
+       "entry_worker": 131.0,
+       "median_worker": 49.2,
+       "no_assets": 366.0,
+       "displaced_professional": 70.9,
+       "retiree": 108.0,
+       "top_1_percent": 7.14,
+       "top_0_1_percent": 7.16,
+       "never_hired": 83.6
+      }
+     }
+    },
+    "central": {
+     "little_happens": {
+      "none": {
+       "entry_worker": 0.998,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "pick": {
+       "entry_worker": 1.31,
+       "median_worker": 1.44,
+       "no_assets": 1.47,
+       "displaced_professional": 0.996,
+       "retiree": 1.33,
+       "top_1_percent": 1.04,
+       "top_0_1_percent": 1.05,
+       "never_hired": 0.336
+      },
+      "safety_pick": {
+       "entry_worker": 1.31,
+       "median_worker": 1.43,
+       "no_assets": 1.6,
+       "displaced_professional": 0.978,
+       "retiree": 1.37,
+       "top_1_percent": 1.01,
+       "top_0_1_percent": 1.03,
+       "never_hired": 0.366
+      },
+      "planA": {
+       "entry_worker": 0.995,
+       "median_worker": 1.29,
+       "no_assets": 0.991,
+       "displaced_professional": 1.0,
+       "retiree": 1.06,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.227
+      },
+      "altman": {
+       "entry_worker": 1.18,
+       "median_worker": 1.39,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.22,
+       "top_1_percent": 1.1,
+       "top_0_1_percent": 1.11,
+       "never_hired": 0.227
+      },
+      "sanders": {
+       "entry_worker": 0.993,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.04,
+       "top_1_percent": 1.18,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "citizens_equity": {
+       "entry_worker": 1.02,
+       "median_worker": 1.32,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.06,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.18,
+       "never_hired": 0.226
+      },
+      "wealth_fund": {
+       "entry_worker": 1.04,
+       "median_worker": 1.33,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.08,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.226
+      },
+      "openai_gift": {
+       "entry_worker": 0.999,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "tiers": {
+       "entry_worker": 0.998,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "bridge": {
+       "entry_worker": 0.998,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "ubs": {
+       "entry_worker": 1.07,
+       "median_worker": 1.34,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.12,
+       "top_1_percent": 1.14,
+       "top_0_1_percent": 1.14,
+       "never_hired": 0.226
+      },
+      "falc": {
+       "entry_worker": 1.17,
+       "median_worker": 1.4,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.25,
+       "top_1_percent": 1.08,
+       "top_0_1_percent": 1.09,
+       "never_hired": 0.227
+      },
+      "nit": {
+       "entry_worker": 0.998,
+       "median_worker": 1.31,
+       "no_assets": 1.98,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.453
+      },
+      "job_guarantee": {
+       "entry_worker": 1.47,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "planG": {
+       "entry_worker": 1.21,
+       "median_worker": 1.39,
+       "no_assets": 1.08,
+       "displaced_professional": 0.977,
+       "retiree": 1.2,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.13,
+       "never_hired": 0.246
+      },
+      "land_tax": {
+       "entry_worker": 1.22,
+       "median_worker": 1.41,
+       "no_assets": 0.991,
+       "displaced_professional": 1.0,
+       "retiree": 1.17,
+       "top_1_percent": 1.13,
+       "top_0_1_percent": 1.15,
+       "never_hired": 0.226
+      }
+     },
+     "fast": {
+      "none": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "pick": {
+       "entry_worker": 2.4,
+       "median_worker": 2.56,
+       "no_assets": 2.76,
+       "displaced_professional": 1.8,
+       "retiree": 1.73,
+       "top_1_percent": 1.45,
+       "top_0_1_percent": 1.47,
+       "never_hired": 0.631
+      },
+      "safety_pick": {
+       "entry_worker": 2.29,
+       "median_worker": 2.42,
+       "no_assets": 2.99,
+       "displaced_professional": 1.66,
+       "retiree": 1.78,
+       "top_1_percent": 1.41,
+       "top_0_1_percent": 1.43,
+       "never_hired": 0.684
+      },
+      "planA": {
+       "entry_worker": 1.69,
+       "median_worker": 2.13,
+       "no_assets": 0.969,
+       "displaced_professional": 1.69,
+       "retiree": 1.16,
+       "top_1_percent": 1.64,
+       "top_0_1_percent": 1.65,
+       "never_hired": 0.221
+      },
+      "altman": {
+       "entry_worker": 2.11,
+       "median_worker": 2.46,
+       "no_assets": 1.34,
+       "displaced_professional": 1.85,
+       "retiree": 1.44,
+       "top_1_percent": 1.56,
+       "top_0_1_percent": 1.57,
+       "never_hired": 0.307
+      },
+      "sanders": {
+       "entry_worker": 1.8,
+       "median_worker": 2.28,
+       "no_assets": 0.966,
+       "displaced_professional": 1.82,
+       "retiree": 1.13,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "citizens_equity": {
+       "entry_worker": 1.88,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.18,
+       "top_1_percent": 1.65,
+       "top_0_1_percent": 1.66,
+       "never_hired": 0.221
+      },
+      "wealth_fund": {
+       "entry_worker": 1.95,
+       "median_worker": 2.39,
+       "no_assets": 0.966,
+       "displaced_professional": 1.87,
+       "retiree": 1.26,
+       "top_1_percent": 1.62,
+       "top_0_1_percent": 1.63,
+       "never_hired": 0.221
+      },
+      "openai_gift": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "tiers": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "bridge": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "ubs": {
+       "entry_worker": 1.96,
+       "median_worker": 2.39,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.27,
+       "top_1_percent": 1.6,
+       "top_0_1_percent": 1.61,
+       "never_hired": 0.221
+      },
+      "falc": {
+       "entry_worker": 2.15,
+       "median_worker": 2.48,
+       "no_assets": 1.52,
+       "displaced_professional": 1.86,
+       "retiree": 1.52,
+       "top_1_percent": 1.53,
+       "top_0_1_percent": 1.53,
+       "never_hired": 0.347
+      },
+      "nit": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 1.93,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.441
+      },
+      "job_guarantee": {
+       "entry_worker": 1.83,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.12,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "planG": {
+       "entry_worker": 2.11,
+       "median_worker": 2.35,
+       "no_assets": 2.08,
+       "displaced_professional": 1.66,
+       "retiree": 1.5,
+       "top_1_percent": 1.53,
+       "top_0_1_percent": 1.55,
+       "never_hired": 0.475
+      },
+      "land_tax": {
+       "entry_worker": 2.27,
+       "median_worker": 2.53,
+       "no_assets": 1.94,
+       "displaced_professional": 1.83,
+       "retiree": 1.46,
+       "top_1_percent": 1.56,
+       "top_0_1_percent": 1.59,
+       "never_hired": 0.444
+      }
+     },
+     "very_fast": {
+      "none": {
+       "entry_worker": 0.215,
+       "median_worker": 0.708,
+       "no_assets": 0.942,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.3,
+       "never_hired": 0.215
+      },
+      "pick": {
+       "entry_worker": 2.72,
+       "median_worker": 2.13,
+       "no_assets": 11.1,
+       "displaced_professional": 0.955,
+       "retiree": 4.14,
+       "top_1_percent": 2.6,
+       "top_0_1_percent": 2.57,
+       "never_hired": 2.53
+      },
+      "safety_pick": {
+       "entry_worker": 2.76,
+       "median_worker": 2.16,
+       "no_assets": 11.3,
+       "displaced_professional": 0.957,
+       "retiree": 4.19,
+       "top_1_percent": 2.58,
+       "top_0_1_percent": 2.55,
+       "never_hired": 2.58
+      },
+      "planA": {
+       "entry_worker": 0.215,
+       "median_worker": 0.711,
+       "no_assets": 0.942,
+       "displaced_professional": 0.829,
+       "retiree": 1.34,
+       "top_1_percent": 3.31,
+       "top_0_1_percent": 3.29,
+       "never_hired": 0.215
+      },
+      "altman": {
+       "entry_worker": 1.74,
+       "median_worker": 1.58,
+       "no_assets": 6.78,
+       "displaced_professional": 0.909,
+       "retiree": 3.06,
+       "top_1_percent": 2.88,
+       "top_0_1_percent": 2.85,
+       "never_hired": 1.55
+      },
+      "sanders": {
+       "entry_worker": 0.215,
+       "median_worker": 0.709,
+       "no_assets": 0.942,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.29,
+       "never_hired": 0.215
+      },
+      "citizens_equity": {
+       "entry_worker": 0.314,
+       "median_worker": 0.776,
+       "no_assets": 0.942,
+       "displaced_professional": 0.838,
+       "retiree": 1.47,
+       "top_1_percent": 3.28,
+       "top_0_1_percent": 3.26,
+       "never_hired": 0.215
+      },
+      "wealth_fund": {
+       "entry_worker": 0.649,
+       "median_worker": 0.968,
+       "no_assets": 1.99,
+       "displaced_professional": 0.863,
+       "retiree": 1.87,
+       "top_1_percent": 3.18,
+       "top_0_1_percent": 3.16,
+       "never_hired": 0.456
+      },
+      "openai_gift": {
+       "entry_worker": 0.215,
+       "median_worker": 0.708,
+       "no_assets": 0.942,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.3,
+       "never_hired": 0.215
+      },
+      "tiers": {
+       "entry_worker": 0.43,
+       "median_worker": 0.743,
+       "no_assets": 1.88,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.3,
+       "never_hired": 0.431
+      },
+      "bridge": {
+       "entry_worker": 0.486,
+       "median_worker": 0.91,
+       "no_assets": 0.942,
+       "displaced_professional": 1.09,
+       "retiree": 1.33,
+       "top_1_percent": 3.36,
+       "top_0_1_percent": 3.34,
+       "never_hired": 0.215
+      },
+      "ubs": {
+       "entry_worker": 0.408,
+       "median_worker": 0.827,
+       "no_assets": 0.942,
+       "displaced_professional": 0.842,
+       "retiree": 1.58,
+       "top_1_percent": 3.23,
+       "top_0_1_percent": 3.21,
+       "never_hired": 0.215
+      },
+      "falc": {
+       "entry_worker": 0.743,
+       "median_worker": 1.02,
+       "no_assets": 2.41,
+       "displaced_professional": 0.87,
+       "retiree": 1.98,
+       "top_1_percent": 3.15,
+       "top_0_1_percent": 3.12,
+       "never_hired": 0.55
+      },
+      "nit": {
+       "entry_worker": 0.43,
+       "median_worker": 0.708,
+       "no_assets": 1.88,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.3,
+       "never_hired": 0.431
+      },
+      "job_guarantee": {
+       "entry_worker": 1.4,
+       "median_worker": 0.856,
+       "no_assets": 0.942,
+       "displaced_professional": 0.83,
+       "retiree": 1.33,
+       "top_1_percent": 3.32,
+       "top_0_1_percent": 3.3,
+       "never_hired": 0.215
+      },
+      "planG": {
+       "entry_worker": 3.06,
+       "median_worker": 2.32,
+       "no_assets": 12.6,
+       "displaced_professional": 0.957,
+       "retiree": 4.48,
+       "top_1_percent": 2.51,
+       "top_0_1_percent": 2.49,
+       "never_hired": 2.87
+      },
+      "land_tax": {
+       "entry_worker": 3.07,
+       "median_worker": 2.33,
+       "no_assets": 12.6,
+       "displaced_professional": 0.959,
+       "retiree": 4.5,
+       "top_1_percent": 2.51,
+       "top_0_1_percent": 2.49,
+       "never_hired": 2.89
+      }
+     },
+     "explosive": {
+      "none": {
+       "entry_worker": 56.0,
+       "median_worker": 33.7,
+       "no_assets": 0.376,
+       "displaced_professional": 71.3,
+       "retiree": 9.61,
+       "top_1_percent": 8.42,
+       "top_0_1_percent": 8.47,
+       "never_hired": 0.0861
+      },
+      "pick": {
+       "entry_worker": 132.0,
+       "median_worker": 50.0,
+       "no_assets": 384.0,
+       "displaced_professional": 66.4,
+       "retiree": 112.0,
+       "top_1_percent": 6.78,
+       "top_0_1_percent": 6.79,
+       "never_hired": 87.7
+      },
+      "safety_pick": {
+       "entry_worker": 71.9,
+       "median_worker": 31.1,
+       "no_assets": 262.0,
+       "displaced_professional": 26.1,
+       "retiree": 75.5,
+       "top_1_percent": 5.77,
+       "top_0_1_percent": 5.75,
+       "never_hired": 59.9
+      },
+      "planA": {
+       "entry_worker": 28.7,
+       "median_worker": 17.8,
+       "no_assets": 71.1,
+       "displaced_professional": 23.3,
+       "retiree": 24.4,
+       "top_1_percent": 7.24,
+       "top_0_1_percent": 7.26,
+       "never_hired": 16.2
+      },
+      "altman": {
+       "entry_worker": 89.3,
+       "median_worker": 40.4,
+       "no_assets": 175.0,
+       "displaced_professional": 67.6,
+       "retiree": 56.3,
+       "top_1_percent": 7.72,
+       "top_0_1_percent": 7.75,
+       "never_hired": 40.0
+      },
+      "sanders": {
+       "entry_worker": 47.5,
+       "median_worker": 28.4,
+       "no_assets": 40.9,
+       "displaced_professional": 53.4,
+       "retiree": 19.4,
+       "top_1_percent": 8.14,
+       "top_0_1_percent": 8.18,
+       "never_hired": 9.34
+      },
+      "citizens_equity": {
+       "entry_worker": 61.5,
+       "median_worker": 34.5,
+       "no_assets": 34.5,
+       "displaced_professional": 69.5,
+       "retiree": 18.8,
+       "top_1_percent": 8.29,
+       "top_0_1_percent": 8.34,
+       "never_hired": 7.89
+      },
+      "wealth_fund": {
+       "entry_worker": 89.6,
+       "median_worker": 41.4,
+       "no_assets": 148.0,
+       "displaced_professional": 73.7,
+       "retiree": 49.4,
+       "top_1_percent": 7.84,
+       "top_0_1_percent": 7.88,
+       "never_hired": 33.8
+      },
+      "openai_gift": {
+       "entry_worker": 57.0,
+       "median_worker": 33.9,
+       "no_assets": 4.49,
+       "displaced_professional": 71.4,
+       "retiree": 10.8,
+       "top_1_percent": 8.4,
+       "top_0_1_percent": 8.46,
+       "never_hired": 1.03
+      },
+      "tiers": {
+       "entry_worker": 60.6,
+       "median_worker": 34.7,
+       "no_assets": 20.5,
+       "displaced_professional": 71.6,
+       "retiree": 15.1,
+       "top_1_percent": 8.34,
+       "top_0_1_percent": 8.39,
+       "never_hired": 4.69
+      },
+      "bridge": {
+       "entry_worker": 56.0,
+       "median_worker": 33.7,
+       "no_assets": 0.376,
+       "displaced_professional": 71.3,
+       "retiree": 9.61,
+       "top_1_percent": 8.42,
+       "top_0_1_percent": 8.47,
+       "never_hired": 0.0861
+      },
+      "ubs": {
+       "entry_worker": 63.8,
+       "median_worker": 35.1,
+       "no_assets": 44.1,
+       "displaced_professional": 69.6,
+       "retiree": 21.3,
+       "top_1_percent": 8.2,
+       "top_0_1_percent": 8.24,
+       "never_hired": 10.1
+      },
+      "falc": {
+       "entry_worker": 75.7,
+       "median_worker": 37.4,
+       "no_assets": 110.0,
+       "displaced_professional": 67.6,
+       "retiree": 39.0,
+       "top_1_percent": 7.98,
+       "top_0_1_percent": 8.02,
+       "never_hired": 25.2
+      },
+      "nit": {
+       "entry_worker": 56.0,
+       "median_worker": 33.7,
+       "no_assets": 0.753,
+       "displaced_professional": 71.3,
+       "retiree": 9.61,
+       "top_1_percent": 8.42,
+       "top_0_1_percent": 8.47,
+       "never_hired": 0.172
+      },
+      "job_guarantee": {
+       "entry_worker": 56.0,
+       "median_worker": 33.7,
+       "no_assets": 0.376,
+       "displaced_professional": 71.3,
+       "retiree": 9.61,
+       "top_1_percent": 8.42,
+       "top_0_1_percent": 8.47,
+       "never_hired": 0.0861
+      },
+      "planG": {
+       "entry_worker": 63.7,
+       "median_worker": 28.6,
+       "no_assets": 225.0,
+       "displaced_professional": 25.8,
+       "retiree": 65.6,
+       "top_1_percent": 6.1,
+       "top_0_1_percent": 6.08,
+       "never_hired": 51.4
+      },
+      "land_tax": {
+       "entry_worker": 137.0,
+       "median_worker": 51.5,
+       "no_assets": 355.0,
+       "displaced_professional": 77.1,
+       "retiree": 105.0,
+       "top_1_percent": 7.03,
+       "top_0_1_percent": 7.05,
+       "never_hired": 81.2
+      }
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "none": {
+       "entry_worker": 0.995,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "pick": {
+       "entry_worker": 1.3,
+       "median_worker": 1.44,
+       "no_assets": 1.48,
+       "displaced_professional": 0.994,
+       "retiree": 1.34,
+       "top_1_percent": 1.04,
+       "top_0_1_percent": 1.05,
+       "never_hired": 0.337
+      },
+      "safety_pick": {
+       "entry_worker": 1.31,
+       "median_worker": 1.43,
+       "no_assets": 1.61,
+       "displaced_professional": 0.977,
+       "retiree": 1.37,
+       "top_1_percent": 1.02,
+       "top_0_1_percent": 1.03,
+       "never_hired": 0.368
+      },
+      "planA": {
+       "entry_worker": 0.993,
+       "median_worker": 1.29,
+       "no_assets": 0.991,
+       "displaced_professional": 1.0,
+       "retiree": 1.06,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.227
+      },
+      "altman": {
+       "entry_worker": 1.18,
+       "median_worker": 1.39,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.22,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.11,
+       "never_hired": 0.227
+      },
+      "sanders": {
+       "entry_worker": 0.99,
+       "median_worker": 1.29,
+       "no_assets": 0.991,
+       "displaced_professional": 1.01,
+       "retiree": 1.04,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "citizens_equity": {
+       "entry_worker": 1.02,
+       "median_worker": 1.32,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.06,
+       "top_1_percent": 1.18,
+       "top_0_1_percent": 1.18,
+       "never_hired": 0.226
+      },
+      "wealth_fund": {
+       "entry_worker": 1.04,
+       "median_worker": 1.33,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.08,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.226
+      },
+      "openai_gift": {
+       "entry_worker": 0.996,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "tiers": {
+       "entry_worker": 0.995,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "bridge": {
+       "entry_worker": 0.995,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "ubs": {
+       "entry_worker": 1.06,
+       "median_worker": 1.34,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.12,
+       "top_1_percent": 1.14,
+       "top_0_1_percent": 1.14,
+       "never_hired": 0.226
+      },
+      "falc": {
+       "entry_worker": 1.17,
+       "median_worker": 1.39,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.25,
+       "top_1_percent": 1.09,
+       "top_0_1_percent": 1.09,
+       "never_hired": 0.227
+      },
+      "nit": {
+       "entry_worker": 0.995,
+       "median_worker": 1.31,
+       "no_assets": 1.98,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.453
+      },
+      "job_guarantee": {
+       "entry_worker": 1.47,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.2,
+       "never_hired": 0.226
+      },
+      "planG": {
+       "entry_worker": 1.21,
+       "median_worker": 1.38,
+       "no_assets": 1.08,
+       "displaced_professional": 0.975,
+       "retiree": 1.2,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.13,
+       "never_hired": 0.247
+      },
+      "land_tax": {
+       "entry_worker": 1.22,
+       "median_worker": 1.4,
+       "no_assets": 0.991,
+       "displaced_professional": 1.0,
+       "retiree": 1.17,
+       "top_1_percent": 1.13,
+       "top_0_1_percent": 1.15,
+       "never_hired": 0.226
+      }
+     },
+     "fast": {
+      "none": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "pick": {
+       "entry_worker": 2.39,
+       "median_worker": 2.56,
+       "no_assets": 2.79,
+       "displaced_professional": 1.79,
+       "retiree": 1.74,
+       "top_1_percent": 1.46,
+       "top_0_1_percent": 1.47,
+       "never_hired": 0.638
+      },
+      "safety_pick": {
+       "entry_worker": 2.28,
+       "median_worker": 2.41,
+       "no_assets": 3.02,
+       "displaced_professional": 1.65,
+       "retiree": 1.79,
+       "top_1_percent": 1.42,
+       "top_0_1_percent": 1.43,
+       "never_hired": 0.691
+      },
+      "planA": {
+       "entry_worker": 1.67,
+       "median_worker": 2.12,
+       "no_assets": 0.969,
+       "displaced_professional": 1.68,
+       "retiree": 1.17,
+       "top_1_percent": 1.65,
+       "top_0_1_percent": 1.66,
+       "never_hired": 0.221
+      },
+      "altman": {
+       "entry_worker": 2.1,
+       "median_worker": 2.45,
+       "no_assets": 1.36,
+       "displaced_professional": 1.84,
+       "retiree": 1.45,
+       "top_1_percent": 1.57,
+       "top_0_1_percent": 1.58,
+       "never_hired": 0.31
+      },
+      "sanders": {
+       "entry_worker": 1.78,
+       "median_worker": 2.27,
+       "no_assets": 0.966,
+       "displaced_professional": 1.81,
+       "retiree": 1.13,
+       "top_1_percent": 1.67,
+       "top_0_1_percent": 1.68,
+       "never_hired": 0.221
+      },
+      "citizens_equity": {
+       "entry_worker": 1.86,
+       "median_worker": 2.33,
+       "no_assets": 0.966,
+       "displaced_professional": 1.84,
+       "retiree": 1.18,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "wealth_fund": {
+       "entry_worker": 1.94,
+       "median_worker": 2.38,
+       "no_assets": 0.966,
+       "displaced_professional": 1.86,
+       "retiree": 1.26,
+       "top_1_percent": 1.63,
+       "top_0_1_percent": 1.64,
+       "never_hired": 0.221
+      },
+      "openai_gift": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "tiers": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "bridge": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "ubs": {
+       "entry_worker": 1.94,
+       "median_worker": 2.37,
+       "no_assets": 0.966,
+       "displaced_professional": 1.84,
+       "retiree": 1.27,
+       "top_1_percent": 1.61,
+       "top_0_1_percent": 1.62,
+       "never_hired": 0.221
+      },
+      "falc": {
+       "entry_worker": 2.13,
+       "median_worker": 2.47,
+       "no_assets": 1.52,
+       "displaced_professional": 1.85,
+       "retiree": 1.52,
+       "top_1_percent": 1.54,
+       "top_0_1_percent": 1.54,
+       "never_hired": 0.347
+      },
+      "nit": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 1.93,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.441
+      },
+      "job_guarantee": {
+       "entry_worker": 1.82,
+       "median_worker": 2.31,
+       "no_assets": 0.966,
+       "displaced_professional": 1.85,
+       "retiree": 1.12,
+       "top_1_percent": 1.68,
+       "top_0_1_percent": 1.69,
+       "never_hired": 0.221
+      },
+      "planG": {
+       "entry_worker": 2.1,
+       "median_worker": 2.34,
+       "no_assets": 2.1,
+       "displaced_professional": 1.65,
+       "retiree": 1.51,
+       "top_1_percent": 1.54,
+       "top_0_1_percent": 1.56,
+       "never_hired": 0.481
+      },
+      "land_tax": {
+       "entry_worker": 2.26,
+       "median_worker": 2.52,
+       "no_assets": 1.96,
+       "displaced_professional": 1.82,
+       "retiree": 1.47,
+       "top_1_percent": 1.57,
+       "top_0_1_percent": 1.6,
+       "never_hired": 0.449
+      }
+     },
+     "very_fast": {
+      "none": {
+       "entry_worker": 0.215,
+       "median_worker": 0.608,
+       "no_assets": 0.942,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.33,
+       "never_hired": 0.215
+      },
+      "pick": {
+       "entry_worker": 2.66,
+       "median_worker": 2.05,
+       "no_assets": 11.2,
+       "displaced_professional": 0.886,
+       "retiree": 4.19,
+       "top_1_percent": 2.62,
+       "top_0_1_percent": 2.59,
+       "never_hired": 2.57
+      },
+      "safety_pick": {
+       "entry_worker": 2.71,
+       "median_worker": 2.08,
+       "no_assets": 11.4,
+       "displaced_professional": 0.887,
+       "retiree": 4.24,
+       "top_1_percent": 2.6,
+       "top_0_1_percent": 2.57,
+       "never_hired": 2.61
+      },
+      "planA": {
+       "entry_worker": 0.215,
+       "median_worker": 0.612,
+       "no_assets": 0.942,
+       "displaced_professional": 0.757,
+       "retiree": 1.34,
+       "top_1_percent": 3.34,
+       "top_0_1_percent": 3.32,
+       "never_hired": 0.215
+      },
+      "altman": {
+       "entry_worker": 1.67,
+       "median_worker": 1.49,
+       "no_assets": 6.87,
+       "displaced_professional": 0.839,
+       "retiree": 3.09,
+       "top_1_percent": 2.9,
+       "top_0_1_percent": 2.88,
+       "never_hired": 1.57
+      },
+      "sanders": {
+       "entry_worker": 0.215,
+       "median_worker": 0.609,
+       "no_assets": 0.942,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.32,
+       "never_hired": 0.215
+      },
+      "citizens_equity": {
+       "entry_worker": 0.226,
+       "median_worker": 0.677,
+       "no_assets": 0.942,
+       "displaced_professional": 0.767,
+       "retiree": 1.48,
+       "top_1_percent": 3.31,
+       "top_0_1_percent": 3.29,
+       "never_hired": 0.215
+      },
+      "wealth_fund": {
+       "entry_worker": 0.566,
+       "median_worker": 0.872,
+       "no_assets": 2.03,
+       "displaced_professional": 0.791,
+       "retiree": 1.88,
+       "top_1_percent": 3.21,
+       "top_0_1_percent": 3.18,
+       "never_hired": 0.463
+      },
+      "openai_gift": {
+       "entry_worker": 0.215,
+       "median_worker": 0.608,
+       "no_assets": 0.942,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.33,
+       "never_hired": 0.215
+      },
+      "tiers": {
+       "entry_worker": 0.43,
+       "median_worker": 0.749,
+       "no_assets": 1.88,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.33,
+       "never_hired": 0.431
+      },
+      "bridge": {
+       "entry_worker": 0.486,
+       "median_worker": 0.916,
+       "no_assets": 0.942,
+       "displaced_professional": 1.09,
+       "retiree": 1.33,
+       "top_1_percent": 3.4,
+       "top_0_1_percent": 3.38,
+       "never_hired": 0.215
+      },
+      "ubs": {
+       "entry_worker": 0.318,
+       "median_worker": 0.727,
+       "no_assets": 0.942,
+       "displaced_professional": 0.77,
+       "retiree": 1.58,
+       "top_1_percent": 3.26,
+       "top_0_1_percent": 3.24,
+       "never_hired": 0.215
+      },
+      "falc": {
+       "entry_worker": 0.653,
+       "median_worker": 0.922,
+       "no_assets": 2.41,
+       "displaced_professional": 0.798,
+       "retiree": 1.98,
+       "top_1_percent": 3.18,
+       "top_0_1_percent": 3.15,
+       "never_hired": 0.55
+      },
+      "nit": {
+       "entry_worker": 0.43,
+       "median_worker": 0.608,
+       "no_assets": 1.88,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.33,
+       "never_hired": 0.431
+      },
+      "job_guarantee": {
+       "entry_worker": 1.4,
+       "median_worker": 0.856,
+       "no_assets": 0.942,
+       "displaced_professional": 0.758,
+       "retiree": 1.33,
+       "top_1_percent": 3.35,
+       "top_0_1_percent": 3.33,
+       "never_hired": 0.215
+      },
+      "planG": {
+       "entry_worker": 3.0,
+       "median_worker": 2.24,
+       "no_assets": 12.7,
+       "displaced_professional": 0.888,
+       "retiree": 4.53,
+       "top_1_percent": 2.53,
+       "top_0_1_percent": 2.5,
+       "never_hired": 2.91
+      },
+      "land_tax": {
+       "entry_worker": 3.02,
+       "median_worker": 2.25,
+       "no_assets": 12.8,
+       "displaced_professional": 0.891,
+       "retiree": 4.55,
+       "top_1_percent": 2.53,
+       "top_0_1_percent": 2.51,
+       "never_hired": 2.93
+      }
+     },
+     "explosive": {
+      "none": {
+       "entry_worker": 51.9,
+       "median_worker": 31.9,
+       "no_assets": 0.376,
+       "displaced_professional": 68.1,
+       "retiree": 9.75,
+       "top_1_percent": 8.5,
+       "top_0_1_percent": 8.55,
+       "never_hired": 0.0861
+      },
+      "pick": {
+       "entry_worker": 130.0,
+       "median_worker": 48.8,
+       "no_assets": 389.0,
+       "displaced_professional": 63.6,
+       "retiree": 114.0,
+       "top_1_percent": 6.84,
+       "top_0_1_percent": 6.85,
+       "never_hired": 89.0
+      },
+      "safety_pick": {
+       "entry_worker": 70.8,
+       "median_worker": 30.2,
+       "no_assets": 266.0,
+       "displaced_professional": 24.6,
+       "retiree": 76.6,
+       "top_1_percent": 5.81,
+       "top_0_1_percent": 5.79,
+       "never_hired": 60.7
+      },
+      "planA": {
+       "entry_worker": 26.9,
+       "median_worker": 16.7,
+       "no_assets": 72.1,
+       "displaced_professional": 21.7,
+       "retiree": 24.8,
+       "top_1_percent": 7.31,
+       "top_0_1_percent": 7.32,
+       "never_hired": 16.5
+      },
+      "altman": {
+       "entry_worker": 86.1,
+       "median_worker": 38.8,
+       "no_assets": 178.0,
+       "displaced_professional": 64.6,
+       "retiree": 57.1,
+       "top_1_percent": 7.78,
+       "top_0_1_percent": 7.82,
+       "never_hired": 40.6
+      },
+      "sanders": {
+       "entry_worker": 44.1,
+       "median_worker": 26.8,
+       "no_assets": 41.5,
+       "displaced_professional": 50.6,
+       "retiree": 19.7,
+       "top_1_percent": 8.22,
+       "top_0_1_percent": 8.25,
+       "never_hired": 9.48
+      },
+      "citizens_equity": {
+       "entry_worker": 57.6,
+       "median_worker": 32.8,
+       "no_assets": 35.0,
+       "displaced_professional": 66.3,
+       "retiree": 19.1,
+       "top_1_percent": 8.37,
+       "top_0_1_percent": 8.41,
+       "never_hired": 8.01
+      },
+      "wealth_fund": {
+       "entry_worker": 86.1,
+       "median_worker": 39.7,
+       "no_assets": 150.0,
+       "displaced_professional": 70.6,
+       "retiree": 50.1,
+       "top_1_percent": 7.91,
+       "top_0_1_percent": 7.95,
+       "never_hired": 34.3
+      },
+      "openai_gift": {
+       "entry_worker": 53.0,
+       "median_worker": 32.1,
+       "no_assets": 4.56,
+       "displaced_professional": 68.2,
+       "retiree": 11.0,
+       "top_1_percent": 8.48,
+       "top_0_1_percent": 8.53,
+       "never_hired": 1.04
+      },
+      "tiers": {
+       "entry_worker": 56.7,
+       "median_worker": 33.0,
+       "no_assets": 20.8,
+       "displaced_professional": 68.4,
+       "retiree": 15.4,
+       "top_1_percent": 8.42,
+       "top_0_1_percent": 8.47,
+       "never_hired": 4.76
+      },
+      "bridge": {
+       "entry_worker": 51.9,
+       "median_worker": 31.9,
+       "no_assets": 0.376,
+       "displaced_professional": 68.1,
+       "retiree": 9.75,
+       "top_1_percent": 8.5,
+       "top_0_1_percent": 8.55,
+       "never_hired": 0.0861
+      },
+      "ubs": {
+       "entry_worker": 59.8,
+       "median_worker": 33.3,
+       "no_assets": 44.1,
+       "displaced_professional": 66.5,
+       "retiree": 21.4,
+       "top_1_percent": 8.28,
+       "top_0_1_percent": 8.32,
+       "never_hired": 10.1
+      },
+      "falc": {
+       "entry_worker": 71.9,
+       "median_worker": 35.6,
+       "no_assets": 110.0,
+       "displaced_professional": 64.5,
+       "retiree": 39.1,
+       "top_1_percent": 8.06,
+       "top_0_1_percent": 8.09,
+       "never_hired": 25.2
+      },
+      "nit": {
+       "entry_worker": 51.9,
+       "median_worker": 31.9,
+       "no_assets": 0.753,
+       "displaced_professional": 68.1,
+       "retiree": 9.75,
+       "top_1_percent": 8.5,
+       "top_0_1_percent": 8.55,
+       "never_hired": 0.172
+      },
+      "job_guarantee": {
+       "entry_worker": 51.9,
+       "median_worker": 31.9,
+       "no_assets": 0.376,
+       "displaced_professional": 68.1,
+       "retiree": 9.75,
+       "top_1_percent": 8.5,
+       "top_0_1_percent": 8.55,
+       "never_hired": 0.0861
+      },
+      "planG": {
+       "entry_worker": 62.4,
+       "median_worker": 27.6,
+       "no_assets": 228.0,
+       "displaced_professional": 24.3,
+       "retiree": 66.5,
+       "top_1_percent": 6.14,
+       "top_0_1_percent": 6.13,
+       "never_hired": 52.1
+      },
+      "land_tax": {
+       "entry_worker": 134.0,
+       "median_worker": 50.6,
+       "no_assets": 361.0,
+       "displaced_professional": 74.0,
+       "retiree": 107.0,
+       "top_1_percent": 7.09,
+       "top_0_1_percent": 7.1,
+       "never_hired": 82.4
+      }
+     }
+    },
+    "high": {
+     "little_happens": {
+      "none": {
+       "entry_worker": 1.0,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "pick": {
+       "entry_worker": 1.31,
+       "median_worker": 1.44,
+       "no_assets": 1.47,
+       "displaced_professional": 0.998,
+       "retiree": 1.33,
+       "top_1_percent": 1.04,
+       "top_0_1_percent": 1.05,
+       "never_hired": 0.335
+      },
+      "safety_pick": {
+       "entry_worker": 1.32,
+       "median_worker": 1.43,
+       "no_assets": 1.6,
+       "displaced_professional": 0.98,
+       "retiree": 1.37,
+       "top_1_percent": 1.01,
+       "top_0_1_percent": 1.02,
+       "never_hired": 0.365
+      },
+      "planA": {
+       "entry_worker": 0.998,
+       "median_worker": 1.29,
+       "no_assets": 0.991,
+       "displaced_professional": 1.01,
+       "retiree": 1.06,
+       "top_1_percent": 1.16,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.227
+      },
+      "altman": {
+       "entry_worker": 1.18,
+       "median_worker": 1.4,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.22,
+       "top_1_percent": 1.1,
+       "top_0_1_percent": 1.11,
+       "never_hired": 0.227
+      },
+      "sanders": {
+       "entry_worker": 0.996,
+       "median_worker": 1.3,
+       "no_assets": 0.991,
+       "displaced_professional": 1.02,
+       "retiree": 1.04,
+       "top_1_percent": 1.18,
+       "top_0_1_percent": 1.18,
+       "never_hired": 0.226
+      },
+      "citizens_equity": {
+       "entry_worker": 1.03,
+       "median_worker": 1.33,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.06,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.226
+      },
+      "wealth_fund": {
+       "entry_worker": 1.04,
+       "median_worker": 1.34,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.08,
+       "top_1_percent": 1.17,
+       "top_0_1_percent": 1.17,
+       "never_hired": 0.226
+      },
+      "openai_gift": {
+       "entry_worker": 1.0,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "tiers": {
+       "entry_worker": 1.0,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "bridge": {
+       "entry_worker": 1.0,
+       "median_worker": 1.32,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "ubs": {
+       "entry_worker": 1.07,
+       "median_worker": 1.34,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.12,
+       "top_1_percent": 1.14,
+       "top_0_1_percent": 1.14,
+       "never_hired": 0.226
+      },
+      "falc": {
+       "entry_worker": 1.18,
+       "median_worker": 1.4,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.25,
+       "top_1_percent": 1.08,
+       "top_0_1_percent": 1.08,
+       "never_hired": 0.227
+      },
+      "nit": {
+       "entry_worker": 1.0,
+       "median_worker": 1.31,
+       "no_assets": 1.98,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.453
+      },
+      "job_guarantee": {
+       "entry_worker": 1.47,
+       "median_worker": 1.31,
+       "no_assets": 0.991,
+       "displaced_professional": 1.03,
+       "retiree": 1.03,
+       "top_1_percent": 1.19,
+       "top_0_1_percent": 1.19,
+       "never_hired": 0.226
+      },
+      "planG": {
+       "entry_worker": 1.22,
+       "median_worker": 1.39,
+       "no_assets": 1.07,
+       "displaced_professional": 0.98,
+       "retiree": 1.2,
+       "top_1_percent": 1.11,
+       "top_0_1_percent": 1.12,
+       "never_hired": 0.246
+      },
+      "land_tax": {
+       "entry_worker": 1.22,
+       "median_worker": 1.41,
+       "no_assets": 0.991,
+       "displaced_professional": 1.0,
+       "retiree": 1.17,
+       "top_1_percent": 1.13,
+       "top_0_1_percent": 1.15,
+       "never_hired": 0.226
+      }
+     },
+     "fast": {
+      "none": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "pick": {
+       "entry_worker": 2.41,
+       "median_worker": 2.58,
+       "no_assets": 2.73,
+       "displaced_professional": 1.82,
+       "retiree": 1.72,
+       "top_1_percent": 1.44,
+       "top_0_1_percent": 1.46,
+       "never_hired": 0.623
+      },
+      "safety_pick": {
+       "entry_worker": 2.3,
+       "median_worker": 2.43,
+       "no_assets": 2.96,
+       "displaced_professional": 1.67,
+       "retiree": 1.78,
+       "top_1_percent": 1.4,
+       "top_0_1_percent": 1.42,
+       "never_hired": 0.676
+      },
+      "planA": {
+       "entry_worker": 1.7,
+       "median_worker": 2.15,
+       "no_assets": 0.969,
+       "displaced_professional": 1.7,
+       "retiree": 1.16,
+       "top_1_percent": 1.63,
+       "top_0_1_percent": 1.64,
+       "never_hired": 0.221
+      },
+      "altman": {
+       "entry_worker": 2.13,
+       "median_worker": 2.47,
+       "no_assets": 1.32,
+       "displaced_professional": 1.86,
+       "retiree": 1.44,
+       "top_1_percent": 1.55,
+       "top_0_1_percent": 1.56,
+       "never_hired": 0.303
+      },
+      "sanders": {
+       "entry_worker": 1.82,
+       "median_worker": 2.3,
+       "no_assets": 0.966,
+       "displaced_professional": 1.84,
+       "retiree": 1.13,
+       "top_1_percent": 1.65,
+       "top_0_1_percent": 1.66,
+       "never_hired": 0.221
+      },
+      "citizens_equity": {
+       "entry_worker": 1.9,
+       "median_worker": 2.36,
+       "no_assets": 0.966,
+       "displaced_professional": 1.87,
+       "retiree": 1.18,
+       "top_1_percent": 1.64,
+       "top_0_1_percent": 1.65,
+       "never_hired": 0.221
+      },
+      "wealth_fund": {
+       "entry_worker": 1.97,
+       "median_worker": 2.41,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.25,
+       "top_1_percent": 1.62,
+       "top_0_1_percent": 1.63,
+       "never_hired": 0.221
+      },
+      "openai_gift": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "tiers": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "bridge": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "ubs": {
+       "entry_worker": 1.97,
+       "median_worker": 2.4,
+       "no_assets": 0.966,
+       "displaced_professional": 1.87,
+       "retiree": 1.27,
+       "top_1_percent": 1.59,
+       "top_0_1_percent": 1.6,
+       "never_hired": 0.221
+      },
+      "falc": {
+       "entry_worker": 2.17,
+       "median_worker": 2.49,
+       "no_assets": 1.52,
+       "displaced_professional": 1.87,
+       "retiree": 1.52,
+       "top_1_percent": 1.52,
+       "top_0_1_percent": 1.52,
+       "never_hired": 0.347
+      },
+      "nit": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 1.93,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.441
+      },
+      "job_guarantee": {
+       "entry_worker": 1.85,
+       "median_worker": 2.35,
+       "no_assets": 0.966,
+       "displaced_professional": 1.88,
+       "retiree": 1.12,
+       "top_1_percent": 1.66,
+       "top_0_1_percent": 1.67,
+       "never_hired": 0.221
+      },
+      "planG": {
+       "entry_worker": 2.13,
+       "median_worker": 2.36,
+       "no_assets": 2.06,
+       "displaced_professional": 1.68,
+       "retiree": 1.49,
+       "top_1_percent": 1.52,
+       "top_0_1_percent": 1.55,
+       "never_hired": 0.47
+      },
+      "land_tax": {
+       "entry_worker": 2.29,
+       "median_worker": 2.54,
+       "no_assets": 1.92,
+       "displaced_professional": 1.85,
+       "retiree": 1.46,
+       "top_1_percent": 1.55,
+       "top_0_1_percent": 1.58,
+       "never_hired": 0.438
+      }
+     },
+     "very_fast": {
+      "none": {
+       "entry_worker": 0.317,
+       "median_worker": 0.843,
+       "no_assets": 0.942,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.215
+      },
+      "pick": {
+       "entry_worker": 2.79,
+       "median_worker": 2.24,
+       "no_assets": 10.9,
+       "displaced_professional": 1.05,
+       "retiree": 4.08,
+       "top_1_percent": 2.57,
+       "top_0_1_percent": 2.55,
+       "never_hired": 2.49
+      },
+      "safety_pick": {
+       "entry_worker": 2.84,
+       "median_worker": 2.26,
+       "no_assets": 11.1,
+       "displaced_professional": 1.05,
+       "retiree": 4.13,
+       "top_1_percent": 2.55,
+       "top_0_1_percent": 2.53,
+       "never_hired": 2.53
+      },
+      "planA": {
+       "entry_worker": 0.324,
+       "median_worker": 0.846,
+       "no_assets": 0.942,
+       "displaced_professional": 0.926,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.215
+      },
+      "altman": {
+       "entry_worker": 1.83,
+       "median_worker": 1.7,
+       "no_assets": 6.65,
+       "displaced_professional": 1.0,
+       "retiree": 3.02,
+       "top_1_percent": 2.84,
+       "top_0_1_percent": 2.82,
+       "never_hired": 1.52
+      },
+      "sanders": {
+       "entry_worker": 0.319,
+       "median_worker": 0.844,
+       "no_assets": 0.942,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.215
+      },
+      "citizens_equity": {
+       "entry_worker": 0.435,
+       "median_worker": 0.91,
+       "no_assets": 0.942,
+       "displaced_professional": 0.936,
+       "retiree": 1.46,
+       "top_1_percent": 3.24,
+       "top_0_1_percent": 3.22,
+       "never_hired": 0.215
+      },
+      "wealth_fund": {
+       "entry_worker": 0.762,
+       "median_worker": 1.1,
+       "no_assets": 1.95,
+       "displaced_professional": 0.96,
+       "retiree": 1.85,
+       "top_1_percent": 3.14,
+       "top_0_1_percent": 3.12,
+       "never_hired": 0.446
+      },
+      "openai_gift": {
+       "entry_worker": 0.317,
+       "median_worker": 0.843,
+       "no_assets": 0.942,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.215
+      },
+      "tiers": {
+       "entry_worker": 0.43,
+       "median_worker": 0.844,
+       "no_assets": 1.88,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.431
+      },
+      "bridge": {
+       "entry_worker": 0.485,
+       "median_worker": 0.901,
+       "no_assets": 0.942,
+       "displaced_professional": 1.08,
+       "retiree": 1.33,
+       "top_1_percent": 3.3,
+       "top_0_1_percent": 3.28,
+       "never_hired": 0.215
+      },
+      "ubs": {
+       "entry_worker": 0.53,
+       "median_worker": 0.963,
+       "no_assets": 0.942,
+       "displaced_professional": 0.94,
+       "retiree": 1.58,
+       "top_1_percent": 3.19,
+       "top_0_1_percent": 3.17,
+       "never_hired": 0.215
+      },
+      "falc": {
+       "entry_worker": 0.866,
+       "median_worker": 1.16,
+       "no_assets": 2.41,
+       "displaced_professional": 0.968,
+       "retiree": 1.97,
+       "top_1_percent": 3.11,
+       "top_0_1_percent": 3.08,
+       "never_hired": 0.55
+      },
+      "nit": {
+       "entry_worker": 0.43,
+       "median_worker": 0.843,
+       "no_assets": 1.88,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.431
+      },
+      "job_guarantee": {
+       "entry_worker": 1.4,
+       "median_worker": 0.856,
+       "no_assets": 0.942,
+       "displaced_professional": 0.927,
+       "retiree": 1.33,
+       "top_1_percent": 3.27,
+       "top_0_1_percent": 3.25,
+       "never_hired": 0.215
+      },
+      "planG": {
+       "entry_worker": 3.12,
+       "median_worker": 2.42,
+       "no_assets": 12.3,
+       "displaced_professional": 1.05,
+       "retiree": 4.41,
+       "top_1_percent": 2.48,
+       "top_0_1_percent": 2.46,
+       "never_hired": 2.82
+      },
+      "land_tax": {
+       "entry_worker": 3.14,
+       "median_worker": 2.43,
+       "no_assets": 12.4,
+       "displaced_professional": 1.05,
+       "retiree": 4.43,
+       "top_1_percent": 2.48,
+       "top_0_1_percent": 2.46,
+       "never_hired": 2.83
+      }
+     },
+     "explosive": {
+      "none": {
+       "entry_worker": 91.9,
+       "median_worker": 44.6,
+       "no_assets": 0.376,
+       "displaced_professional": 99.9,
+       "retiree": 8.39,
+       "top_1_percent": 7.71,
+       "top_0_1_percent": 7.78,
+       "never_hired": 0.0861
+      },
+      "pick": {
+       "entry_worker": 153.0,
+       "median_worker": 56.9,
+       "no_assets": 334.0,
+       "displaced_professional": 91.1,
+       "retiree": 97.5,
+       "top_1_percent": 6.3,
+       "top_0_1_percent": 6.34,
+       "never_hired": 76.3
+      },
+      "safety_pick": {
+       "entry_worker": 80.1,
+       "median_worker": 36.7,
+       "no_assets": 235.0,
+       "displaced_professional": 37.1,
+       "retiree": 67.7,
+       "top_1_percent": 5.46,
+       "top_0_1_percent": 5.46,
+       "never_hired": 53.6
+      },
+      "planA": {
+       "entry_worker": 41.8,
+       "median_worker": 25.8,
+       "no_assets": 63.6,
+       "displaced_professional": 35.0,
+       "retiree": 21.9,
+       "top_1_percent": 6.78,
+       "top_0_1_percent": 6.81,
+       "never_hired": 14.5
+      },
+      "altman": {
+       "entry_worker": 118.0,
+       "median_worker": 49.6,
+       "no_assets": 152.0,
+       "displaced_professional": 94.2,
+       "retiree": 49.0,
+       "top_1_percent": 7.11,
+       "top_0_1_percent": 7.17,
+       "never_hired": 34.7
+      },
+      "sanders": {
+       "entry_worker": 76.1,
+       "median_worker": 39.3,
+       "no_assets": 35.7,
+       "displaced_professional": 77.0,
+       "retiree": 17.0,
+       "top_1_percent": 7.5,
+       "top_0_1_percent": 7.56,
+       "never_hired": 8.16
+      },
+      "citizens_equity": {
+       "entry_worker": 95.6,
+       "median_worker": 45.2,
+       "no_assets": 29.9,
+       "displaced_professional": 97.5,
+       "retiree": 16.3,
+       "top_1_percent": 7.6,
+       "top_0_1_percent": 7.67,
+       "never_hired": 6.84
+      },
+      "wealth_fund": {
+       "entry_worker": 121.0,
+       "median_worker": 50.7,
+       "no_assets": 128.0,
+       "displaced_professional": 102.0,
+       "retiree": 42.7,
+       "top_1_percent": 7.21,
+       "top_0_1_percent": 7.27,
+       "never_hired": 29.2
+      },
+      "openai_gift": {
+       "entry_worker": 92.8,
+       "median_worker": 44.8,
+       "no_assets": 3.89,
+       "displaced_professional": 100.0,
+       "retiree": 9.43,
+       "top_1_percent": 7.69,
+       "top_0_1_percent": 7.77,
+       "never_hired": 0.888
+      },
+      "tiers": {
+       "entry_worker": 96.0,
+       "median_worker": 45.5,
+       "no_assets": 17.8,
+       "displaced_professional": 100.0,
+       "retiree": 13.2,
+       "top_1_percent": 7.64,
+       "top_0_1_percent": 7.71,
+       "never_hired": 4.06
+      },
+      "bridge": {
+       "entry_worker": 91.9,
+       "median_worker": 44.7,
+       "no_assets": 0.376,
+       "displaced_professional": 99.9,
+       "retiree": 8.39,
+       "top_1_percent": 7.71,
+       "top_0_1_percent": 7.78,
+       "never_hired": 0.0861
+      },
+      "ubs": {
+       "entry_worker": 99.0,
+       "median_worker": 45.8,
+       "no_assets": 44.1,
+       "displaced_professional": 97.7,
+       "retiree": 20.1,
+       "top_1_percent": 7.49,
+       "top_0_1_percent": 7.56,
+       "never_hired": 10.1
+      },
+      "falc": {
+       "entry_worker": 110.0,
+       "median_worker": 48.0,
+       "no_assets": 110.0,
+       "displaced_professional": 94.8,
+       "retiree": 37.8,
+       "top_1_percent": 7.27,
+       "top_0_1_percent": 7.34,
+       "never_hired": 25.2
+      },
+      "nit": {
+       "entry_worker": 91.9,
+       "median_worker": 44.6,
+       "no_assets": 0.753,
+       "displaced_professional": 99.9,
+       "retiree": 8.39,
+       "top_1_percent": 7.71,
+       "top_0_1_percent": 7.78,
+       "never_hired": 0.172
+      },
+      "job_guarantee": {
+       "entry_worker": 91.9,
+       "median_worker": 44.6,
+       "no_assets": 0.376,
+       "displaced_professional": 99.9,
+       "retiree": 8.39,
+       "top_1_percent": 7.71,
+       "top_0_1_percent": 7.78,
+       "never_hired": 0.0861
+      },
+      "planG": {
+       "entry_worker": 73.1,
+       "median_worker": 34.8,
+       "no_assets": 201.0,
+       "displaced_professional": 37.2,
+       "retiree": 58.8,
+       "top_1_percent": 5.75,
+       "top_0_1_percent": 5.76,
+       "never_hired": 46.0
+      },
+      "land_tax": {
+       "entry_worker": 162.0,
+       "median_worker": 59.0,
+       "no_assets": 307.0,
+       "displaced_professional": 105.0,
+       "retiree": 90.9,
+       "top_1_percent": 6.5,
+       "top_0_1_percent": 6.55,
+       "never_hired": 70.3
+      }
+     }
+    }
+   },
+   "ranks": {
+    "off": {
+     "little_happens": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 3,
+       "planG": 5,
+       "ubs": 6,
+       "wealth_fund": 7,
+       "citizens_equity": 8,
+       "bridge": 9,
+       "tiers": 10,
+       "openai_gift": 10,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "job_guarantee": 1,
+       "pick": 2,
+       "planG": 3,
+       "land_tax": 3,
+       "altman": 5,
+       "falc": 6,
+       "ubs": 7,
+       "wealth_fund": 8,
+       "citizens_equity": 9,
+       "openai_gift": 10,
+       "tiers": 10,
+       "none": 10,
+       "nit": 10,
+       "bridge": 10,
+       "planA": 10,
+       "sanders": 16
+      },
+      "no_assets": {
+       "nit": 1,
+       "pick": 2,
+       "planG": 3,
+       "wealth_fund": 4,
+       "ubs": 4,
+       "tiers": 4,
+       "sanders": 4,
+       "planA": 4,
+       "openai_gift": 4,
+       "none": 4,
+       "land_tax": 4,
+       "job_guarantee": 4,
+       "falc": 4,
+       "citizens_equity": 4,
+       "bridge": 4,
+       "altman": 4
+      }
+     },
+     "fast": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 3,
+       "wealth_fund": 5,
+       "ubs": 5,
+       "planG": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "planG": 4,
+       "altman": 4,
+       "wealth_fund": 6,
+       "ubs": 6,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "planG": 2,
+       "land_tax": 3,
+       "nit": 4,
+       "falc": 5,
+       "altman": 6,
+       "planA": 7,
+       "wealth_fund": 7,
+       "ubs": 7,
+       "tiers": 7,
+       "sanders": 7,
+       "openai_gift": 7,
+       "none": 7,
+       "job_guarantee": 7,
+       "citizens_equity": 7,
+       "bridge": 7
+      }
+     },
+     "very_fast": {
+      "median_worker": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "bridge": 5,
+       "falc": 6,
+       "job_guarantee": 7,
+       "wealth_fund": 8,
+       "tiers": 9,
+       "ubs": 10,
+       "citizens_equity": 11,
+       "planA": 12,
+       "sanders": 12,
+       "openai_gift": 12,
+       "none": 12,
+       "nit": 12
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "job_guarantee": 5,
+       "falc": 6,
+       "bridge": 7,
+       "wealth_fund": 8,
+       "tiers": 9,
+       "nit": 9,
+       "ubs": 11,
+       "sanders": 12,
+       "planA": 12,
+       "openai_gift": 12,
+       "none": 12,
+       "citizens_equity": 12
+      },
+      "no_assets": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "tiers": 7,
+       "nit": 7,
+       "ubs": 9,
+       "sanders": 9,
+       "planA": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "job_guarantee": 9,
+       "citizens_equity": 9,
+       "bridge": 9
+      }
+     },
+     "explosive": {
+      "median_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 4,
+       "falc": 5,
+       "ubs": 6,
+       "tiers": 7,
+       "citizens_equity": 7,
+       "openai_gift": 9,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "bridge": 10,
+       "planG": 14,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "altman": 3,
+       "wealth_fund": 3,
+       "falc": 5,
+       "planG": 6,
+       "ubs": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 10,
+       "none": 11,
+       "nit": 11,
+       "job_guarantee": 11,
+       "bridge": 11,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "land_tax": 2,
+       "planG": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "falc": 6,
+       "planA": 7,
+       "ubs": 8,
+       "sanders": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "openai_gift": 12,
+       "nit": 13,
+       "none": 14,
+       "job_guarantee": 14,
+       "bridge": 14
+      }
+     }
+    },
+    "central": {
+     "little_happens": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "planG": 4,
+       "altman": 4,
+       "ubs": 6,
+       "wealth_fund": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "job_guarantee": 1,
+       "pick": 2,
+       "land_tax": 3,
+       "planG": 4,
+       "altman": 5,
+       "falc": 6,
+       "ubs": 7,
+       "wealth_fund": 8,
+       "citizens_equity": 9,
+       "openai_gift": 10,
+       "tiers": 10,
+       "none": 10,
+       "nit": 10,
+       "bridge": 10,
+       "planA": 10,
+       "sanders": 16
+      },
+      "no_assets": {
+       "nit": 1,
+       "pick": 2,
+       "planG": 3,
+       "wealth_fund": 4,
+       "ubs": 4,
+       "tiers": 4,
+       "sanders": 4,
+       "planA": 4,
+       "openai_gift": 4,
+       "none": 4,
+       "land_tax": 4,
+       "job_guarantee": 4,
+       "falc": 4,
+       "citizens_equity": 4,
+       "bridge": 4,
+       "altman": 4
+      }
+     },
+     "fast": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "ubs": 5,
+       "planG": 7,
+       "citizens_equity": 7,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "planG": 4,
+       "altman": 4,
+       "ubs": 6,
+       "wealth_fund": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "planG": 2,
+       "land_tax": 3,
+       "nit": 4,
+       "falc": 5,
+       "altman": 6,
+       "planA": 7,
+       "wealth_fund": 7,
+       "ubs": 7,
+       "tiers": 7,
+       "sanders": 7,
+       "openai_gift": 7,
+       "none": 7,
+       "job_guarantee": 7,
+       "citizens_equity": 7,
+       "bridge": 7
+      }
+     },
+     "very_fast": {
+      "median_worker": {
+       "land_tax": 1,
+       "planG": 1,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "bridge": 7,
+       "job_guarantee": 8,
+       "ubs": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "planA": 12,
+       "sanders": 12,
+       "openai_gift": 12,
+       "none": 12,
+       "nit": 12
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "planG": 1,
+       "pick": 3,
+       "altman": 4,
+       "job_guarantee": 5,
+       "falc": 6,
+       "wealth_fund": 7,
+       "bridge": 8,
+       "tiers": 9,
+       "nit": 9,
+       "ubs": 11,
+       "citizens_equity": 12,
+       "sanders": 13,
+       "planA": 13,
+       "openai_gift": 13,
+       "none": 13
+      },
+      "no_assets": {
+       "planG": 1,
+       "land_tax": 1,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "tiers": 7,
+       "nit": 7,
+       "ubs": 9,
+       "sanders": 9,
+       "planA": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "job_guarantee": 9,
+       "citizens_equity": 9,
+       "bridge": 9
+      }
+     },
+     "explosive": {
+      "median_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 4,
+       "falc": 5,
+       "ubs": 6,
+       "tiers": 7,
+       "citizens_equity": 8,
+       "openai_gift": 9,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "bridge": 10,
+       "planG": 14,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 3,
+       "falc": 5,
+       "ubs": 6,
+       "planG": 6,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 10,
+       "none": 11,
+       "nit": 11,
+       "job_guarantee": 11,
+       "bridge": 11,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "land_tax": 2,
+       "planG": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "falc": 6,
+       "planA": 7,
+       "ubs": 8,
+       "sanders": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "openai_gift": 12,
+       "nit": 13,
+       "none": 14,
+       "job_guarantee": 14,
+       "bridge": 14
+      }
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 3,
+       "planG": 5,
+       "ubs": 6,
+       "wealth_fund": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 15
+      },
+      "entry_worker": {
+       "job_guarantee": 1,
+       "pick": 2,
+       "land_tax": 3,
+       "planG": 4,
+       "altman": 5,
+       "falc": 6,
+       "ubs": 7,
+       "wealth_fund": 8,
+       "citizens_equity": 9,
+       "openai_gift": 10,
+       "tiers": 10,
+       "none": 10,
+       "nit": 10,
+       "bridge": 10,
+       "planA": 10,
+       "sanders": 16
+      },
+      "no_assets": {
+       "nit": 1,
+       "pick": 2,
+       "planG": 3,
+       "wealth_fund": 4,
+       "ubs": 4,
+       "tiers": 4,
+       "sanders": 4,
+       "planA": 4,
+       "openai_gift": 4,
+       "none": 4,
+       "land_tax": 4,
+       "job_guarantee": 4,
+       "falc": 4,
+       "citizens_equity": 4,
+       "bridge": 4,
+       "altman": 4
+      }
+     },
+     "fast": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "ubs": 5,
+       "planG": 7,
+       "citizens_equity": 7,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "planG": 4,
+       "altman": 4,
+       "wealth_fund": 6,
+       "ubs": 6,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "planG": 2,
+       "land_tax": 3,
+       "nit": 4,
+       "falc": 5,
+       "altman": 6,
+       "planA": 7,
+       "wealth_fund": 7,
+       "ubs": 7,
+       "tiers": 7,
+       "sanders": 7,
+       "openai_gift": 7,
+       "none": 7,
+       "job_guarantee": 7,
+       "citizens_equity": 7,
+       "bridge": 7
+      }
+     },
+     "very_fast": {
+      "median_worker": {
+       "land_tax": 1,
+       "planG": 1,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "bridge": 6,
+       "wealth_fund": 7,
+       "job_guarantee": 8,
+       "tiers": 9,
+       "ubs": 10,
+       "citizens_equity": 11,
+       "planA": 12,
+       "sanders": 12,
+       "openai_gift": 14,
+       "none": 14,
+       "nit": 14
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "job_guarantee": 5,
+       "falc": 6,
+       "wealth_fund": 7,
+       "bridge": 8,
+       "tiers": 9,
+       "nit": 9,
+       "ubs": 11,
+       "citizens_equity": 12,
+       "sanders": 13,
+       "planA": 13,
+       "openai_gift": 13,
+       "none": 13
+      },
+      "no_assets": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "tiers": 7,
+       "nit": 7,
+       "ubs": 9,
+       "sanders": 9,
+       "planA": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "job_guarantee": 9,
+       "citizens_equity": 9,
+       "bridge": 9
+      }
+     },
+     "explosive": {
+      "median_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 4,
+       "falc": 5,
+       "ubs": 6,
+       "tiers": 7,
+       "citizens_equity": 8,
+       "openai_gift": 9,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "bridge": 10,
+       "planG": 14,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 3,
+       "falc": 5,
+       "planG": 6,
+       "ubs": 7,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 10,
+       "none": 11,
+       "nit": 11,
+       "job_guarantee": 11,
+       "bridge": 11,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "land_tax": 2,
+       "planG": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "falc": 6,
+       "planA": 7,
+       "ubs": 8,
+       "sanders": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "openai_gift": 12,
+       "nit": 13,
+       "none": 14,
+       "job_guarantee": 14,
+       "bridge": 14
+      }
+     }
+    },
+    "high": {
+     "little_happens": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 3,
+       "planG": 5,
+       "wealth_fund": 6,
+       "ubs": 6,
+       "citizens_equity": 8,
+       "bridge": 9,
+       "tiers": 10,
+       "openai_gift": 10,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "job_guarantee": 1,
+       "pick": 2,
+       "planG": 3,
+       "land_tax": 3,
+       "falc": 5,
+       "altman": 5,
+       "ubs": 7,
+       "wealth_fund": 8,
+       "citizens_equity": 9,
+       "tiers": 10,
+       "openai_gift": 10,
+       "none": 10,
+       "nit": 10,
+       "bridge": 10,
+       "planA": 10,
+       "sanders": 10
+      },
+      "no_assets": {
+       "nit": 1,
+       "pick": 2,
+       "planG": 3,
+       "wealth_fund": 4,
+       "ubs": 4,
+       "tiers": 4,
+       "sanders": 4,
+       "planA": 4,
+       "openai_gift": 4,
+       "none": 4,
+       "land_tax": 4,
+       "job_guarantee": 4,
+       "falc": 4,
+       "citizens_equity": 4,
+       "bridge": 4,
+       "altman": 4
+      }
+     },
+     "fast": {
+      "median_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "ubs": 5,
+       "planG": 7,
+       "citizens_equity": 7,
+       "tiers": 7,
+       "openai_gift": 7,
+       "none": 7,
+       "nit": 7,
+       "job_guarantee": 7,
+       "bridge": 7,
+       "sanders": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "pick": 1,
+       "land_tax": 2,
+       "falc": 3,
+       "planG": 4,
+       "altman": 4,
+       "wealth_fund": 6,
+       "ubs": 6,
+       "citizens_equity": 8,
+       "tiers": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "bridge": 9,
+       "sanders": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "planG": 2,
+       "nit": 3,
+       "land_tax": 4,
+       "falc": 5,
+       "altman": 6,
+       "planA": 7,
+       "wealth_fund": 7,
+       "ubs": 7,
+       "tiers": 7,
+       "sanders": 7,
+       "openai_gift": 7,
+       "none": 7,
+       "job_guarantee": 7,
+       "citizens_equity": 7,
+       "bridge": 7
+      }
+     },
+     "very_fast": {
+      "median_worker": {
+       "land_tax": 1,
+       "planG": 1,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "ubs": 7,
+       "citizens_equity": 8,
+       "bridge": 9,
+       "job_guarantee": 10,
+       "planA": 11,
+       "tiers": 11,
+       "sanders": 11,
+       "openai_gift": 11,
+       "none": 11,
+       "nit": 11
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "job_guarantee": 5,
+       "falc": 6,
+       "wealth_fund": 7,
+       "ubs": 8,
+       "bridge": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "nit": 11,
+       "planA": 13,
+       "sanders": 14,
+       "openai_gift": 15,
+       "none": 15
+      },
+      "no_assets": {
+       "land_tax": 1,
+       "planG": 2,
+       "pick": 3,
+       "altman": 4,
+       "falc": 5,
+       "wealth_fund": 6,
+       "tiers": 7,
+       "nit": 7,
+       "ubs": 9,
+       "sanders": 9,
+       "planA": 9,
+       "openai_gift": 9,
+       "none": 9,
+       "job_guarantee": 9,
+       "citizens_equity": 9,
+       "bridge": 9
+      }
+     },
+     "explosive": {
+      "median_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 4,
+       "falc": 5,
+       "ubs": 6,
+       "tiers": 7,
+       "citizens_equity": 8,
+       "openai_gift": 9,
+       "bridge": 9,
+       "none": 9,
+       "nit": 9,
+       "job_guarantee": 9,
+       "sanders": 14,
+       "planG": 15,
+       "planA": 16
+      },
+      "entry_worker": {
+       "land_tax": 1,
+       "pick": 2,
+       "wealth_fund": 3,
+       "altman": 4,
+       "falc": 5,
+       "ubs": 6,
+       "tiers": 7,
+       "citizens_equity": 7,
+       "openai_gift": 9,
+       "none": 10,
+       "nit": 10,
+       "job_guarantee": 10,
+       "bridge": 10,
+       "sanders": 14,
+       "planG": 15,
+       "planA": 16
+      },
+      "no_assets": {
+       "pick": 1,
+       "land_tax": 2,
+       "planG": 3,
+       "altman": 4,
+       "wealth_fund": 5,
+       "falc": 6,
+       "planA": 7,
+       "ubs": 8,
+       "sanders": 9,
+       "citizens_equity": 10,
+       "tiers": 11,
+       "openai_gift": 12,
+       "nit": 13,
+       "none": 14,
+       "job_guarantee": 14,
+       "bridge": 14
+      }
+     }
+    }
+   },
+   "ineq_2040": {
+    "off": {
+     "little_happens": {
+      "none": {
+       "gini": 0.59,
+       "top1": 0.211,
+       "b50": 0.132
+      },
+      "pick": {
+       "gini": 0.524,
+       "top1": 0.187,
+       "b50": 0.174
+      }
+     },
+     "fast": {
+      "none": {
+       "gini": 0.598,
+       "top1": 0.217,
+       "b50": 0.129
+      },
+      "pick": {
+       "gini": 0.528,
+       "top1": 0.191,
+       "b50": 0.172
+      }
+     },
+     "very_fast": {
+      "none": {
+       "gini": 0.801,
+       "top1": 0.352,
+       "b50": 0.02
+      },
+      "pick": {
+       "gini": 0.618,
+       "top1": 0.275,
+       "b50": 0.13
+      }
+     },
+     "explosive": {
+      "none": {
+       "gini": 0.756,
+       "top1": 0.326,
+       "b50": 0.047
+      },
+      "pick": {
+       "gini": 0.613,
+       "top1": 0.265,
+       "b50": 0.133
+      }
+     }
+    },
+    "central": {
+     "little_happens": {
+      "none": {
+       "gini": 0.589,
+       "top1": 0.21,
+       "b50": 0.133
+      },
+      "pick": {
+       "gini": 0.523,
+       "top1": 0.186,
+       "b50": 0.174
+      }
+     },
+     "fast": {
+      "none": {
+       "gini": 0.594,
+       "top1": 0.214,
+       "b50": 0.131
+      },
+      "pick": {
+       "gini": 0.526,
+       "top1": 0.189,
+       "b50": 0.173
+      }
+     },
+     "very_fast": {
+      "none": {
+       "gini": 0.791,
+       "top1": 0.345,
+       "b50": 0.025
+      },
+      "pick": {
+       "gini": 0.613,
+       "top1": 0.271,
+       "b50": 0.133
+      }
+     },
+     "explosive": {
+      "none": {
+       "gini": 0.747,
+       "top1": 0.32,
+       "b50": 0.052
+      },
+      "pick": {
+       "gini": 0.608,
+       "top1": 0.261,
+       "b50": 0.135
+      }
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "none": {
+       "gini": 0.589,
+       "top1": 0.21,
+       "b50": 0.133
+      },
+      "pick": {
+       "gini": 0.523,
+       "top1": 0.186,
+       "b50": 0.174
+      }
+     },
+     "fast": {
+      "none": {
+       "gini": 0.596,
+       "top1": 0.216,
+       "b50": 0.13
+      },
+      "pick": {
+       "gini": 0.527,
+       "top1": 0.19,
+       "b50": 0.173
+      }
+     },
+     "very_fast": {
+      "none": {
+       "gini": 0.796,
+       "top1": 0.349,
+       "b50": 0.023
+      },
+      "pick": {
+       "gini": 0.615,
+       "top1": 0.273,
+       "b50": 0.132
+      }
+     },
+     "explosive": {
+      "none": {
+       "gini": 0.752,
+       "top1": 0.323,
+       "b50": 0.05
+      },
+      "pick": {
+       "gini": 0.611,
+       "top1": 0.263,
+       "b50": 0.134
+      }
+     }
+    },
+    "high": {
+     "little_happens": {
+      "none": {
+       "gini": 0.588,
+       "top1": 0.209,
+       "b50": 0.133
+      },
+      "pick": {
+       "gini": 0.523,
+       "top1": 0.186,
+       "b50": 0.174
+      }
+     },
+     "fast": {
+      "none": {
+       "gini": 0.592,
+       "top1": 0.213,
+       "b50": 0.132
+      },
+      "pick": {
+       "gini": 0.525,
+       "top1": 0.188,
+       "b50": 0.174
+      }
+     },
+     "very_fast": {
+      "none": {
+       "gini": 0.785,
+       "top1": 0.341,
+       "b50": 0.029
+      },
+      "pick": {
+       "gini": 0.61,
+       "top1": 0.268,
+       "b50": 0.134
+      }
+     },
+     "explosive": {
+      "none": {
+       "gini": 0.708,
+       "top1": 0.293,
+       "b50": 0.074
+      },
+      "pick": {
+       "gini": 0.589,
+       "top1": 0.243,
+       "b50": 0.145
+      }
+     }
+    }
+   },
+   "finder": {
+    "off": {
+     "little_happens": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 102000.0,
+        "composite_kept": 109000.0,
+        "composite_cut": 101000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 50400.0,
+        "composite_kept": 61500.0,
+        "composite_cut": 53200.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 77800.0,
+        "composite_kept": 85900.0,
+        "composite_cut": 77700.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 37800.0,
+        "composite_kept": 49200.0,
+        "composite_cut": 40900.0
+       }
+      }
+     },
+     "fast": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 183000.0,
+        "composite_kept": 197000.0,
+        "composite_cut": 181000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 91400.0,
+        "composite_kept": 112000.0,
+        "composite_cut": 96300.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 140000.0,
+        "composite_kept": 155000.0,
+        "composite_cut": 140000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 68600.0,
+        "composite_kept": 90000.0,
+        "composite_cut": 74200.0
+       }
+      }
+     },
+     "very_fast": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 23800.0,
+        "composite_kept": 112000.0,
+        "composite_cut": 48400.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 7900.0,
+        "composite_kept": 96300.0,
+        "composite_cut": 32600.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 23700.0,
+        "composite_kept": 112000.0,
+        "composite_cut": 48300.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 7900.0,
+        "composite_kept": 96300.0,
+        "composite_cut": 32600.0
+       }
+      }
+     },
+     "explosive": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 5250000.0,
+        "composite_kept": 7400000.0,
+        "composite_cut": 5200000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 2450000.0,
+        "composite_kept": 5240000.0,
+        "composite_cut": 3030000.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 4110000.0,
+        "composite_kept": 6510000.0,
+        "composite_cut": 4300000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 1840000.0,
+        "composite_kept": 4760000.0,
+        "composite_cut": 2550000.0
+       }
+      }
+     }
+    },
+    "central": {
+     "little_happens": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 102000.0,
+        "composite_kept": 109000.0,
+        "composite_cut": 101000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 50700.0,
+        "composite_kept": 61600.0,
+        "composite_cut": 53400.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 78200.0,
+        "composite_kept": 86200.0,
+        "composite_cut": 78000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 38100.0,
+        "composite_kept": 49300.0,
+        "composite_cut": 41100.0
+       }
+      }
+     },
+     "fast": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 186000.0,
+        "composite_kept": 200000.0,
+        "composite_cut": 184000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 93200.0,
+        "composite_kept": 113000.0,
+        "composite_cut": 97800.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 142000.0,
+        "composite_kept": 157000.0,
+        "composite_cut": 142000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 70000.0,
+        "composite_kept": 90800.0,
+        "composite_cut": 75300.0
+       }
+      }
+     },
+     "very_fast": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 40700.0,
+        "composite_kept": 127000.0,
+        "composite_cut": 64600.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 10100.0,
+        "composite_kept": 103000.0,
+        "composite_cut": 41000.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 36300.0,
+        "composite_kept": 122000.0,
+        "composite_cut": 60100.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 7900.0,
+        "composite_kept": 101000.0,
+        "composite_cut": 38600.0
+       }
+      }
+     },
+     "explosive": {
+      "keeps_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 6010000.0,
+        "composite_kept": 8000000.0,
+        "composite_cut": 5860000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 2860000.0,
+        "composite_kept": 5510000.0,
+        "composite_cut": 3370000.0
+       }
+      },
+      "loses_job": {
+       "pay_72000_saved_180000_age_47": {
+        "no_plan": 4670000.0,
+        "composite_kept": 6930000.0,
+        "composite_cut": 4780000.0
+       },
+       "pay_38000_saved_5000_age_26": {
+        "no_plan": 2150000.0,
+        "composite_kept": 4950000.0,
+        "composite_cut": 2800000.0
+       }
+      }
+     }
+    }
+   },
+   "unranked": [
+    "safety_pick"
+   ],
+   "change_vs_published": {
+    "central": {
+     "little_happens": {
+      "open_work_pay": 0.0,
+      "added_wages_share_2040": 0.0033,
+      "wage_share_2040": [
+       0.563,
+       0.5663
+      ],
+      "median_worker_none": 0.008,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": 0.0,
+      "median_worker_pick": 0.0,
+      "no_assets_pick": -0.007,
+      "never_hired_pick": -0.006,
+      "top_1_percent_pick": 0.0,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "fast": {
+      "open_work_pay": 0.019,
+      "added_wages_share_2040": 0.0107,
+      "wage_share_2040": [
+       0.5493,
+       0.5601
+      ],
+      "median_worker_none": 0.017,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.012,
+      "median_worker_pick": 0.004,
+      "no_assets_pick": -0.021,
+      "never_hired_pick": -0.023,
+      "top_1_percent_pick": -0.007,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "very_fast": {
+      "open_work_pay": 58.907,
+      "added_wages_share_2040": 0.0268,
+      "wage_share_2040": [
+       0.0005,
+       0.0273
+      ],
+      "median_worker_none": 0.264,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.018,
+      "median_worker_pick": 0.054,
+      "no_assets_pick": -0.026,
+      "never_hired_pick": -0.027,
+      "top_1_percent_pick": -0.015,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": false
+      },
+      "best_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": false
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "explosive": {
+      "open_work_pay": 0.171,
+      "added_wages_share_2040": 0.0249,
+      "wage_share_2040": [
+       0.1469,
+       0.1718
+      ],
+      "median_worker_none": 0.12,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.019,
+      "median_worker_pick": 0.055,
+      "no_assets_pick": -0.028,
+      "never_hired_pick": -0.029,
+      "top_1_percent_pick": -0.016,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "open_work_pay": 0.0,
+      "added_wages_share_2040": 0.0016,
+      "wage_share_2040": [
+       0.563,
+       0.5646
+      ],
+      "median_worker_none": 0.008,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": 0.0,
+      "median_worker_pick": 0.0,
+      "no_assets_pick": 0.0,
+      "never_hired_pick": -0.003,
+      "top_1_percent_pick": 0.0,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "fast": {
+      "open_work_pay": 0.01,
+      "added_wages_share_2040": 0.0054,
+      "wage_share_2040": [
+       0.5493,
+       0.5547
+      ],
+      "median_worker_none": 0.009,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.006,
+      "median_worker_pick": 0.004,
+      "no_assets_pick": -0.011,
+      "never_hired_pick": -0.012,
+      "top_1_percent_pick": 0.0,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "very_fast": {
+      "open_work_pay": 29.495,
+      "added_wages_share_2040": 0.0134,
+      "wage_share_2040": [
+       0.0005,
+       0.0139
+      ],
+      "median_worker_none": 0.086,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.009,
+      "median_worker_pick": 0.015,
+      "no_assets_pick": -0.018,
+      "never_hired_pick": -0.012,
+      "top_1_percent_pick": -0.008,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "explosive": {
+      "open_work_pay": 0.087,
+      "added_wages_share_2040": 0.0124,
+      "wage_share_2040": [
+       0.1469,
+       0.1594
+      ],
+      "median_worker_none": 0.06,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.009,
+      "median_worker_pick": 0.03,
+      "no_assets_pick": -0.015,
+      "never_hired_pick": -0.014,
+      "top_1_percent_pick": -0.007,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     }
+    },
+    "high": {
+     "little_happens": {
+      "open_work_pay": 0.007,
+      "added_wages_share_2040": 0.0049,
+      "wage_share_2040": [
+       0.563,
+       0.5679
+      ],
+      "median_worker_none": 0.008,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": 0.0,
+      "median_worker_pick": 0.0,
+      "no_assets_pick": -0.007,
+      "never_hired_pick": -0.009,
+      "top_1_percent_pick": 0.0,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "fast": {
+      "open_work_pay": 0.029,
+      "added_wages_share_2040": 0.0162,
+      "wage_share_2040": [
+       0.5493,
+       0.5656
+      ],
+      "median_worker_none": 0.026,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.018,
+      "median_worker_pick": 0.012,
+      "no_assets_pick": -0.032,
+      "never_hired_pick": -0.036,
+      "top_1_percent_pick": -0.014,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": false
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "very_fast": {
+      "open_work_pay": 99.0,
+      "added_wages_share_2040": 0.045,
+      "wage_share_2040": [
+       0.0005,
+       0.0455
+      ],
+      "median_worker_none": 0.505,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.033,
+      "median_worker_pick": 0.109,
+      "no_assets_pick": -0.044,
+      "never_hired_pick": -0.042,
+      "top_1_percent_pick": -0.027,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": false,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     },
+     "explosive": {
+      "open_work_pay": 0.928,
+      "added_wages_share_2040": 0.1362,
+      "wage_share_2040": [
+       0.1469,
+       0.2831
+      ],
+      "median_worker_none": 0.482,
+      "no_assets_none": 0.0,
+      "never_hired_none": 0.0,
+      "top_1_percent_none": -0.101,
+      "median_worker_pick": 0.2,
+      "no_assets_pick": -0.154,
+      "never_hired_pick": -0.155,
+      "top_1_percent_pick": -0.086,
+      "rank_same": {
+       "median_worker": false,
+       "entry_worker": false,
+       "no_assets": true
+      },
+      "best_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      },
+      "top4_same": {
+       "median_worker": true,
+       "entry_worker": true,
+       "no_assets": true
+      }
+     }
+    }
+   },
+   "slope_points_per_doubling": 2.3,
+   "slope_points_per_doubling_spending": 3.5,
+   "cap_points": 6.6,
+   "cap_income_multiple": 7.4,
+   "very_fast_no_assets_composite_loss": 0.026,
+   "lead_holds_if_top_four_gain_nothing": {
+    "central": {
+     "little_happens": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "very_fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "explosive": {
+      "median_worker": false,
+      "entry_worker": true,
+      "no_assets": true
+     }
+    },
+    "half_slope": {
+     "little_happens": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "very_fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "explosive": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     }
+    },
+    "high": {
+     "little_happens": {
+      "median_worker": false,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "very_fast": {
+      "median_worker": true,
+      "entry_worker": true,
+      "no_assets": true
+     },
+     "explosive": {
+      "median_worker": false,
+      "entry_worker": false,
+      "no_assets": true
+     }
     }
    }
   }

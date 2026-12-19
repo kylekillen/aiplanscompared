@@ -115,6 +115,63 @@ def work_pay(wd, t):
     op = wb * (1.0 - g) / max(units, 1e-9)
     return dict(open=op, re=op * (1.0 - REENTRY_LOSS), gated=gated, searching=s)
 
+# Spending of the rich buys human services (a named variant, OFF in every published run: SVC[0] = 0).
+# Lichtinger, Hosseini, Imas and Moll (2026, "AI and the Distribution of Prosperity", section 3.3) argue that what the winners
+# spend on decides whether new demand reaches workers.  Hubmer (2023, Econometrica 91(1)) finds that richer households spend more
+# of their budgets on labor-intensive goods and services: READ "the gap between the 90th and 10th percentile amounts to 6–8
+# percentage points" of the labor share of the consumption basket (sources/hubmer-2023/Hubmer_RPT.txt), close to log-linear
+# "except for the top percentiles", where it flattens; he treats linear readings as upper bounds for that reason.  Slopes read
+# off the fitted lines of his Figure 21 (ASSUMED readings of a chart): about 0.033 per log point of after-tax INCOME (panel a,
+# SVC_SLOPE_INCOME, the central setting, since the model moves each group's income) and about 0.05 per log point of SPENDING
+# (panel b, SVC_SLOPE_SPENDING, the high setting).  In the published model the top groups' rising spending buys output made with
+# the economy's own mix of machines, capital, fixed factors and work (and ranked goods, which only re-price).  With SVC[0] > 0:
+#   - each top group (next 9, top 1 less the top 0.1, top 0.1 percent; SVC_GROUPS) spends (1 - saving rate) of its pre-plan
+#     income (today's owners keep their share; a plan that taxes them is not netted out, which overstates their spending under
+#     such plans), and the labor share of what it buys rises by SVC[0] per log point its income has grown since 2025, at most
+#     SVC_CAP[0] log points either way (ASSUMED: at the central slope about the gap Hubmer finds between the 90th and 10th
+#     percentiles; it already takes the richest households past the range he observed; None = no cap);
+#   - that extra labor content is paid as wages for human services (ASSUMED: this increment stays human, because buyers want a
+#     person, although the published worlds automate today's services like everything else), added to the wage bill W, and taken
+#     from machine, capital and fixed-factor income (and a cap's permit revenue, which is part of machine income) in their shares
+#     that year.  ASSUMED: output and the work people do are unchanged, so the rich bid up the price of people's time rather than
+#     pulling them from other tasks (where those tasks hold growth back, as in the explosive world, output would be lower), and the
+#     labor share of their spending is fixed however dear that time becomes;
+#   - under free entry the added wage bill is shared over everyone in open work, the displaced included, so it raises the pay of
+#     open work rather than creating jobs at old pay (the owner's ruling on free entry).
+# Saving rates READ Dynan, Skinner and Zeldes (2004, JPE 112(2)): "37 percent for those in the top 5 percent of the income
+# distribution and 51 percent for those in the top 1 percent" (sources/hubmer-2023/dynan-skinner-zeldes-2004.txt); the next 9
+# percent are given the top-5-percent rate (overstates their saving, understates their spending).  Applying the rates to all
+# model income, including company earnings never paid out, overstates spending.  Not modeled: the feedback of the shift on the
+# top's own income (which it lowers), and the same income effect for the bottom 90 percent (larger where their income grows,
+# smaller where it falls).
+SVC = [float(os.environ.get("PLANS_SVC_SLOPE", "0"))]
+SVC_SLOPE_INCOME = 0.033
+SVC_SLOPE_SPENDING = 0.05
+SVC_CAP = [2.0]
+SVC_GROUPS = (2, 3, 4)
+SVC_SAVE = (0.0, 0.0, 0.37, 0.51, 0.51)
+def svc_shift(wd):
+    """Move the added labor content of the top groups' spending into the wage bill (SVC, above).  Returns the added wages, $T."""
+    W, Yw = wd["W"], wd["Yw"]; T = len(Yw); lab = lab_sh / lab_sh.sum(); cs = cap_sh / cap_sh.sum()
+    if ASSET_MIX:
+        hs = cs * H_SH / np.sum(cs * H_SH); es = cs * (1 - H_SH) / np.sum(cs * (1 - H_SH))
+        kc = np.array([class_income(wd, t, 0.0, 0.0) for t in range(T)])
+        capk = lambda k: hs[k] * kc[:, 0] + es[k] * kc[:, 1]
+    else:
+        capk = lambda k: cs[k] * np.maximum(Yw - W, 0.0)
+    add = np.zeros(T)
+    for k in SVC_GROUPS:
+        inc = lab[k] * W + capk(k); lg = np.log(np.maximum(inc, 1e-12) / inc[0])
+        if SVC_CAP[0] is not None: lg = np.clip(lg, -SVC_CAP[0], SVC_CAP[0])
+        add = add + SVC[0] * lg * (1.0 - SVC_SAVE[k]) * inc
+    nonw = wd["Mi"] + wd["Ki"] + wd["Zi"]
+    assert np.all(add < nonw), "svc: added wages exceed non-wage income"
+    f = 1.0 - add / nonw
+    wd["W"] = W + add
+    for k_ in ("Mi", "Ki", "Zi", "Zt", "R"): wd[k_] = wd[k_] * f
+    wd["svc_add"] = add
+    return add
+
 # Binding-cap permit rule (standard, env PLANS_PERMIT_BIND=0 prices a permit whether or not the cap binds):
 # a permit sells for something only in a year the cap holds machine growth below what would be built under the plan anyway.
 # It changes no published figure (the cap binds from 2032 in every published world); it matters where fabs and power, not
@@ -122,7 +179,7 @@ def work_pay(wd, t):
 PERMIT_BIND = [os.environ.get("PLANS_PERMIT_BIND", "1") == "1"]
 _WCACHE = {}
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
-    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, PERMIT_BIND[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
+    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
     if key in _WCACHE: return _WCACHE[key]
     spec = PACE_C[pname]; p = dict(spec["p"])
     if tauK > 0: p["s0"] = M.DEF["s0"] * (1 - tauK) ** CP["EPS"]
@@ -188,6 +245,7 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
             wd["Ki"] = wd["Ki"] + profit * (1 - sm)
             wd["Zi"] = wd["Zi"] + spent * AUTO_COST_ENERGY; wd["Zt"] = wd["Zi"] * zr_
         wd["d_base"] = d_base; wd["auto_cost"] = AUTO_COST[0]
+    if SVC[0] != 0.0: svc_shift(wd)                                                 # this change: a named variant; off in every published run
     wd["u"] = 0.043 + wd["d"]                                                       # READ Gizmodo/BLS: unemployment 4.3% at publication; ASSUMED all displaced are counted
     if FREE_ENTRY and not wd["no_entry"] and not RP.get("NO_HISTORY"):     # free entry: only the people still looking are unemployed (a plan's unemployment trigger reads this)
         wd["u"] = 0.043 + np.array([searching_share(wd, t) for t in range(len(wd["d"]))])

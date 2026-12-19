@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 18, 2026: Does the spending of the rich create paid work? A new variant
+
+Version 1.14.
+
+**What changed.** A new section on the methods page asks whether there is always more work for people to do, and whether it pays. Richer households spend a larger share of their budgets on goods and services that take more work to make, such as restaurants, travel and higher education. We ran a variant in which, as the richest tenth of households grow richer, more of what they spend pays for human work, which anyone out of work can move into. In the two calmer futures it changes little. In the very fast future, where work pays almost nothing by the end in our main run, it brings pay for open work back to a real share of today's, though still far below it. People with no work gain nothing from it, and under plans that tax capital income they lose a little. The same four plans lead, in nearly the same order. This is a named variant: every other figure on the site is as it was.
+
+**Why.** A December paper on AI and the distribution of prosperity argues that what the winners spend on shapes which workers new demand is more likely to reach, and our model had no such channel.
+
+**Prompted by.** [AI and the Distribution of Prosperity, by Guy Lichtinger, Seyed Hosseini, Alex Imas and Benjamin Moll](https://benjaminmoll.com/wp-content/uploads/2026/12/AIDP.pdf).
+
+**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
 ## December 18, 2026: Aschenbrenner's arc: a limit on computing power, then robot-built plenty
 
 Version 1.13.

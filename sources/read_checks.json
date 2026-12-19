@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-17",
- "count": 198,
+ "generated": "2026-12-18",
+ "count": 212,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1587,6 +1587,118 @@
    "found_in_saved_text": true,
    "context": "sh a particular task like taking vital signs, coding an app or catering a meal. Expertise commands a market premium if it is both necessary for accomplishing an objective and relatively scarce. To paraphrase the character Syndrome in the movie “The Incredibles,” if everyo",
    "saved_sha256": "169b95fb1eef6e16b46c253d5bf3af3bc8523464f150606d79a480e57dfc7827"
+  },
+  "hubmer_p90_p10_gap_low": {
+   "value": 6,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "the\\s+gap\\s+between\\s+the\\s+90th\\s+and\\s+10th\\s+percentile\\s+amounts\\s+to\\s+6\\S8\\s+percentage\\s+points",
+   "found_in_saved_text": true,
+   "context": "ction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10th percentile amounts to 6–8 percentage points—for comparison, this is similar in size to the decline in the aggregate U.S. la",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_p90_p10_gap_high": {
+   "value": 8,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "the\\s+gap\\s+between\\s+the\\s+90th\\s+and\\s+10th\\s+percentile\\s+amounts\\s+to\\s+6\\S8\\s+percentage\\s+points",
+   "found_in_saved_text": true,
+   "context": "ction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10th percentile amounts to 6–8 percentage points—for comparison, this is similar in size to the decline in the aggregate U.S. la",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_richer_spend_labor_intensive": {
+   "value": null,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "richer\\s+households\\s+spend\\s+relatively\\s+more\\s+on\\s+labor-intensive\\s+goods\\s+and\\s+services\\s+as\\s+a\\s+fraction\\s+of\\s+their\\s+total\\s+expenditure",
+   "found_in_saved_text": true,
+   "context": "es, averaged by income percentile and decade. We see that for each time period, richer households spend relatively more on labor-intensive goods and services as a fraction of their total expenditure. The magnitude is economically significant, as the gap between the 90th and 10t",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_linear_except_top": {
+   "value": null,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "The\\s+shape\\s+of\\s+these\\s+relations\\s+is\\s+close\\s+to\\s+linear,\\s+except\\s+for\\s+the\\s+top\\s+percentiles",
+   "found_in_saved_text": true,
+   "context": "seholds’ consumption labor shares against log income and log total expenditure. The shape of these relations is close to linear, except for the top percentiles. Under exact linearity, it is possible to derive an analytic expression for the",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_within_category_stronger": {
+   "value": null,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "one\\s+would\\s+expect\\s+the\\s+effect\\s+to\\s+be\\s+even\\s+stronger",
+   "found_in_saved_text": true,
+   "context": "le incorporating within-category heterogeneity comprehensively is not feasible, one would expect the effect to be even stronger when taking such additional heterogeneity into account. What are the implic",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_under_some_assumptions": {
+   "value": null,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "Under\\s+some\\s+assumptions\\s+formalized\\s+in\\s+Section\\s+5\\.1,\\s+the\\s+relation\\s+can\\s+be\\s+interpreted\\s+as\\s+an\\s+income\\s+effect",
+   "found_in_saved_text": true,
+   "context": "e the implications of this fact for the evolution of the aggregate labor share? Under some assumptions formalized in Section 5.1, the relation can be interpreted as an income effect. Intuitively, the vertical difference between high-income and low-income househ",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "hubmer_offset_until_early_1980s": {
+   "value": null,
+   "file": "sources/hubmer-2023/Hubmer_RPT.txt",
+   "pattern": "until\\s+the\\s+early\\s+1980s\\s+K-L\\s+substitution\\s+in\\s+production\\s+was\\s+offset\\s+by\\s+the\\s+income\\s+effect",
+   "found_in_saved_text": true,
+   "context": "played only a minor role (−1.3 pp). Looking at the two subperiods, I find that until the early 1980s K-L substitution in production was offset by the income effect, shifting consumer demand towards labor-intensive goods in proportion to overal",
+   "saved_sha256": "7f14119fb12bba3dff2a65fb31417822f732fb39c848c5d115154e63718d1d07"
+  },
+  "dsz_saving_top_5_percent": {
+   "value": 37,
+   "file": "sources/hubmer-2023/dynan-skinner-zeldes-2004.txt",
+   "pattern": "37\\s+percent\\s+for\\s+those\\s+in\\s+the\\s+top\\s+5\\s+percent\\s+of\\s+the\\s+income\\s+distribution",
+   "found_in_saved_text": true,
+   "context": "in the top quintile.26 Saving rates are even larger for the richest households: 37 percent for those in the top 5 percent of the income distribution and 51 percent for those in the top 25 We are able to estimate fairly",
+   "saved_sha256": "ef73f8756a76d7d17a58a68d0b6144d75417526c52fe7d35358f69b59f463689"
+  },
+  "dsz_saving_top_1_percent": {
+   "value": 51,
+   "file": "sources/hubmer-2023/dynan-skinner-zeldes-2004.txt",
+   "pattern": "and\\s+51\\s+percent\\s+for\\s+those\\s+in\\s+the\\s+top\\s+25\\s+We\\s+are\\s+able[\\s\\S]{0,2000}?\\n1\\s+percent\\.",
+   "found_in_saved_text": true,
+   "context": "ouseholds: 37 percent for those in the top 5 percent of the income distribution and 51 percent for those in the top 25 We are able to estimate fairly precise saving rates for households in the highest part of the income distribution because the SCF disproportionately samples high-income house- holds: out of a total of 728 households in the age 30–59 sample, 193 have income above the ninety-fifth percentile and 86 have income above the ninety-ninth percentile. 26 Because median saving rates within quintiles are calculated using population weights, the saving rates of the fifth quintile in the SCF (in this and subsequent tables) will be biased upward because of the very high income households in this group. Since median income in this quintile will be higher as well, however, the slope of the line in fig. 2 below will convey the true relationship between saving rates and income. 418 journal of political economy 27 1 percent. The coefficient from the linear regression suggests that the saving rate rises",
+   "saved_sha256": "ef73f8756a76d7d17a58a68d0b6144d75417526c52fe7d35358f69b59f463689"
+  },
+  "moll_richer_labor_intensive": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "Richer\\s+house-\\s*holds\\s+devote\\s+larger\\s+shares\\s+of\\s+their\\s+budgets\\s+to\\s+labor-intensive\\s+services",
+   "found_in_saved_text": true,
+   "context": "d? The third question concerns the composition of the additional spending. Richer house- holds devote larger shares of their budgets to labor-intensive services, including restau- rants, travel, and education, and smaller shares to necessit",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "moll_in_person_low_middle": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "expands\\s+in\\s+labor-intensive,\\s+in-person\\s+services\\s+such\\s+as\\s+education,\\s+care,\\s+hospitality,\\s+and\\s+food\\s+service,\\s+gains\\s+are\\s+more\\s+likely\\s+to\\s+reach\\s+low-\\s+and\\s+middle-income\\s+workers",
+   "found_in_saved_text": true,
+   "context": "ard skill-intensive services and highly educated work- ers. If spending instead expands in labor-intensive, in-person services such as education, care, hospitality, and food service, gains are more likely to reach low- and middle-income workers. Distributional Implications of the Economy-Wide Demand Effects Taken to",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "moll_high_income_skill_tilt": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "demand\\s+may\\s+tilt\\s+toward\\s+skill-intensive\\s+services\\s+and\\s+highly\\s+educated\\s+work-\\s*ers",
+   "found_in_saved_text": true,
+   "context": "tronger labor demand. If AI’s gains accrue primarily to high-income households, demand may tilt toward skill-intensive services and highly educated work- ers. If spending instead expands in labor-intensive, in-person services such as edu",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "moll_skill_intensive": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "their\\s+spending\\s+tilts\\s+toward\\s+skill-\\s*intensive\\s+services\\s+such\\s+as\\s+medicine,\\s+education,\\s+finance,\\s+and\\s+business\\s+services",
+   "found_in_saved_text": true,
+   "context": "s such as utilities and food consumed at home (Hubmer, 2023). At the same time, their spending tilts toward skill- intensive services such as medicine, education, finance, and business services (Buera et al., 2022). These spending patterns determine which sectors expan",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "moll_saving_evidence_mixed": {
+   "value": null,
+   "file": "sources/moll-2026/AIDP.txt",
+   "pattern": "Evidence\\s+on\\s+how\\s+saving\\s+rates\\s+vary\\s+with\\s+income\\s+and\\s+wealth\\s+is\\s+mixed",
+   "found_in_saved_text": true,
+   "context": "lds and the government (Mian et al., 2025), raising their debt rather than 24 Evidence on how saving rates vary with income and wealth is mixed: some studies find that richer households save a larger share of their income",
+   "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
   }
  }
 }
