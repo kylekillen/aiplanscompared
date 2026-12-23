@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 23, 2026: The household switcher now words the two safety-net households the way their cards do
+
+Version 1.10.
+
+**What changed.** The household switcher gave every household the same opening line about its income today. For the 22-year-old who never gets a first job, that line called the income of a job this person never held a figure for today, which it is not. The switcher now uses the same wording as the household cards: for that household it says the figure is measured against the first job the person did not get, and for the adult with no work and no assets it says the figure comes from the safety net. No figure changed.
+
+**Why.** A reader who chose the household that never gets a first job saw a line that read as if the person earned that pay now, while the home page's own description of the same household said otherwise. The two now agree.
+
+**Prompted by.** [An outside review of the site, reported as an issue](https://github.com/kylekillen/aiplanscompared/issues/4).
+
+**Pages touched.** [the home page](index.md), this page.
+
 ## December 17, 2026: Why a job's pay goes to extremes in the two fastest futures
 
 Version 1.9.

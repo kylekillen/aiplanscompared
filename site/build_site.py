@@ -819,6 +819,7 @@ def switcher_data():
          "whens": whens, "cells": cells, "feels": feels, "buys": buys,
          "buys_note": "What it buys in 2040, against what the 2025 income bought: goods and services, ordinary housing, and ranked things (the house in the good school district), at the low and the high end.",
          "today": {k: usd(RESJ["site"]["feels_like_2026"]["base_2025_income_in_2026_dollars"][k]) for k in CLASSES if k in RESJ["site"]["feels_like_2026"]["base_2025_income_in_2026_dollars"]},
+         "today_text": {k: list(FY_TODAY[k]) for k in CLASSES if k in FY_TODAY},   # the household cards' own wording, for the households whose income today is not a plain "today" figure
          "feels_note": "Feels like: what a year's income would buy, in late-2026 dollars, of the mix of things the household buys now.",
          "note": "Each bar runs from the lowest to the highest result across every variant we ran. We do not report a middle, because we do not know the odds. The scale is logarithmic, so equal steps are equal multiples."}
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
