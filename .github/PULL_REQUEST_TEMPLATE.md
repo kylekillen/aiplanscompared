@@ -17,6 +17,10 @@
 ```
 ```
 
+## Changelog note
+
+<!-- For the maintainer to fold into paper/CHANGELOG.md or site/changelog.json on release. Do not edit those files in the pull request. Say what changed, why, which pages are affected, and (if you want credit) how you would like to be named. -->
+
 ## Checklist
 
 - [ ] One claim per pull request.
@@ -27,7 +31,7 @@
 - [ ] No change to `site/withdrawn_claims.json`, the verifier's rules or the CI workflow, unless that is the stated purpose and is explained above.
 - [ ] `make`, `make check-clean` and `make test` pass.
 - [ ] Two consecutive builds are byte-identical.
-- [ ] Changelog entry added (`paper/CHANGELOG.md` for the model, `site/changelog.json` for the site), listing the keys that moved.
+- [ ] Changelog note included above (do not edit `paper/CHANGELOG.md` or `site/changelog.json` in the pull request), listing the keys that moved.
 - [ ] American spelling, plain prose, no win counts.
 - [ ] I have the right to license this contribution under MIT (code) and CC BY 4.0 (text, figures, data).
 
