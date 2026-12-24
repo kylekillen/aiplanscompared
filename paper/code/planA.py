@@ -147,7 +147,7 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         sN, sH = sL * eN, sL * (1 - eN)
         r = sK * Y / K - q["dK"]
         if r0 is None: r0 = r
-        s = min(0.6, q["s0"] * max(r / r0, 0.05) ** q["s_eta"])
+        s = min(0.6, (q["s0"] if q.get("s0_path") is None else q["s0_path"][t]) * max(r / r0, 0.05) ** q["s_eta"])
         for k, v in zip(("Y", "K", "N", "r", "sZ", "sK", "sN", "sH", "s"), (Y, K, N, r, sZ, sK, sN, sH, s)):
             out[k].append(v)
         K = (1 - q["dK"]) * K + s * Y

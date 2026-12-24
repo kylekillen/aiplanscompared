@@ -550,9 +550,9 @@ PF_YOU = ("What it assumes about you. Age only sets the typical split of your sa
           "not one person\u2019s pay; if your savings are far from typical for your income, enter your home equity. Each kind then earns what it earns in the run. "
           "Social Security and pensions rise with the prices of ordinary goods, services and housing, as the site assumes for Social Security; most private pensions do not "
           "rise at all, so for them the figure is too high. Where housing and other prices rise faster than that, they buy less of a household\u2019s whole mix. "
-          "Every figure uses the prices of a typical household\u2019s mix of things; the site\u2019s top-income examples use a costlier mix of their own. Today\u2019s "
-          "safety net, which counts the value of food aid and Medicaid, fills income up to its level for everyone; an income floor a plan pays to adults is not applied to "
-          "retirees, as nowhere on the site; the model has no family size and no other health costs.")
+          "Every figure uses the prices of what the bottom half of households buys; the site\u2019s middle and top-income examples use costlier mixes of their own, and a reader with an income above the middle is told how much that would change the figure where the change is large. Today\u2019s "
+          "safety net, which counts the value of food aid and Medicaid, fills income up to its level for everyone; an income floor a plan pays to every adult tops up a retiree\u2019s "
+          "income too. A guaranteed job open to the whole workforce goes to readers who earned at least a full-time year at the federal minimum wage; below that, see the runs in which it is taken. The model has no family size and no other health costs.")
 def _pf_radio(name, opts):
     out = ""
     for i, (v, t) in enumerate(opts):
@@ -820,6 +820,7 @@ def switcher_data():
          "whens": whens, "cells": cells, "feels": feels, "buys": buys,
          "buys_note": "What it buys in 2040, against what the 2025 income bought: goods and services, ordinary housing, and ranked things (the house in the good school district), at the low and the high end.",
          "today": {k: usd(RESJ["site"]["feels_like_2026"]["base_2025_income_in_2026_dollars"][k]) for k in CLASSES if k in RESJ["site"]["feels_like_2026"]["base_2025_income_in_2026_dollars"]},
+         "today_text": {k: list(FY_TODAY[k]) for k in CLASSES if k in FY_TODAY},      # the household cards' wording, where "today" is not this person's own pay
          "feels_note": "Feels like: what a year's income would buy, in late-2026 dollars, of the mix of things the household buys now.",
          "note": "Each bar runs from the lowest to the highest result across every variant we ran. We do not report a middle, because we do not know the odds. The scale is logarithmic, so equal steps are equal multiples."}
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)

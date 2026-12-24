@@ -27,7 +27,7 @@
     }
     return h;
   }
-  function value(D, cv, sit, wage, h, alt) {
+  function value(D, cv, sit, wage, h, alt, elig) {      /* elig: the reader's pay, as typed, meets the guaranteed job's earnings line */
     var c = {}, y = D.y, rc = D.rc, a = 0, v;
     D.keys.forEach(function (k, n) { c[k] = cv[n]; });
     function nit(x) { return x + Math.max(c.floor_all - c.taper * x, 0); }
@@ -35,8 +35,10 @@
       var r = h.retirement;
       a = (r * rc + h.equity + h.business) * y.corp * c.corp + (h.home * y.home + h.other_re * y.other_re) * c.land + (r * (1 - rc) + h.cash) * y.cash;
     }
+    if ((sit === "working" || sit === "lost") && !(wage > 0)) sit = "never";
+    var fw = (wage >= D.jgmin || elig || alt === "jg") ? c.floor_work : 0;      /* the guaranteed job's earnings line, as in the model */
     var e = c.e * ((alt === "target" && (sit === "lost" || sit === "never")) ? c.mult : 1);
-    if (sit === "working") v = Math.max(nit(wage * c.widx * (1 - c.wtax) + e + a), c.floor_work, c.fl);
+    if (sit === "working") v = Math.max(nit(wage * c.widx * (1 - c.wtax) + e + a), fw, c.fl);
     else if (sit === "lost") {
       var tr = c.recent ? Math.min(D.ui[0] * wage, D.ui[1]) : 0;
       if (c.rho > 0 && (c.recent || !c.recent_only)) {
@@ -45,28 +47,33 @@
         tr = Math.max(tr, pl);
       }
       v = Math.max(nit(e + a + tr), c.floor_disp, c.fl);
-      if (!c.recent && c.widx_re > 0) v = Math.max(v, nit(wage * c.widx_re * (1 - c.wtax) + c.e + a), c.floor_work, c.fl);   // moved into the remaining work, if it pays more
+      if (!c.recent && c.widx_re > 0) v = Math.max(v, nit(wage * c.widx_re * (1 - c.wtax) + c.e + a), fw, c.fl);   // moved into the remaining work, if it pays more
     } else if (sit === "never") {
       v = Math.max(nit(e + a), c.fl);
-      if (alt === "jg") v = Math.max(v, c.floor_work);
-    } else v = Math.max(wage * c.bix + a + e, c.fl);
+      if (alt === "jg") v = Math.max(v, fw);
+    } else v = Math.max(nit(wage * c.bix + a + e), c.fl);
     return v / c.pb;
   }
   function today(D, wage, h) {      /* 2025 dollars: pay (or pension) plus what the savings earn at 2025 yields */
     var y = D.y, rc = D.rc, r = h.retirement;
     return wage + (r * rc + h.equity + h.business) * y.corp + h.home * y.home + h.other_re * y.other_re + (r * (1 - rc) + h.cash) * y.cash;
   }
+  /* the finder's figures use the bottom half's prices; for a reader above the middle, how much dearer the basket of the reader's own group is in this run */
+  function basket(D, inc, cv) {
+    var k = inc >= D.bk[1] ? "pt" : inc >= D.bk[0] ? "pm" : null;
+    return k ? { top: k === "pt", over: cv[D.keys.indexOf(k)] / cv[D.keys.indexOf("pb")] } : null;
+  }
   /* one number per plan for one future and one set of switches; and every run of that plan in that future */
   function person(D, inp, world, sw) {
     var path = D.start_path[world] || D.paths[world][0], cpi = D.cpi, out = {};
     var wage = inp.sit === "never" ? 0 : inp.inc / cpi, sav = inp.sav / cpi, home = inp.home === null ? null : inp.home / cpi;
     var h = hold(D, sav, inp.sit === "never" ? 0 : wage, inp.age, home);
-    var byd = {};
+    var byd = {}, elig = inp.sit !== "never" && inp.inc >= D.jgmin;      /* the federal minimum wage is a dollar figure that has not moved since 2025, so the line is read on the pay typed in */
     D.runs[path].forEach(function (r) {
       var pk = r[0];
       if (r[2] !== sw.cut || r[3] !== sw.take) return;
       var o = (byd[pk] || (byd[pk] = {}))[r[1]] || (byd[pk][r[1]] = {});
-      o["leak_" + r[4]] = value(D, r[6], inp.sit, wage, h, "") * cpi;
+      o["leak_" + r[4]] = value(D, r[6], inp.sit, wage, h, "", elig) * cpi;
     });
     Object.keys(byd).forEach(function (pk) {
       var o = out[pk] = { vlo: Infinity, vhi: -Infinity, nv: 0 };
@@ -78,11 +85,12 @@
     D.paths[world].forEach(function (p) {
       D.runs[p].forEach(function (r) {
         var o = out[r[0]], alts = r[5] ? ["", r[5]] : [""];
-        alts.forEach(function (al) { var v = value(D, r[6], inp.sit, wage, h, al) * cpi; o.lo = Math.min(o.lo, v); o.hi = Math.max(o.hi, v); o.n++; });
+        alts.forEach(function (al) { var v = value(D, r[6], inp.sit, wage, h, al, elig) * cpi; o.lo = Math.min(o.lo, v); o.hi = Math.max(o.hi, v); o.n++; });
       });
     });
     var startRun = D.runs[path].filter(function (r) { return r[0] === "none" && !r[2] && !r[3]; })[0];
-    return { plans: out, today: today(D, wage, h) * cpi, jobs: D.jobs[path], widx: startRun[6][D.keys.indexOf("widx")], widxre: startRun[6][D.keys.indexOf("widx_re")], path: path };
+    return { plans: out, today: today(D, wage, h) * cpi, jobs: D.jobs[path], widx: startRun[6][D.keys.indexOf("widx")], widxre: startRun[6][D.keys.indexOf("widx_re")], path: path,
+      basket: basket(D, today(D, wage, h), startRun[6]) };
   }
   W.PF_CALC = { mix: mix, hold: hold, value: value, today: today, person: person };
 
@@ -176,6 +184,7 @@
     var tog = el("label", { cls: "pf-toggle" }, [el("input", { type: "checkbox" }), " Show the worst and best of every run we tried"]);
     tog.firstChild.checked = showAll;
     tog.firstChild.addEventListener("change", function () { showAll = this.checked; tbl.classList.toggle("pf-show-all", showAll); });
+    if (P.basket && P.basket.over > 1.1) out.appendChild(el("p", { cls: "pf-ctx" }, ["These figures use the prices of what the bottom half of households buys. Yours is " + (P.basket.top ? "an income in the top 1 percent, and households there spend" : "an income above the middle, and households there spend") + " more on things whose price rises with everyone\u2019s income, such as a house in the most wanted school district. At the prices we use for " + (P.basket.top ? "the top 1 percent" : "all households between the middle and the top 1 percent") + ", your income in this future with no plan would feel like about " + usd(P.plans.none.one / P.basket.over) + " a year, not " + usd(P.plans.none.one) + ". The figure under every plan shrinks too, though not all by the same amount. Whose prices to use is our choice (", el("a", { href: "technical.html", text: "the technical write-up" }), ")."]));
     out.appendChild(tog); out.appendChild(tbl);
     var said2 = wname + ", 2040: no plan " + usd(P.plans.none.one) + " a year, one run, not a prediction. Every plan is in the table below.";
     if (said2 !== said) { said = said2; clearTimeout(sayT); sayT = setTimeout(function () { sum.textContent = said; }, 900); }      /* announced once typing pauses (r1-22) */

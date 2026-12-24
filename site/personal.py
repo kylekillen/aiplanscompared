@@ -15,7 +15,7 @@ TOL = 1e-5     # coefficients are stored to seven significant figures; the sampl
 
 def compact(PF):
     sc = PF["scf"]
-    return {"cpi": PF["cpi_2025_to_oct_2026"], "keys": PF["coefficient_names"], "y": PF["yields"], "rc": PF["retirement_share_in_company_shares"],
+    return {"cpi": PF["cpi_2025_to_oct_2026"], "keys": PF["coefficient_names"], "y": PF["yields"], "rc": PF["retirement_share_in_company_shares"], "jgmin": PF["job_guarantee_open_to_pay_from"], "bk": [PF["basket_groups_2025"]["middle_group_from"], PF["basket_groups_2025"]["top_1_percent_from"]],
             "ui": [PF["unemployment_insurance"]["rate"], PF["unemployment_insurance"]["cap"]], "paths": PF["paths"], "start_path": PF["starting_path"],
             "start": {"design": PF["starting_settings"]["design"], "design_cut": PF["starting_settings"]["design_if_program_cut"], "leak": PF["starting_settings"]["leakage"]},
             "runs": {p: [r[:6] + [r[6]] for r in rows] for p, rows in PF["runs"].items()},
@@ -53,8 +53,10 @@ def value(D, cv, sit, wage, h, alt=""):
     if h:
         r = h["retirement"]
         a = (r * rc + h["equity"] + h["business"]) * y["corp"] * c["corp"] + (h["home"] * y["home"] + h["other_re"] * y["other_re"]) * c["land"] + (r * (1 - rc) + h["cash"]) * y["cash"]
+    if sit in ("working", "lost") and wage <= 0: sit = "never"
+    fw = c["floor_work"] if (wage >= D["jgmin"] or alt == "jg") else 0.0
     e = c["e"] * (c["mult"] if (alt == "target" and sit in ("lost", "never")) else 1.0)
-    if sit == "working": v = max(nit(wage * c["widx"] * (1 - c["wtax"]) + e + a), c["floor_work"], c["fl"])
+    if sit == "working": v = max(nit(wage * c["widx"] * (1 - c["wtax"]) + e + a), fw, c["fl"])
     elif sit == "lost":
         tr = min(D["ui"][0] * wage, D["ui"][1]) if c["recent"] else 0.0
         if c["rho"] > 0 and (c["recent"] or not c["recent_only"]):
@@ -63,11 +65,11 @@ def value(D, cv, sit, wage, h, alt=""):
             tr = max(tr, pl)
         v = max(nit(e + a + tr), c["floor_disp"], c["fl"])
         if not c["recent"] and c.get("widx_re", 0.0) > 0:     # free entry: moved into the remaining work, if it pays more
-            v = max(v, nit(wage * c["widx_re"] * (1 - c["wtax"]) + c["e"] + a), c["floor_work"], c["fl"])
+            v = max(v, nit(wage * c["widx_re"] * (1 - c["wtax"]) + c["e"] + a), fw, c["fl"])
     elif sit == "never":
         v = max(nit(e + a), c["fl"])
-        if alt == "jg": v = max(v, c["floor_work"])
-    else: v = max(wage * c["bix"] + a + e, c["fl"])
+        if alt == "jg": v = max(v, fw)
+    else: v = max(nit(wage * c["bix"] + a + e), c["fl"])
     return v / c["pb"]
 
 def check(RES, personal_js):

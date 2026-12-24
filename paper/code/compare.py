@@ -33,6 +33,8 @@ RP = dict(
     AVOID_LEVY=None,    # avoidance of levies and share levies alone (None = CP["AVOID"])
     NET_K=1.0, NET_M=1.0,   # share of gross ordinary-capital / machine income that an income levy or an equity stake can reach (1 = gross, as in the first comparison)
     PRE2032=False,      # True: a standing levy slows the uncapped machine build from 2029, not only from 2032
+    LAND_AV=None,       # this change (GitHub issue 7): share of Altman's land charge collected (None = the same as his share levy, as in sections 13 to 15)
+    ALT_LAND_NET=False, # same card: True = the fund's stake earns only what the land charge leaves of company-owned land rent
     DECAY_STOPS_LEVY=False,  # True: in decay worlds an accruing share levy (Altman) stops accruing in DECAY_YEAR
 )
 ADULTS_C = 299.0        # READ (paper section 8 uses 299 million adults)
@@ -178,15 +180,26 @@ def svc_shift(wd):
 # the cap, set the pace.
 PERMIT_BIND = [os.environ.get("PLANS_PERMIT_BIND", "1") == "1"]
 _WCACHE = {}
+STAKE_PATH = [None]  # this change (GitHub issue 7): the stake a growing share levy (Altman) holds in each year.  When set, its drag on machine building and saving follows that year's stake; None = one average rate for every year, as in sections 13 to 15
+def altman_stake(sp, stops=False):
+    """Share of company equity Altman's fund holds in each year (READ: 2.5% of market value a year, paid in shares)."""
+    rt = sp.get("rate", 0.025); a0 = sp.get("t0", 2028)
+    return np.array([1 - (1 - rt) ** ((min(y, CP["DECAY_YEAR"]) if stops else y) - (a0 - 1)) if y >= a0 else 0.0 for y in YEARS])
+TM_FROM = [None]     # this change: the first year a plan's tax on machines applies, where that is later than 2032 (the tiers' stake starts only when unemployment triggers it); None = as before
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
-    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
+    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, None if STAKE_PATH[0] is None else tuple(np.round(STAKE_PATH[0], 6)), TM_FROM[0], PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
     if key in _WCACHE: return _WCACHE[key]
     spec = PACE_C[pname]; p = dict(spec["p"])
     if tauK > 0: p["s0"] = M.DEF["s0"] * (1 - tauK) ** CP["EPS"]
     if spec.get("paths") is not None: b, g_u, g_c = spec["paths"]()      # round 2 (2026-12-07): a world that states its own adoption and machine paths; default None changes nothing
     else: b, g_c = M.paths(spec["pace"], cap=4.0); _, g_u = M.paths(spec["pace"], cap=CP["G_UNCAPPED"])
-    g_u = np.where(YRS_C < (2029 if RP["PRE2032"] else 2032), g_u, 1 + (g_u - 1) * (1 - tauM) ** CP["EPS"])      # taxed machines are built more slowly when nothing caps them
+    g_u = np.where(YRS_C < max(2029 if RP["PRE2032"] else 2032, TM_FROM[0] or 0), g_u, 1 + (g_u - 1) * (1 - tauM) ** CP["EPS"])      # taxed machines are built more slowly when nothing caps them
     if spec.get("fab_bound") is not None: g_u = np.where(spec["fab_bound"], spec["paths"]()[1], g_u)     # Aschenbrenner's arc: in years fabs and power set the pace, a tax falls on the rent, not on how many get built
+    if STAKE_PATH[0] is not None:     # the same two rules, year by year
+        th_ = STAKE_PATH[0]; p["s0_path"] = M.DEF["s0"] * (1 - th_ * CP["cK"]) ** CP["EPS"]
+        g0_ = spec["paths"]()[1] if spec.get("paths") is not None else M.paths(spec["pace"], cap=CP["G_UNCAPPED"])[1]
+        gt_ = np.where(YRS_C < (2029 if RP["PRE2032"] else 2032), g0_, 1 + (g0_ - 1) * (1 - th_) ** CP["EPS"])
+        g_u = gt_ if spec.get("fab_bound") is None else np.where(spec["fab_bound"], g0_, gt_)
     g_cap = np.minimum(g_c, g_u)
     if cap and not decay: g = g_cap
     elif cap and decay: g = np.where(YRS_C < CP["DECAY_YEAR"], g_cap, g_u)
@@ -369,6 +382,8 @@ SCALE_C = 1e12 / (ADULTS_C * 1e6)
 # On by default since the owner's go (2026-12-08).  Env PLANS_ASSET_MIX=0 turns it off: every number as before the change.
 import csv
 ASSET_MIX = os.environ.get("PLANS_ASSET_MIX", "1") == "1"     # ON since 2026-12-08 (owner's go); env PLANS_ASSET_MIX=0 restores asset-less examples and one capital-income path
+AV_PATH = [None]      # this change: share of a growing share levy collected in each year (site_arm._site_run sets it for Altman's fund); None = one rate for the run
+_STAKE_TH = [None]
 _ZR_HOOK = [None]     # set by a site hook that taxes land (round 8 land part), read and cleared by run_plan
 def _zr_add(a): _ZR_HOOK[0] = np.asarray(a, float) + (0.0 if _ZR_HOOK[0] is None else _ZR_HOOK[0])
 def _dfa_housing_share():
@@ -593,6 +608,7 @@ def plan_taxes(sp):
         th = float(np.mean([(1 - (1 - sp.get("rate", 0.025)) ** (y - (sp.get("t0", 2028) - 1)) if y >= sp.get("t0", 2028) else 0.0) for y in range(2028, 2041)]))   # DERIVED: average stake over 2028-40 (0.12 at 2.5%)
         return (th * CP["cK"], th)
     if k == "levyubi": return (sp["tau"], sp["tau"])
+    if k == "tiers" and sp.get("rate_for_leak"): return (0.0, (sp.get("tier1_stake") or CP["TIER3_STAKE"]) * CP["LAM_AI"])     # this change (GitHub issue 6): the tiers' stake is a share levy on AI firms like Sanders'; before site 1.22 it neither leaked nor slowed machine building
     if k == "prime": return (sp["theta"] * CP["cK"], sp["theta"])
     return (0.0, 0.0)
 
@@ -600,7 +616,13 @@ CONSENSUS = None
 def run_plan(sp, pname, cap, decay, churn, stress=False):
     global CONSENSUS
     tK, tM = plan_taxes(sp)
-    wd = cmp_world(pname, cap, decay, tK, tM, stress)
+    if sp["kind"] == "altman" and RP["ALT_LAND_NET"]: STAKE_PATH[0] = altman_stake(sp, decay and RP["DECAY_STOPS_LEVY"]); tK = tM = 0.0     # site runs: year by year (above)
+    if sp["kind"] == "tiers" and tM > 0 and not sp.get("tier1_stake"):     # the stake exists only from the year the top tier switches on
+        u_ = cmp_world(pname, cap, decay, 0.0, 0.0, stress)["u"]; t3_ = next((t for t in range(TC) if u_[t] >= 0.15), None)
+        if t3_ is None: tM = 0.0
+        else: TM_FROM[0] = max(2032, YEARS[t3_])
+    try: wd = cmp_world(pname, cap, decay, tK, tM, stress)
+    finally: TM_FROM[0] = None; STAKE_PATH[0] = None
     if CONSENSUS is None: CONSENSUS = cmp_world("cowen", False, False)
     k = sp["kind"]; auction = bool(sp.get("auction")) and cap
     z = lambda: np.zeros(TC)
@@ -609,6 +631,7 @@ def run_plan(sp, pname, cap, decay, churn, stress=False):
     _ZR_HOOK[0] = None
     tgs = [_tg() for _ in range(TC)]; info = {}
     av = 1 - (CP["AVOID"] if RP["AVOID_LEVY"] is None else RP["AVOID_LEVY"])
+    if AV_PATH[0] is not None: av = AV_PATH[0]
     if k == "planA" and auction:
         take += wd["R"]; eq_cash += (M.DIV_SHARE if sp.get("div_share") is None else sp["div_share"]) * wd["R"]; aid += M.AID_SHARE * wd["R"]
     elif k == "stake":
@@ -637,9 +660,11 @@ def run_plan(sp, pname, cap, decay, churn, stress=False):
         th = np.array([1 - (1 - rt) ** (min(y, CP["DECAY_YEAR"]) - (a0 - 1) if (decay and RP["DECAY_STOPS_LEVY"]) else y - (a0 - 1)) if y >= a0 else 0.0 for y in YEARS])           # READ: 2.5% of market value a year, paid in shares
         inc = th * _class_income(wd, "index", False) * av
         land = (0.068 / 0.125) * wd["Zt"] * np.array(   # DERIVED: land is 6.8 of the 12.5 points of fixed-factor income (READ, section 5); Altman taxes land only
-[rt / (max(r_, 0.04) + rt) if y >= a0 else 0.0 for y, r_ in zip(YEARS, wd["r"])]) * av   # READ 2.5% of land value; DERIVED share of rent = t/(yield + t); ASSUMED yield = max(r, 4%)
+[rt / (max(r_, 0.04) + rt) if y >= a0 else 0.0 for y, r_ in zip(YEARS, wd["r"])]) * (av if RP["LAND_AV"] is None else RP["LAND_AV"])   # READ 2.5% of land value; DERIVED share of rent = t/(yield + t); ASSUMED yield = max(r, 4%)
         if sp.get("no_land"): land = land * 0.0                 # round 2: the fund run without its land levy; default changes nothing
         if sp.get("land_scale") is not None: land = land * sp["land_scale"]   # round 2 sensitivity: his land levy on the sourced land base; default None changes nothing
+        _STAKE_TH[0] = th * av     # read by a hook that adds a land tax of its own to this fund (round2_arm._mk_land_hook)
+        if RP["ALT_LAND_NET"]: inc = inc - th * av * CP["cZ"] * land      # the land charge is paid first and deducted, as a business deducts property tax (the composite's rule, site_arm._mk_land_part); cZ of land rent is earned by companies
         take += inc + land; eq_vest += inc; eq_cash += land                                              # READ: distributed "in dollars and company shares" into citizens' accounts
         zr += land / np.maximum((0.068 / 0.125) * wd["Zt"], 1e-12)
     elif k == "levyubi":

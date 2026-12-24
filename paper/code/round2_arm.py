@@ -54,6 +54,9 @@ def _mk_land_hook(rate, t0=None, net_of=0.0, worldwide=False):
             pool = eq_cash + aid
             home = (ADULTS_C / R2["WORLD_ADULTS_M"]) * (pool / M.US_TREATY_SHARE + lt / R2["US_SHARE_OF_WORLD_RENTS"])
             return take + lt, home, eq_vest, pool + lt - home, tgs
+        if sp["kind"] == "altman":     # this change (GitHub issue 7): the stake earns only what this tax leaves of company-owned rent, so the two never take more than the whole
+            adj = -_STAKE_TH[0] * CP["cZ"] * lt
+            return take + lt + adj, eq_cash + lt, eq_vest + adj, aid, tgs
         return take + lt, eq_cash + lt, eq_vest, aid, tgs
     return h
 

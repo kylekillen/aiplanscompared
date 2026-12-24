@@ -10,6 +10,7 @@ import re as _re
 
 _RP_SAVE = dict(RP); _ARCH_SAVE = dict(ARCH)
 RP["PERMIT_LAG"] = 1.0
+RP["ALT_LAND_NET"] = True      # this change (GitHub issue 7): Altman's stake and his land charge no longer tax the same dollar of company-owned land rent twice
 # Round 8 (2026-12-07): the land figure is corrected in the site's MAIN runs.  The model's
 # fixed factor (land, energy, materials) is calibrated to earn about 21% of income in 2025; published accounts measure 12.5%
 # (land rent 6.8%, READ the Plan A authors' explorer; energy 5.7% of GDP, READ EIA 2023).  From here on, in every world, a tax
@@ -78,6 +79,7 @@ _LR = sorted(float(k) for k in QC["levy_leakage_curve"]["none"]["central"])
 def site_levy_leak(rate, case, regime):
     """DERIVED: share of a levy uncollected, interpolated on the collectability arm's blended curve (authors'-pace base mix)."""
     if case is None or rate <= 0: return 0.0
+    if rate < _LR[0]: return float(blended(rate, case, regime, _wm, _wt))     # this change (GitHub issue 9): below the curve's first rate, its own formula (collect.py) instead of the first point held flat
     cur = QC["levy_leakage_curve"][regime][case]
     ys = [cur[k]["total_blended_authors_pace"] for k in sorted(cur, key=float)]
     return float(np.interp(rate, _LR, ys))
@@ -226,7 +228,7 @@ SP_OWN = {
                         for v in (SA["GARMAN_LOW"], SA["GARMAN_MID"], SA["GARMAN_HIGH"])],
     "wealth_fund": [("20% index fund bought 2027", PLANS["buy20early"]), ("20% index fund bought 2033", PLANS["buy20late"])],
     "openai_gift": [("5% of today's labs", PLANS["gift5"])],
-    "tiers":       [("as rendered in section 13", PLANS["tiers"]), ("with capital accounts seeded from 2027", dict(PLANS["tiers"], tier1_stake=CP["TIER3_STAKE"]))],
+    "tiers":       [("as rendered in section 13", dict(PLANS["tiers"], rate_for_leak=True)), ("with capital accounts seeded from 2027", dict(PLANS["tiers"], tier1_stake=CP["TIER3_STAKE"], rate_for_leak=True))],
     "bridge":      [("75% of the lost wage", PLANS["bridge"])],
     "ubs":         [("Prosperity 2030's added services as costed, cost rising with incomes, paid by a tax on capital income", _ubs(None, path=P2030_PATH)),
                     ("the same services paid by one flat charge on all income (our stand-in for National Contributions)", _ubs(None, path=P2030_PATH, fund="nc")),
@@ -339,6 +341,10 @@ def asset_income(hold, corp, land):
 
 exec(open(os.path.join(ROOT, "code", "rank_arm.py")).read())    # rank, spread, what it buys, feels-like dollars (adds keys only)
 
+def _floor_work(tg, wage):
+    """The guaranteed job's pay for someone whose 2025 pay was `wage`: the same rule as cmp_household (compare.py), open only to people
+    who earned at least floor_work_min in 2025 ."""
+    return tg.get("floor_work", 0.0) if wage >= tg.get("floor_work_min", 0.0) else 0.0
 def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
     """Astra round (2026-12-06).  The four asset-less examples, computed here and not in cmp_archetypes, with three changes:
     (1) the two "loses the job" examples lose it in every world: the year displacement passes 2 percent of the workforce, or
@@ -362,10 +368,10 @@ def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
                 y = float(_targeted(np.array([wage]), np.array([e + a]), e, t - td < 2, tg, fl)[0])
                 wre = work_pay(wd, t)["re"]       # free entry: two years after the job loss, the remaining work at the common pay less the re-entry loss, if it pays more
                 if t - td >= 2 and wre > 0:
-                    y = max(y, float(_nit(np.array([wage * wre * (1 - tg.get("wtax", 0.0)) + eqs[t] + a]), tg)[0]), tg.get("floor_work", 0.0), fl)
+                    y = max(y, float(_nit(np.array([wage * wre * (1 - tg.get("wtax", 0.0)) + eqs[t] + a]), tg)[0]), _floor_work(tg, wage), fl)
             else:
                 widx = work_pay(wd, t)["open"]    # free entry: the pay of open work, shared with everyone who moved into it
-                y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), tg.get("floor_work", 0.0), fl)     # wtax: a tax on wages
+                y = max(float(_nit(np.array([wage * widx * (1 - tg.get("wtax", 0.0)) + e + a]), tg)[0]), _floor_work(tg, wage), fl)     # wtax: a tax on wages
             path.append(y / wd["pidx_b"][t])
         out[nm] = np.array(path)
     return out, YEARS[min(td, TC - 1)], td0 is not None
@@ -374,9 +380,12 @@ def _site_run(sp, pace, decay, churn, lcase, stress=False):
     cap = _capped(sp); regime = SA["LEVY_REGIME_TREATY"] if cap else SA["LEVY_REGIME_NO_TREATY"]
     RP["AVOID_LEVY"] = site_levy_leak(_rate(sp), lcase, regime); RP["AVOID_PERMIT"] = site_permit_leak(lcase) if cap else 0.0
     RP["DECAY_STOPS_LEVY"] = bool(sp.get("decay_stops_levy")); CP["VEST_HOLDS"] = not sp.get("vest_cut")
+    RP["LAND_AV"] = 1 - SA["LAND_LEAK"].get(lcase, 0.0)      # Altman's land charge leaks as every other land tax on the site: rolls and exemptions, not shifting abroad
     _LCASE[0] = lcase      # round 8: the land and resource tax leaks in the same case as everything else in the run
-    res = run_plan(sp, pace, cap, decay, churn, stress)
-    _LCASE[0] = None
+    if sp["kind"] == "altman" and lcase is not None: AV_PATH[0] = 1 - np.array([site_levy_leak(float(v_), lcase, regime) for v_ in altman_stake(sp, decay and RP["DECAY_STOPS_LEVY"])])     # this change: what escapes follows the stake of the year
+    try: res = run_plan(sp, pace, cap, decay, churn, stress)
+    finally: AV_PATH[0] = None
+    _LCASE[0] = None; RP["LAND_AV"] = None
     RP["DECAY_STOPS_LEVY"] = False; CP["VEST_HOLDS"] = True
     return res
 
@@ -413,7 +422,9 @@ def site_one(sp, pace, decay, churn, lcase, stress=False):
     KI = np.maximum(wd["Yw"] - wd["W"] - res["take"], 0.0)
     keep = np.array([churn_keep(wd, t, churn) for t in range(len(KI))])     # owner's fix (2026-12-08): churn phases in with automation when CHURN_PHASE_IN (compare.py); 1.0 in 2025
     ss = SA["RET_SS"] * wd["benefit_ix"]      # Social Security keeps its buying power (compare.INDEX_BENEFITS, owner's call 11 Dec 2026)
-    if ASSET_MIX: cls["retiree"] = [((ss + asset_income(AM["HOLD"]["retiree"], corp_ix, land_ix) + eq) / pb / (SA["RET_SS"] + A0["retiree"]), "")]   # asset mix: Social Security plus what the typical retiree owns (mostly a home)
+    # this change (GitHub issue 3): a floor a plan pays to every adult (floor_all: the negative income tax, the tiers' top tier) reaches the
+    # retiree as it reaches every other adult in cmp_household; until site 1.22 the retiree line left it out
+    if ASSET_MIX: cls["retiree"] = [(np.array([float(_nit(np.array([v_]), res["tgs"][t_])[0]) for t_, v_ in enumerate(ss + asset_income(AM["HOLD"]["retiree"], corp_ix, land_ix) + eq)]) / pb / (SA["RET_SS"] + A0["retiree"]), "")]   # asset mix: Social Security plus what the typical retiree owns (mostly a home)
     else: cls["retiree"] = [((ss + SA["RET_SAVINGS_INCOME"] * (KI / KI_0) * keep + eq) / pb / RET_0, "")]
     t1 = np.full(TC, np.nan); t01 = np.full(TC, np.nan)
     ptop = wd["pidx_top"] if TOP_BASKET else wd["pidx"]     # the top groups' own basket (compare.TOP_BASKET, owner's call 11 Dec 2026)
@@ -525,7 +536,8 @@ ST = {"conventions": dict(permit_timing_lag_years=1.0, each_plan_runs_in_the_wor
       "matched_scale": dict(target_paid_to_households_share_of_GDP_2032_40=rnd(S_TPAY, 4), reference_world="authors' pace, cap binds, deal holds, old equity keeps value, one-year permit lag", sizing=SITE_SIZING),
       "leakage_used": {reg: {c: {f"{r:.2f}": rnd(site_levy_leak(r, c, reg), 3) for r in (0.05, 0.10, 0.25, 0.40)} for c in ("low", "central", "high")} for reg in ("none", "near-global")},
       "permit_leakage_used": {c: rnd(site_permit_leak(c), 3) for c in ("low", "central", "high")},
-      "effective_rate_used_for_leakage": {pk: {d: rnd(_rate(sp), 4) for d, sp in v} for pk, v in SP_OWN.items()},
+      "effective_rate_used_for_leakage": {pk: {d: rnd(_rate(sp), 4) for d, sp in v} for pk, v in SP_OWN.items() if pk != "altman"},
+      "altman_stake_by_year_used_for_leakage": {str(y_): rnd(float(v_), 4) for y_, v_ in zip(YEARS, altman_stake(PLANS["altman"]))},      # his stake grows every year, and so does what escapes (_site_run)
       "outcomes": {}, "fizzle_jobs_go_no_boom": {}}
 for pk in SP_OWN:
     ST["outcomes"][pk] = {"own_scale": {pl_: site_cell(SP_OWN[pk], pc_) for pl_, pc_ in SITE_PACES.items()},

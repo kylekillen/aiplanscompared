@@ -221,7 +221,8 @@
         out.textContent = "";
         var ctx = el("div", { cls: "sw-ctx" }, [el("h3", { text: C.label + " \u00b7 " + W.short })]);
         ctx.appendChild(el("p", {}, [el("b", { text: "The household. " }), C.definition]));
-        if (D.today && D.today[state.cls]) ctx.appendChild(el("p", { cls: "sw-today" }, [el("b", { text: "Today. " }), "About ", el("span", { cls: "fig", "data-key": "site/feels_like_2026/base_2025_income_in_2026_dollars/" + state.cls, "data-tag": "DERIVED", title: "DERIVED. results.json: site/feels_like_2026/base_2025_income_in_2026_dollars/" + state.cls, text: D.today[state.cls] }), " a year, in late-2026 dollars. " + (D.feels_note || "")]));
+        var tt = D.today_text && D.today_text[state.cls];     /* the household cards' wording, where the figure is not this person's own pay today */
+        if (D.today && D.today[state.cls]) ctx.appendChild(el("p", { cls: "sw-today" }, [tt ? tt[0] : el("b", { text: "Today. " }), tt ? "" : "About ", el("span", { cls: "fig", "data-key": "site/feels_like_2026/base_2025_income_in_2026_dollars/" + state.cls, "data-tag": "DERIVED", title: "DERIVED. results.json: site/feels_like_2026/base_2025_income_in_2026_dollars/" + state.cls, text: D.today[state.cls] }), tt ? tt[1] : " a year, in late-2026 dollars. " + (D.feels_note || "")]));
         var wp = el("p", {}, [el("b", { text: "The world. " }), W.label + ". "]);
         W.facts.forEach(function (f, i) { wp.appendChild(doc.createTextNode(f[0] + " ")); wp.appendChild(el("span", { cls: "fig", "data-key": f[2], "data-tag": "DERIVED", title: "DERIVED. results.json: " + f[2], text: f[1] })); wp.appendChild(doc.createTextNode(f[3] + (i < W.facts.length - 1 ? " " : ""))); });
         ctx.appendChild(wp);
