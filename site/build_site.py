@@ -533,10 +533,9 @@ FY_EXTRA = {   # said in plain view on the card, because the finder may send a r
 }
 PFR = RESJ["site"].get("personal_finder")
 PF_SITS = [("working", "Working, and I keep my job"), ("lost", "I lost my job, or expect to"), ("never", "I have never had a paid job"), ("retired", "Retired")]
-PF_START = ("Where the switches start is not a forecast or the likeliest case: we do not know the odds. Two of them start at the hopeful end for most readers: "
-            "Congress keeps the program, and today\u2019s owners keep their share of company income. The tax starts at the middle of our three cases for how much "
-            "escapes (every run includes the case where a large share does). Each plan starts in the first version we list for it (Citizens\u2019 Equity at its "
-            "middle size; with the program cut, Altman\u2019s fund stops new share grants); its other versions are shown beside it. Services are spread evenly, "
+PF_START = ("Where the switches start is not a forecast or the likeliest case: we do not know the odds. Payouts and company profits start at the hopeful end "
+            "for most readers, while taxes start at our middle avoidance case (every run also includes the case where a large share escapes). Each plan starts "
+            "in the first version we list for it (Citizens\u2019 Equity at its middle size); its other versions are shown beside it. Services are spread evenly, "
             "someone who never had a job does not take a guaranteed job, and the slow future follows its middle path; every run covers the rest.")
 PF_HOW = ("How to read this. Each figure is what one year of your income in 2040 would feel like: what it would buy, in late-2026 dollars, of the mix of things "
           "households buy now. It is one run of the model for your numbers, with the switches as set: a what-if, not a prediction. Flip a switch to see how much "
@@ -568,9 +567,12 @@ def finder():
          f'<div class="fy-q pf-wide"><label for="pf-sav">Savings and home equity, less debts</label><input id="pf-sav" type="text" inputmode="numeric" autocomplete="off" placeholder="dollars">'
          f'<button type="button" id="pf-typ" class="pf-typ">Fill in the median for households of my age and income</button></div>'
          f'<div class="fy-q pf-wide"><label for="pf-home">Of which home equity (optional)</label><input id="pf-home" type="text" inputmode="numeric" autocomplete="off" placeholder="blank: typical for your age and pay"></div>')
-    sw = (f'<fieldset class="pf-sw"><legend>The plan\u2019s program</legend>{_pf_radio("pf-cut", [("0", "Congress keeps it"), ("1", "A later Congress cuts it to a third from 2036")])}</fieldset>'
-          f'<fieldset class="pf-sw"><legend>The plan\u2019s tax, if it has one</legend>{_pf_radio("pf-leak", [("central", "A middling share escapes"), ("none", "None escapes")])}</fieldset>'
-          f'<fieldset class="pf-sw"><legend>Company income</legend>{_pf_radio("pf-take", [("0", "Today\u2019s owners keep their share"), ("1", "New firms take most of it")])}</fieldset>')
+    sw = (f'<fieldset class="pf-sw"><legend>The plan\u2019s payouts and caps</legend>{_pf_radio("pf-cut", [("0", "Congress keeps them as passed"), ("1", "A later Congress rolls them back in 2036")])}'
+          f'<p class="pf-subnote"><b>Rollback in 2036:</b> ongoing checks, wage bridges, floors, and services drop to a third; compute caps and permit dividends end; already-vested shares stay intact (Altman\u2019s fund stops issuing new shares); and taxes stay in place except the National Contributions version of Universal Basic Services (UCL Institute for Global Prosperity).</p></fieldset>'
+          f'<fieldset class="pf-sw"><legend>The plan\u2019s tax or levy</legend>{_pf_radio("pf-leak", [("central", "A fifth to a third escapes"), ("none", "All of it is collected")])}'
+          f'<p class="pf-subnote"><b>When tax escapes:</b> revenue is lost to avoidance, exemptions, and offshoring (about a fifth on land taxes, a quarter on permits, and up to three-eighths on AI-firm levies). Payouts shrink with revenue; owners keep the uncollected share; borrowed or untaxed plans (OpenAI\'s Public Wealth Fund, Negative Income Tax, Job Guarantee) are unaffected.</p></fieldset>'
+          f'<fieldset class="pf-sw"><legend>Future company profits</legend>{_pf_radio("pf-take", [("0", "Today\u2019s companies keep their share"), ("1", "New firms take up to four-fifths")])}'
+          f'<p class="pf-subnote"><b>When new firms take over:</b> returns shrink on your stocks, business equity, and most of your retirement account (home equity, cash, and bonds are untouched), and fixed-stake funds (the OpenAI gift and the Public Wealth Fund) lose payout. Standing share levies and taxes follow the new firms.</p></fieldset>')
     return (f'<section class="fy" id="find-yourself" aria-labelledby="fy-h">'
             f'<h2 id="fy-h" class="fy-h">Find yourself, or someone you care about</h2>'
             f'<p class="fy-lede" hidden data-js-only>Type your own numbers, in today\u2019s dollars. The model works out what each plan would give you in 2040, in each of five futures. Your answers stay in this browser.</p>'
