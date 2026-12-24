@@ -34,7 +34,7 @@ RP = dict(
     NET_K=1.0, NET_M=1.0,   # share of gross ordinary-capital / machine income that an income levy or an equity stake can reach (1 = gross, as in the first comparison)
     PRE2032=False,      # True: a standing levy slows the uncapped machine build from 2029, not only from 2032
     LAND_AV=None,       # this change (GitHub issue 7): share of Altman's land charge collected (None = the same as his share levy, as in sections 13 to 15)
-    ALT_LAND_NET=False, # same card: True = the fund's stake earns only what the land charge leaves of company-owned land rent
+    ALT_LAND_NET=False, # same change: True = the fund's stake earns only what the land charge leaves of company-owned land rent
     DECAY_STOPS_LEVY=False,  # True: in decay worlds an accruing share levy (Altman) stops accruing in DECAY_YEAR
 )
 ADULTS_C = 299.0        # READ (paper section 8 uses 299 million adults)
@@ -179,6 +179,38 @@ def svc_shift(wd):
 # It changes no published figure (the cap binds from 2032 in every published world); it matters where fabs and power, not
 # the cap, set the pace.
 PERMIT_BIND = [os.environ.get("PLANS_PERMIT_BIND", "1") == "1"]
+# What a plan's borrowing costs (this change, GitHub issue 8; a named sensitivity, OFF in every published run: CROWD, MSLOW and
+# FUND_SPREAD are None).  In the published runs whatever a plan pays out beyond what it collects is borrowed, and the borrowing slows
+# nothing.  Here the plan's EXTRA debt (its debt less the debt of the same world with no plan) has two costs:
+#   - each dollar of extra deficit, interest included, takes BORROW kappa dollars out of investment in ordinary capital that year.  READ
+#     Huntley (2014, CBO Working Paper 2014-02): "for each dollar's increase in the federal deficit, the effect on investment ranges
+#     from a decrease of 15 cents to a decrease of 50 cents, with a central estimate of a decrease of 33 cents", and a lower deficit
+#     has about the opposite effect ("approximately symmetric"), so a plan that borrows less than no plan gains a little capital;
+#   - each percentage point of extra debt over income raises the interest rate on the debt by BORROW slope.  READ Neveu and Schafer
+#     (2024, CBO Working Paper 2024-05): 2 basis points; READ Laubach (2009): 3 to 4; READ Engen and Hubbard (2004): about three.
+# ASSUMED: rules measured on small changes in debt hold for very large ones; no default, no tax rise and no spending cut follows;
+# the lenders' interest income is not counted for any household.  The path is found by iteration in borrow_arm.py.
+CROWD = [None]            # share of output taken out of ordinary investment, by year (a tuple)
+MSLOW = [None]            # the high setting: machine building (growth of the fleet, uncapped path) scaled by year (a tuple)
+FUND_SPREAD = [None]      # a bought fund: what its own purchase adds to the Treasury's rate, by year (an array)
+# Hidden machines under a cap (same change, GitHub issue 9; a named variant, OFF in every published run: HIDDEN and HIDDEN_MODE are
+# None).  The published household runs take a flat share off permit revenue, worked out in the explosive world, and leave output as if
+# every machine obeyed the cap.  Here the hidden fleet is followed year by year with the collectability arm's own model
+# (collect.illicit_path: a share of new machines is built off the books, some are found and seized, the rest multiply), and its output
+# counts.  Modes: "same" = the same first-year evasion in every world; "binds" = that evasion scaled by how much machine growth the cap
+# removes, against the authors' pace (ASSUMED, linear: zero where the cap removes nothing, one where it holds 8 times a year to 4);
+# "fixed" = as "binds", with the cap at Plan A's literal four times a year in every world instead of scaled down with the pace.
+HIDDEN = [None]           # (leakage case, mode) of the run in progress; set and cleared by site_arm._site_run
+HIDDEN_MODE = [None]
+def hidden_growth(spec, g_cap, decay):
+    """(growth of the whole fleet, hidden ones included; the hidden fleet's record).  Hidden machines grow toward the untaxed, uncapped path."""
+    case, mode = HIDDEN[0]
+    _, g_free = M.paths(spec["pace"], cap=CP["G_UNCAPPED"]); i = ix(2032)
+    w = 1.0 if mode == "same" else float(np.clip((g_free[i] - g_cap[i]) / (CP["G_UNCAPPED"] - 4.0), 0.0, 1.0))
+    if w <= 0.0: return g_cap, dict(legal=np.ones(TC), xs=np.zeros(TC), seed=0.0)
+    rho = PM["RHO"] * w ** (1.0 / PM["RHO_EXP"])          # the first-year share is proportional to rho ** RHO_EXP, so this scales it by w
+    gt, legal, xs = illicit_path(g_cap, g_free, case, "near-global", rho, 2032, CP["DECAY_YEAR"] if decay else None)
+    return gt, dict(legal=legal, xs=xs, seed=permit_seed(rho, case))
 _WCACHE = {}
 STAKE_PATH = [None]  # this change (GitHub issue 7): the stake a growing share levy (Altman) holds in each year.  When set, its drag on machine building and saving follows that year's stake; None = one average rate for every year, as in sections 13 to 15
 def altman_stake(sp, stops=False):
@@ -187,7 +219,7 @@ def altman_stake(sp, stops=False):
     return np.array([1 - (1 - rt) ** ((min(y, CP["DECAY_YEAR"]) if stops else y) - (a0 - 1)) if y >= a0 else 0.0 for y in YEARS])
 TM_FROM = [None]     # this change: the first year a plan's tax on machines applies, where that is later than 2032 (the tiers' stake starts only when unemployment triggers it); None = as before
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
-    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, None if STAKE_PATH[0] is None else tuple(np.round(STAKE_PATH[0], 6)), TM_FROM[0], PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""))
+    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, None if STAKE_PATH[0] is None else tuple(np.round(STAKE_PATH[0], 6)), TM_FROM[0], PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""), CROWD[0], MSLOW[0], HIDDEN[0])
     if key in _WCACHE: return _WCACHE[key]
     spec = PACE_C[pname]; p = dict(spec["p"])
     if tauK > 0: p["s0"] = M.DEF["s0"] * (1 - tauK) ** CP["EPS"]
@@ -200,7 +232,11 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
         g0_ = spec["paths"]()[1] if spec.get("paths") is not None else M.paths(spec["pace"], cap=CP["G_UNCAPPED"])[1]
         gt_ = np.where(YRS_C < (2029 if RP["PRE2032"] else 2032), g0_, 1 + (g0_ - 1) * (1 - th_) ** CP["EPS"])
         g_u = gt_ if spec.get("fab_bound") is None else np.where(spec["fab_bound"], g0_, gt_)
-    g_cap = np.minimum(g_c, g_u)
+    if CROWD[0] is not None: p["crowd_path"] = CROWD[0]                                  # this change: what the plan's extra borrowing takes out of investment
+    if MSLOW[0] is not None: g_u = 1 + (g_u - 1) * np.array(MSLOW[0])                   # same change, high setting only: machine building slows with it
+    if cap and HIDDEN[0] is not None and HIDDEN[0][1] == "fixed": g_c = np.where(YRS_C < 2032, g_c, 4.0)     # same change: the cap as Plan A states it, four times a year in every world
+    g_cap = np.minimum(g_c, g_u); hid = None
+    if cap and HIDDEN[0] is not None: g_cap0 = g_cap; g_cap, hid = hidden_growth(spec, g_cap, decay)
     if cap and not decay: g = g_cap
     elif cap and decay: g = np.where(YRS_C < CP["DECAY_YEAR"], g_cap, g_u)
     else: g = g_u
@@ -219,9 +255,10 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
     R = np.zeros(TC)
     if cap:
         oh = M.run_growth(b, g_cap, p) if decay else o                              # decay is unanticipated: permits priced on the cap-holds path
-        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"], binds=(g_cap < g_u - 1e-6) if PERMIT_BIND[0] else None)["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
+        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"], binds=((g_cap if hid is None else g_cap0) < g_u - 1e-6) if PERMIT_BIND[0] else None)["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
         if decay: R[YRS_C >= CP["DECAY_YEAR"]] = 0.0
-    wd["R"] = R
+        if hid is not None: R = R * hid["legal"] * (1 - LV["capture"][HIDDEN[0][0]]); wd["xs"] = hid["xs"]; wd["hid_seed"] = hid["seed"]     # this change: only machines on the books pay, less the permits given away
+    wd["R"] = R; wd["sv"] = o["s"]      # the run's own saving rate, after its taxes
     wd["churn_phase"] = churn_phase(b)
     wd["d"] = D_EARLY.copy() if stress else (spec["d"](b) if spec.get("d") is not None else displaced_share(b))     # round 2: a world may state its own job-loss path
     wd["no_entry"] = bool(spec.get("no_entry")) or bool(stress)      # the jobs-go-no-boom case's premise is that the displaced stay out; free entry: a world whose job-loss path already says who is left without work
@@ -579,7 +616,7 @@ def _mv(wd, inc, t0, erp=None):
     """Market value at Jan-1 of YEARS[t0] of an income stream: later years discounted at the model return + ERP, 2040 capitalised at TERMINAL_PE."""
     v = 0.0; disc = 1.0
     for t in range(t0, TC):
-        disc *= 1 + max(wd["r"][t], 0.02) + (CP["ERP"] if erp is None else erp); v += inc[t] / disc
+        disc *= 1 + max(wd["r"][t], 0.02) + (CP["ERP"] if erp is None else (erp[t] if isinstance(erp, np.ndarray) else erp)); v += inc[t] / disc
     return v + CP["TERMINAL_PE"] * inc[-1] / disc
 
 PLANS = {
@@ -644,7 +681,7 @@ def run_plan(sp, pname, cap, decay, churn, stress=False):
             # The purchase is debt-financed.  The public keeps the share phi of the stake's income that is left after the
             # debt is served, with service spread in proportion to income: phi = 1 - price / (value of the income at the
             # Treasury's rate).  phi < 0 means the fund overpaid and the Treasury covers the difference.
-            safe = _mv(wd, inc, s, erp=0.0); phi = 1 - P / max(safe, 1e-9); net = phi * inc
+            safe = _mv(wd, inc, s, erp=0.0 if FUND_SPREAD[0] is None else FUND_SPREAD[0]); phi = 1 - P / max(safe, 1e-9); net = phi * inc
             info["price_paid_T"] = P; info["market_value_in_this_world_T"] = _mv(wd, inc, s); info["value_at_treasury_rate_T"] = safe; info["share_of_stake_income_kept"] = phi
             inc = np.maximum(net, 0.0); extra += np.maximum(-net, 0.0)
         take += inc
@@ -668,7 +705,7 @@ def run_plan(sp, pname, cap, decay, churn, stress=False):
         take += inc + land; eq_vest += inc; eq_cash += land                                              # READ: distributed "in dollars and company shares" into citizens' accounts
         zr += land / np.maximum((0.068 / 0.125) * wd["Zt"], 1e-12)
     elif k == "levyubi":
-        lv = sp["tau"] * (wd["Mi"] * RP["NET_M"] + wd["Ki"] * RP["NET_K"] + wd["Zt"]) * (YRS_C >= sp.get("t0", 2029)) * av
+        lv = sp["tau"] * (wd["Mi"] * (1.0 - wd["xs"] if "xs" in wd else 1.0) * RP["NET_M"] + wd["Ki"] * RP["NET_K"] + wd["Zt"]) * (YRS_C >= sp.get("t0", 2029)) * av
         take += lv; eq_cash += lv
         zr += sp["tau"] * (YRS_C >= sp.get("t0", 2029)) * av
     elif k == "tiers":

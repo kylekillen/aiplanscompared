@@ -326,6 +326,85 @@ assert _A["change_points_tool"] > _A["all_wealth_change_points_tool"] > _A["tool
 assert _A["company_income_loss_below_top1_tool_percent"] > _A["tool_below_top1_share_loss_percent"], "wealth drift: our loss below the top no longer larger than the calculator's"
 assert _A["change_points_tool"] > _A["tool_change_points"] and _A["top1_share_of_company_wealth_twice"] < _A["top1_share_of_company_wealth_churn_end"], "wealth drift: full-strength comparisons"
 
+# What borrowing costs, and hidden machines under a cap: two sections before "Do the bottlenecks stay bottlenecks?" (keys from paper/code/borrow_arm.py and hidden_arm.py)
+_BCD = get("site/borrowing_costs"); _HMD = get("site/hidden_machines")
+def _bcN(path, f="x", tag="DERIVED"): return N(f"site/borrowing_costs/{path}", f, tag)
+def _hmN(path, f="x", tag="DERIVED"): return N(f"site/hidden_machines/{path}", f, tag)
+L["huntley_2014"] = "https://www.cbo.gov/publication/45140"
+L["neveu_2024"] = "https://www.cbo.gov/publication/60314"
+L["laubach_2009"] = "https://doi.org/10.1162/JEEA.2009.7.4.858"
+L["engen_2004"] = "https://www.nber.org/papers/w10681"
+L["gh_issue_8"] = "https://github.com/kylekillen/aiplanscompared/issues/8"
+L["gh_issue_9"] = "https://github.com/kylekillen/aiplanscompared/issues/9"
+_BC4 = (("little_happens", "Little happens"), ("fast", "Fast"), ("very_fast", "Very fast"), ("explosive", "Explosive"))
+_BC5 = _BC4 + (("fizzle", "Jobs go, no boom"),)
+_BC3C = ("median_worker", "entry_worker", "no_assets")
+_BCM = max((v, wl, pk) for wl, _ in _BC4 for pk, v in _BCD["output_lost_2040"]["central"][wl].items())      # the largest loss among the ranked versions, main worlds
+def _bc_table():
+    rows = ["| World | Plan | Main run | Middle setting | Harsh setting | Output lost, middle | Output lost, harsh |", "|---|---|---|---|---|---|---|"]
+    def row(lab, name, pk, i=None):
+        v = (lambda n: f"runs/{n}/{lab[0]}/{pk}") if i is None else (lambda n: f"designs/{n}/{lab[0]}/{pk}/{i}")
+        o = (lambda n: f"output_lost_2040/{n}/{lab[0]}/{pk}") if i is None else (lambda n: f"designs_output_lost_2040/{n}/{lab[0]}/{pk}/{i}")
+        rows.append(f"| {lab[1]} | {name} | " + " | ".join(_bcN(v(n) + "/households/median_worker", "num") for n in ("off", "central", "high")) + " | " + " | ".join(_bcN(o(n), "pct") for n in ("central", "high")) + " |")
+    for wl in (_BC5[1], _BC5[2], _BC5[3]):
+        row(wl, "%%CD%%", "pick"); row(wl, "Altman's fund", "altman"); row(wl, "Land and resource tax", "land_tax"); row(wl, "Public Wealth Fund", "wealth_fund"); row(wl, "Income floor, larger, rising with average income", "nit", 3); row(wl, "Job guarantee, open to all, rising with average income", "job_guarantee", 2)
+    row(_BC5[4], "%%CD%%", "pick"); row(_BC5[4], "Altman's fund", "altman"); row(_BC5[4], "The wage bridge on its own", "bridge")
+    return "\n".join(rows) + "\n"
+def _hm_table():
+    rows = ["| World | Plan A, main run | Plan A, hidden machines counted | Plan G, main run | Plan G, hidden machines counted | Our design with a cap, main run | Our design with a cap, hidden machines counted | Output added by hidden machines, Plan A |", "|---|---|---|---|---|---|---|---|"]
+    for wl, lab in _BC4:
+        rows.append(f"| {lab} | " + " | ".join(_hmN(f"runs/high/{n}/{wl}/{pk}/households/median_worker", "num") for pk in ("planA", "planG", "safety_pick") for n in ("off", "binds")) + f" | {_hmN(f'output_added_2040/high/binds/{wl}/planA', 'pct')} |")
+    return "\n".join(rows) + "\n"
+# the verdicts the two sections state
+_F1, _F4 = _BCD["first_place"], _BCD["first_four"]
+for _n in ("low", "central", "before_interest"): assert _F1[_n] == _F1["off"] and _F4[_n] == _F4["off"], f"borrowing {_n}: first place or first four changed"
+_d1 = {(wl, c): _F1["high"][wl][c] for wl in _F1["off"] for c in _F1["off"][wl] if _F1["high"][wl][c] != _F1["off"][wl][c]}
+assert _d1 == {("fast", "median_worker"): ["land_tax", "pick"], ("very_fast", "median_worker"): ["land_tax", "planG"], ("explosive", "no_assets"): ["land_tax"]} and _F1["off"]["explosive"]["no_assets"] == ["pick"], ("borrowing high: first-place changes", _d1)
+_hl = sorted(((v, k) for k, v in _BCD["output_lost_2040"]["high"]["explosive"].items() if k not in _BCD["unranked"]), reverse=True)
+assert [k for _, k in _hl[:2]] == ["wealth_fund", "pick"], ("borrowing high: largest explosive losses", _hl[:3])
+def _bh(n, wl, pk, c, i=None): x = _BCD["runs" if i is None else "designs"][n][wl][pk]; return float((x if i is None else x[i])["households"][c])
+def _btop(n, wl, c): return max((float(r["households"][c]), p) for p, r in _BCD["runs"][n][wl].items() if p not in _BCD["unranked"])
+for _n in ("low", "central", "high"):
+    if _n != "low":
+        assert _bh(_n, "fast", "job_guarantee", "entry_worker", 2) > _btop(_n, "fast", "entry_worker")[0] and _bh(_n, "fast", "nit", "no_assets", 3) > _btop(_n, "fast", "no_assets")[0], "borrowing: generous versions in the fast world"
+        assert _bh(_n, "very_fast", "job_guarantee", "median_worker", 2) > _btop(_n, "very_fast", "median_worker")[0], "borrowing: generous job guarantee in the very fast world"
+assert _bh("central", "very_fast", "nit", "median_worker", 3) > _btop("central", "very_fast", "median_worker")[0] and _btop("high", "very_fast", "median_worker")[1] == "land_tax", "borrowing: generous floor in the very fast world"
+assert _BCD["paired"]["off"]["explosive"]["displaced_professional"]["in_2040"]["high"] > 1.02 and _BCD["paired"]["off"]["explosive"]["displaced_professional"]["in_2040"]["low"] < 0.98, "borrowing: explosive professional no longer mixed both ways in the main run"
+assert 0 < _BCM[0] < 0.03 and _BCM[1:] == ("explosive", "pick"), ("borrowing: largest central loss in the main worlds", _BCM)
+def _bv(k, n, wl, pk, i=None): x = _BCD[k][n][wl][pk]; return float((x if i is None else x[i])["households"]["median_worker"])
+assert "twice the poverty line rising" in _BCD["designs"]["off"]["fast"]["nit"][3]["design"] and "rising with income per adult" in _BCD["designs"]["off"]["fast"]["job_guarantee"][2]["design"], "borrowing: design order changed"
+assert abs(_bv("designs", "off", "fast", "nit", 3) / _bv("runs", "off", "fast", "pick") - 1) < 0.01 and _bv("designs", "central", "fast", "nit", 3) < 0.98 * _bv("runs", "central", "fast", "pick"), "borrowing: the floor and the composite in the fast world"
+for _pk, _i in (("nit", 3), ("job_guarantee", 2)):
+    _tp = {n: max(float(r["households"]["median_worker"]) for p, r in _BCD["runs"][n]["explosive"].items() if p not in _BCD["unranked"]) for n in ("central", "high")}
+    assert _bv("designs", "central", "explosive", _pk, _i) > _tp["central"] and _bv("designs", "high", "explosive", _pk, _i) < 0.5 * _tp["high"], f"borrowing: explosive {_pk}"
+    assert _BCD["designs_output_lost_2040"]["high"]["explosive"][_pk][_i] > 0.9 and abs(_BCD["designs_output_lost_2040"]["central"]["very_fast"][_pk][_i]) < 0.005, f"borrowing: output lost {_pk}"
+assert sorted(map(tuple, _BCD["paired_readings_changed"]["central"])) == sorted((w, "displaced_professional", "in_2040", "mixed or within 2 percent", "Altman's fund ahead in every paired run") for w in ("little_happens", "fast")), "borrowing: paired verdicts, middle setting"
+assert sorted((x[0], x[1], x[2]) for x in _BCD["paired_readings_changed"]["high"]) == sorted([(w, "displaced_professional", "in_2040") for w in ("little_happens", "fast", "explosive")] + [("explosive", "displaced_professional", "in_2035"), ("fizzle", "median_worker", "in_2040")]), "borrowing: paired verdicts, harsh setting"
+for _w in ("little_happens", "fast"): assert 0.98 <= _BCD["paired"]["off"][_w]["displaced_professional"]["in_2040"]["high"] < 1, "borrowing: Altman's fund no longer ahead in every run before the charge"
+for _n in ("off", "central", "high"):
+    for _w in ("very_fast", "explosive"): assert _BCD["paired"][_n][_w]["displaced_professional"]["worst_year_2028_40"]["low"] > 1.02, "borrowing: the professional's worst year"
+_HF = _HMD["first_place"]; _HR = _HMD["ranks"]
+for _n in ("off", "binds"):
+    assert _HF["high"][_n]["fast"]["no_assets"] == ["nit"] and _HF["high"][_n]["fizzle"]["no_assets"] == ["nit", "tiers"] and all(_HF["high"][_n][w]["median_worker"] == ["land_tax", "pick"] for w in ("little_happens", "fast")), "hidden machines: first places with a lot of evasion"
+assert all(_HF["central"]["off"][w][c] == ["pick"] for w, c in (("fast", "no_assets"), ("fizzle", "no_assets"), ("little_happens", "median_worker"), ("fast", "median_worker"))), "hidden machines: first places in the main ranking"
+for _w in ("little_happens", "fast", "very_fast", "explosive", "fizzle"): assert _bh("central", _w, "nit", "no_assets", 3) > _btop("central", _w, "no_assets")[0], f"borrowing: generous floor, no work or savings {_w}"
+_pe = {n: _BCD["paired"][n]["explosive"]["median_worker"]["in_2040"] for n in ("off", "high")}
+assert _pe["high"]["reading"] == _pe["off"]["reading"] == "mixed or within 2 percent" and _pe["high"]["middle"] < 0.98 < _pe["off"]["middle"], "borrowing: explosive middle adult against Altman's fund"
+for _cs in ("central", "high"):
+    for _n in ("binds", "fixed"):
+        for _w in _HF[_cs]["off"]:
+            for _c in _BC3C: assert set(_HF[_cs]["off"][_w][_c]) <= set(_HF[_cs][_n][_w][_c]), f"hidden machines: a plan loses first place {_cs} {_n} {_w} {_c}"
+_hd = lambda cs: sorted((w, c) for w in _HF[cs]["off"] for c in _BC3C if _HF[cs]["binds"][w][c] != _HF[cs]["off"][w][c])
+assert _hd("central") == [("very_fast", "entry_worker")] and _hd("high") == sorted(("very_fast", c) for c in _BC3C) and all(_HF["high"]["binds"]["very_fast"][c] == ["land_tax", "planG"] for c in _BC3C), "hidden machines: Plan G in the very fast world"
+for _w, _c in (("little_happens", "median_worker"), ("fast", "entry_worker")): assert _HR["high"]["binds"][_w][_c]["planG"] <= 4 < _HR["high"]["off"][_w][_c]["planG"], "hidden machines: Plan G no longer moves into the first four"
+for _cs in ("central", "high"):
+    for _n in ("binds", "fixed"):
+        for _w in _HR[_cs][_n]: assert _HR[_cs][_n][_w]["median_worker"]["planA"] > 4, "hidden machines: Plan A reaches the first four"
+for _w in ("little_happens", "fast"):
+    assert _HR["central"]["fixed"][_w]["median_worker"]["planG"] == 2 and _HR["high"]["fixed"][_w]["median_worker"]["planG"] == 1, "hidden machines: Plan G with the literal cap"
+    for _cs in ("central", "high"):
+        for _pk in ("planA", "planG"): assert _HMD["runs"][_cs]["fixed"][_w][_pk]["permit_money_share_of_income_2032_40"] == 0, "hidden machines: permits no longer worthless under the literal cap"
+
 SG_HOW = f"""### How easily can one task stand in for another?
 
 Every world above rests on a number most readers never see: how easily the economy can make do with more of one kind of work when another kind is scarce. Economists call it the elasticity of substitution between tasks. If it is high, machines that do most tasks can carry the economy, and the few tasks left to people hold little back. If it is low, the tasks people still do become bottlenecks: the economy grows only as fast as they allow, and the people who do them keep a large share of income.
@@ -425,6 +504,60 @@ The top 1 percent's share of company wealth in 2040, and the middle adult's inco
 **Who loses.** In the faster worlds, everyone below the top 1 percent who owns company shares, funds or a pension loses: the middle adult, the retiree, the professional who loses the job. In the little-happens world the losses are about one percent or less, because by 2040 the drift has barely begun there. The adult with no work or savings owns none of it and is unchanged; the entry-level worker owns almost none and changes by less than half a percent. With no plan, the middle adult ends 2040 {_wdN('loss_vs_published/tool/very_fast/median_worker_none', 'pct0')} lower in the very fast world, where income from what people own is nearly all the income there is, {_wdN('loss_vs_published/tool/explosive/median_worker_none', 'pct')} lower in the explosive world, {_wdN('loss_vs_published/tool/fast/median_worker_none', 'pct')} lower in the fast world, and about one percent or less in the little-happens world. The retiree with no plan ends {_wdN('loss_vs_published/tool/explosive/retiree_none', 'pct0')} lower in the explosive world, where company income per dollar owned has grown so much that it outweighs Social Security. With twice the drift those two losses grow to {_wdN('loss_vs_published/twice/very_fast/median_worker_none', 'pct0')} and about half. The top 1 percent's share of all income with no plan rises in the very fast world from {_wdN('ineq_2040/off/very_fast/none/top1', 'pct0')} to {_wdN('ineq_2040/tool/very_fast/none/top1', 'pct0')}, against {_wdN('churn_end/ineq_2040/very_fast/none/top1', 'pct0')} when new firms take a growing share. In the very fast world %%CD%% softens the loss, because it takes part of what capital earns before it reaches any owner and pays it out equally: the middle adult's loss comes to {_wdN('middle_adult_loss_in_2025_incomes/tool/very_fast/pick')} of their 2025 income under it, against {_wdN('middle_adult_loss_in_2025_incomes/tool/very_fast/none')} with no plan, a fall of {_wdN('loss_vs_published/tool/very_fast/median_worker_pick', 'pct')} in a much larger income.
 
 **Which plans lead.** With the drift and with twice the drift, the same four plans lead for the middle adult and the entry-level worker in every world, and for the adult with no work or savings in the three faster worlds (in the little-happens world many plans tie for that household below the first three, as in our main runs). One change among the four, for the middle adult: in the very fast world Plan G draws level with the land and resource tax in first place (the two were already close). Lower down, some plans trade places. This is a named sensitivity, run on the same worlds; every other figure on the site leaves it out.
+
+### What does borrowing cost?
+
+In our main runs, a plan that pays out more than it collects borrows the difference, and the borrowing slows nothing. A plan paid for by a tax on companies or capital income is charged for the growth the tax costs. That is uneven, and it flatters whatever is borrowed: all of the negative income tax and the job guarantee, a wage bridge on its own, the benefits in the triggered tiers, the share purchase in the Public Wealth Fund, and the wage bridge inside %%CD%%. This section charges for borrowing. The question came from [a report on our public code]({L['gh_issue_8']}).
+
+**The two charges.** First, when the government borrows more, some savings that would have paid for buildings and equipment go into government bonds instead. A Congressional Budget Office paper estimates that in the long run each extra dollar of deficit lowers private investment at home by between {R('cbo_crowding_low', 'num')} and {R('cbo_crowding_high', 'num')} cents, with a central estimate of {R('cbo_crowding_central', 'num')} ([Huntley, 2014]({L['huntley_2014']})). That is what is left after people save more and more money comes in from abroad. Second, more debt raises long-term interest rates. A later paper from the same office puts the rise at {R('cbo_debt_rate_slope_bp', 'num')} hundredths of a percentage point for each point of debt relative to national income ([Neveu and Schafer, 2024]({L['neveu_2024']})); Thomas Laubach found {R('laubach_debt_rate_slope_low_bp', 'num')} to {R('laubach_debt_rate_slope_high_bp', 'num')} ([2009]({L['laubach_2009']})), and Eric Engen and Glenn Hubbard about {R('engen_hubbard_debt_rate_slope_bp', 'num')}, with some of their estimates not clearly different from zero ([2004]({L['engen_2004']})). The three papers measure slightly different long-term rates.
+
+We charge each plan only for its extra debt: the gap between its debt, as a share of national income, and the debt in the same world with no plan. In a year when a plan narrows that gap, investment rises by the same rule.
+
+**The settings.** The middle one uses the Budget Office's {R('cbo_crowding_central', 'num')} cents and {R('cbo_debt_rate_slope_bp', 'num')} hundredths of a point. The mild one uses {R('cbo_crowding_low', 'num')} cents and the same interest rule; it changes no first place, and we do not show it. The harsh one uses {R('cbo_crowding_high', 'num')} cents and {R('laubach_debt_rate_slope_high_bp', 'num')} hundredths, and adds two assumptions of our own, chosen to be severe: borrowing slows the building of machines as much as it slows other investment, and buying shares for a public fund crowds out investment like any other borrowing. A plan whose cap already holds machines back is spared most of the first, which favors Plan A, Plan G and our design with a cap. In the mild and middle settings the purchase itself crowds out nothing, because the people who sell the shares have the money to invest again. That favors the Public Wealth Fund.
+
+The middle adult's income in 2040 as a multiple of 2025, and the national output lost in 2040:
+
+{_bc_table()}
+**In the middle setting, most plans lose little.** We rank each plan by one version of it. In the four main worlds no ranked version loses more than {_bcN(f'output_lost_2040/central/{_BCM[1]}/{_BCM[2]}', 'pct')} of 2040 output. That largest loss is our own design's, in the explosive world. The plan in first place is the same as in our main runs, and so are the first four, for the middle adult, the entry-level worker and the adult with no work or savings, in every world.
+
+**Where jobs go and no boom comes, borrowing costs more.** There the wage bridge on its own loses {_bcN('output_lost_2040/central/fizzle/bridge', 'pct')} of 2040 output in the middle setting and {_bcN('output_lost_2040/high/fizzle/bridge', 'pct')} in the harsh one. The job guarantee loses {_bcN('output_lost_2040/central/fizzle/job_guarantee', 'pct')} and {_bcN('output_lost_2040/high/fizzle/job_guarantee', 'pct')}, and %%CD%% {_bcN('output_lost_2040/central/fizzle/pick', 'pct')} and {_bcN('output_lost_2040/high/fizzle/pick', 'pct')}.
+
+**The generous versions pay the most, and still often come out ahead.** Two versions we do not rank by promise payments that rise with average income: a larger income floor, and a job guarantee open to everyone in the workforce. In the explosive world they lose {_bcN('designs_output_lost_2040/central/explosive/nit/3', 'pct')} and {_bcN('designs_output_lost_2040/central/explosive/job_guarantee/2', 'pct')} of output in the middle setting, and nearly all of the boom in the harsh one. In the fast world the floor is level with %%CD%% for the middle adult in our main run and falls behind it in the middle setting. But in the very fast and explosive worlds both stay ahead of every ranked plan for the middle adult in the middle setting. The harsh one reverses that in the explosive world. In the very fast world the job guarantee stays ahead even there: {_bcN('designs/high/very_fast/job_guarantee/2/households/median_worker', 'num')} times today's income, against {_bcN('runs/high/very_fast/land_tax/households/median_worker', 'num')} for the best ranked plan. For the adult with no work or savings the floor beats every ranked plan in every world in the middle setting, our own design included.
+
+**The harsh setting hurts our own design.** In the explosive world %%CD%% loses {_bcN('output_lost_2040/high/explosive/pick', 'pct0')} of 2040 output there. Only the Public Wealth Fund, at {_bcN('output_lost_2040/high/explosive/wealth_fund', 'pct0')}, loses more among the ranked plans. For the adult with no work or savings in that world, the land and resource tax, which loses less, passes %%CD%% and takes first place. For the middle adult, the land and resource tax draws level with %%CD%% in the fast world, and Plan G draws level with the land and resource tax in the very fast one.
+
+**Our choice against Altman's fund.** We also compare the two run by run, with the charge on both sides. For the professional who loses the job, in the little-happens and fast worlds, Altman's fund was already ahead in 2040 in every paired run, but by less than two percent in some, which we call mixed. In the middle setting it is ahead by two percent or more in all of them. In the harsh setting that is also true in the explosive world, where before the order went both ways; and where jobs go with no boom, our design's lead for the middle adult in 2040 narrows to within two percent in some runs. For the middle adult in the explosive world the order stays mixed, but in the harsh setting Altman's fund is ahead in the typical run. In the very fast and explosive worlds that professional's worst year is still better under our design in every paired run, in the middle and harsh settings alike.
+
+**How sure.** Not very, for five reasons.
+
+- These rules were measured on changes in debt far smaller than some here, and they describe the long run. We apply them in full at once, which overstates the early cost.
+- In our model the interest rate on the debt equals the growth rate. In the explosive world that makes interest on earlier borrowing most of the charge: {_bcN('runs/central/explosive/pick/interest_share_of_extra_deficit_2040', 'pct0')} of the extra deficit in 2040 for %%CD%%. That works against the plans that borrow. If interest is left out of the crowding out, the loss for %%CD%% there falls from {_bcN('output_lost_2040/central/explosive/pick', 'pct')} to {_bcN('output_lost_2040/before_interest/explosive/pick', 'pct')}, and the loss for the generous job guarantee falls from {_bcN('designs_output_lost_2040/central/explosive/job_guarantee/2', 'pct')} to {_bcN('designs_output_lost_2040/before_interest/explosive/job_guarantee/2', 'pct')}.
+- We model no default, no tax increase and no spending cut to pay the debt down, and we do not subtract what would be owed to lenders abroad. Both favor the plans that borrow.
+- In some runs, mostly in the harsh setting, the charge is larger than all ordinary investment for several years. We stop it there, so those losses are smaller than the rule alone would give.
+- We do not count the interest as income to the people here who hold the bonds. That works against those plans.
+
+This is a separate run. Every other figure on the site leaves it out.
+
+### What if hidden machines add output?
+
+Three plans here limit how many machines may be built and sell permits for them: Plan A, Plan G, and our design with a cap added. Some builders will cheat. In our main runs the cheating costs those plans permit money and does nothing else: the hidden machines produce nothing. The share lost was worked out for the explosive world, and we use it in every world. Both are shortcuts, as [a report on our public code]({L['gh_issue_9']}) pointed out. A hidden machine still makes things. And where machines would hardly grow faster than the limit anyway, there is little reason to hide one.
+
+So we ran these plans again, using the model from our separate study of how much tax escapes. It follows the hidden machines year by year: some are found and seized, and the rest build more. What they make now counts as output. How many builders cheat at the start depends on how much growth the limit takes away: none where it takes away nothing, and the full share where it holds machines that would multiply eight times a year to four. The straight line between those points is our assumption. In these runs, more cheating also means more of every other plan's taxes escape.
+
+The middle adult's income in 2040 as a multiple of 2025, with a lot of cheating, in our main run and with hidden machines counted:
+
+{_hm_table()}
+**Where the boom is explosive, a lot of cheating undoes much of the cap.** With a middling amount of cheating, output in 2040 under Plan A is {_hmN('output_added_2040/central/binds/explosive/planA', 'pct')} higher than if every machine obeyed. With a lot of it, hidden machines are {_hmN('runs/high/binds/explosive/planA/hidden_share_of_machines/2040', 'pct0')} of all machines by 2040 and output is {_hmN('output_added_2040/high/binds/explosive/planA', 'pct0')} higher. That is still only {_hmN('runs/high/binds/explosive/planA/output_over_no_cap_2040', 'pct0')} of what it would be with no cap. The cap on our own design gives way in the same manner. The middle adult does better for it. The adult with no work or savings under Plan A, who lives on the permit money, does worse: {_hmN('runs/high/binds/explosive/planA/households/no_assets', 'num')} times today's income, not {_hmN('runs/high/off/explosive/planA/households/no_assets', 'num')}. And the added output comes from machines nobody inspects, which is what the cap was meant to prevent. It is not a point in the cap's favor.
+
+**Where growth is slower, less escapes, for a while.** With a lot of cheating, our main run leaves a plan with a cap {_hmN('runs/high/off/little_happens/planA/permit_money_over_no_evasion', 'pct0')} of its permit money from 2032 to 2040, in every world. Here Plan A keeps {_hmN('runs/high/binds/little_happens/planA/permit_money_over_no_evasion', 'pct0')} where little happens, {_hmN('runs/high/binds/fast/planA/permit_money_over_no_evasion', 'pct0')} in the fast world and {_hmN('runs/high/binds/very_fast/planA/permit_money_over_no_evasion', 'pct0')} in the very fast one. Incomes move only a little, because permits bring in little money in the two slower worlds. And hidden machines multiply: in the very fast world, by 2040 alone, Plan A keeps only {_hmN('runs/high/binds/very_fast/planA/permit_money_over_no_evasion_2040', 'pct')}, less than in our main run.
+
+**Which plans lead.** Counting hidden machines takes first place from no plan. A lot of tax escaping does, with or without hidden machines. Our main ranking uses a middling amount. With a lot, %%CD%% loses first place for the adult with no work or savings: to the income floor in the fast world, and to the income floor and the triggered tiers where jobs go and no boom comes. For the middle adult it is tied with the land and resource tax where little happens and in the fast world.
+
+What hidden machines change is Plan G's place. In the very fast world Plan G, just behind the land and resource tax in our main runs, draws level with it: for the entry-level worker with a middling amount of cheating, and for the middle adult and the adult with no work or savings too with a lot. With a lot of cheating, Plan G also moves into the first four for the middle adult where little happens and for the entry-level worker in the fast world. Plan A does not reach the first four for the middle adult in any world.
+
+**If the limit does not bend to the world.** In the slower worlds we scale the cap to each world's pace, so that it always holds something back. Plan A as written lets machines multiply four times a year. We ran that too. Where little happens and in the fast world that limit is looser than the pace machines would keep anyway, so it slows nothing and permits sell for nothing. Plan A then has nothing to pay out. Plan G still has its tax, and without a cap slowing growth its middle adult ends level with the land and resource tax: tied for second with a middling amount of cheating, and tied for first with a lot, when %%CD%% also loses more of its tax.
+
+This is a separate run. Every other figure on the site leaves it out.
 
 ### Do the bottlenecks stay bottlenecks?
 

@@ -379,12 +379,13 @@ def _site_arch(wd, eqs, tgs, mult=None, ainc=None, people=None, keep=False):
 def _site_run(sp, pace, decay, churn, lcase, stress=False):
     cap = _capped(sp); regime = SA["LEVY_REGIME_TREATY"] if cap else SA["LEVY_REGIME_NO_TREATY"]
     RP["AVOID_LEVY"] = site_levy_leak(_rate(sp), lcase, regime); RP["AVOID_PERMIT"] = site_permit_leak(lcase) if cap else 0.0
+    if HIDDEN_MODE[0] is not None and cap and lcase is not None: HIDDEN[0] = (lcase, HIDDEN_MODE[0]); RP["AVOID_PERMIT"] = 0.0     # this change: the flat share is replaced by the hidden fleet's own path (off in every published run)
     RP["DECAY_STOPS_LEVY"] = bool(sp.get("decay_stops_levy")); CP["VEST_HOLDS"] = not sp.get("vest_cut")
     RP["LAND_AV"] = 1 - SA["LAND_LEAK"].get(lcase, 0.0)      # Altman's land charge leaks as every other land tax on the site: rolls and exemptions, not shifting abroad
     _LCASE[0] = lcase      # round 8: the land and resource tax leaks in the same case as everything else in the run
     if sp["kind"] == "altman" and lcase is not None: AV_PATH[0] = 1 - np.array([site_levy_leak(float(v_), lcase, regime) for v_ in altman_stake(sp, decay and RP["DECAY_STOPS_LEVY"])])     # this change: what escapes follows the stake of the year
     try: res = run_plan(sp, pace, cap, decay, churn, stress)
-    finally: AV_PATH[0] = None
+    finally: AV_PATH[0] = None; HIDDEN[0] = None
     _LCASE[0] = None; RP["LAND_AV"] = None
     RP["DECAY_STOPS_LEVY"] = False; CP["VEST_HOLDS"] = True
     return res
@@ -844,5 +845,7 @@ exec(open(os.path.join(ROOT, "code", "induced_arm.py")).read())     # bottleneck
 exec(open(os.path.join(ROOT, "code", "arc_arm.py")).read())         # Aschenbrenner's arc: a named variant of the explosive world (adds site/aschenbrenner_arc only)
 exec(open(os.path.join(ROOT, "code", "svc_arm.py")).read())         # the rich's spending buys human services: a named variant (adds site/human_services only)
 exec(open(os.path.join(ROOT, "code", "drift_arm.py")).read())       # wealth drifts to the top as returns rise: a named sensitivity (adds site/wealth_drift only)
+exec(open(os.path.join(ROOT, "code", "borrow_arm.py")).read())      # what a plan's borrowing costs : a named sensitivity (adds site/borrowing_costs only)
+exec(open(os.path.join(ROOT, "code", "hidden_arm.py")).read())      # hidden machines under a cap (same change, GitHub issue 9): a named variant (adds site/hidden_machines only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

@@ -1,15 +1,15 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-18",
+ "generated": "2026-12-24",
  "counts": {
-  "sources": 81,
-  "sources_with_claims": 75,
-  "claims": 235,
+  "sources": 85,
+  "sources_with_claims": 79,
+  "claims": 243,
   "by_redistribution": {
-   "copyrighted-link-only": 55,
+   "copyrighted-link-only": 57,
    "open-license": 7,
    "unclear-link-only": 2,
-   "public-domain-us-gov": 17
+   "public-domain-us-gov": 19
   }
  },
  "sources": [
@@ -2496,6 +2496,119 @@
     {
      "id": "aidtool_only_some_own",
      "value": null
+    }
+   ]
+  },
+  {
+   "id": "huntley-2014",
+   "title": "The Long-Run Effects of Federal Budget Deficits on National Saving and Private Domestic Investment",
+   "author": "Jonathan Huntley, Congressional Budget Office, Working Paper 2014-02",
+   "url": "https://www.cbo.gov/publication/45140",
+   "fetch_url": "https://web.archive.org/web/2026id_/https://www.cbo.gov/sites/default/files/113th-congress-2013-2014/workingpaper/45140-NSPDI_workingPaper_1.pdf",
+   "saved_file": "debt-crowding/huntley-2014-cbo.txt",
+   "sha256": "f2deff00f326c1d52e38d6ed8071b16c4463acf8bea99b376018bb2303513fc6",
+   "bytes": 26755,
+   "original_file": "debt-crowding/huntley-2014-cbo.pdf",
+   "original_sha256": "400b39f121079d8186f18b4e90625ecd0dacc6d2173e42721e13d7159aa4f611",
+   "retrieved": "2026-12-24",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "public-domain-us-gov",
+   "group": "Borrowing and interest rates",
+   "fetch": "pdf",
+   "note": "Read for how much a dollar of deficit lowers domestic investment in the long run; sets the low, central and high settings of the borrowing-cost sensitivity (compare.py CROWD).",
+   "claims": [
+    {
+     "id": "cbo_crowding_central",
+     "value": 33
+    },
+    {
+     "id": "cbo_crowding_low",
+     "value": 15
+    },
+    {
+     "id": "cbo_crowding_high",
+     "value": 50
+    },
+    {
+     "id": "cbo_crowding_symmetric",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "neveu-schafer-2024",
+   "title": "Revisiting the Relationship Between Debt and Long-Term Interest Rates",
+   "author": "Andre R. Neveu and Jeffrey Schafer, Congressional Budget Office, Working Paper 2024-05",
+   "url": "https://www.cbo.gov/publication/60314",
+   "fetch_url": "https://web.archive.org/web/2026id_/https://www.cbo.gov/system/files/2024-12/60314-DSIR-WP.pdf",
+   "saved_file": "debt-crowding/neveu-schafer-2024-cbo.txt",
+   "sha256": "38b9b1d962512db3cffadc77a149f2d1885132d193288cc691e2068a638ae814",
+   "bytes": 83258,
+   "original_file": "debt-crowding/neveu-schafer-2024-cbo.pdf",
+   "original_sha256": "76d317e889a4067409e77f631aa9004cc69146af49f19405bf04a49ff11dc6fe",
+   "retrieved": "2026-12-24",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "public-domain-us-gov",
+   "group": "Borrowing and interest rates",
+   "fetch": "pdf",
+   "note": "Read for how far each point of debt over income raises long-run interest rates; sets the rate slope in the low and central settings.",
+   "claims": [
+    {
+     "id": "cbo_debt_rate_slope_bp",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "laubach-2009",
+   "title": "New Evidence on the Interest Rate Effects of Budget Deficits and Debt (abstract)",
+   "author": "Thomas Laubach, Journal of the European Economic Association 7(4), 2009, 858-885",
+   "url": "https://ideas.repec.org/a/tpr/jeurec/v7y2009i4p858-885.html",
+   "saved_file": "debt-crowding/laubach-2009-abstract.html",
+   "sha256": "3bf6ab108b0b71b0e6387e2e626990f959daf2d3cd810764b0387deb36c7c10b",
+   "bytes": 32996,
+   "retrieved": "2026-12-24",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Borrowing and interest rates",
+   "fetch": "html",
+   "note": "Read for the range of the debt and interest-rate slope; its top sets the high setting.",
+   "claims": [
+    {
+     "id": "laubach_debt_rate_slope_low_bp",
+     "value": 3
+    },
+    {
+     "id": "laubach_debt_rate_slope_high_bp",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "engen-hubbard-2004",
+   "title": "Federal Government Debts and Interest Rates",
+   "author": "Eric Engen and R. Glenn Hubbard, NBER Working Paper 10681, 2004",
+   "url": "https://www.nber.org/papers/w10681",
+   "fetch_url": "https://web.archive.org/web/2026id_/https://www.nber.org/system/files/working_papers/w10681/w10681.pdf",
+   "saved_file": "debt-crowding/engen-hubbard-2004-w10681.txt",
+   "sha256": "7e1460a5037c7f0c4de6598e719ccd64b1a073a5c12294db38e8d0838e11be16",
+   "bytes": 145610,
+   "original_file": "debt-crowding/engen-hubbard-2004-w10681.pdf",
+   "original_sha256": "f1140ad0f9af60bc5e4d66c702c03498e8efad8845a8811efb1d861763001f34",
+   "retrieved": "2026-12-24",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "Borrowing and interest rates",
+   "fetch": "pdf",
+   "note": "Read as a check on the size of the debt and interest-rate slope.",
+   "claims": [
+    {
+     "id": "engen_hubbard_debt_rate_slope_bp",
+     "value": 3
     }
    ]
   }

@@ -63,5 +63,14 @@ _READ += [
  ("mrr_grow_fortunes", None, "mrr-2022/UG.txt", r"households\s+receive\s+a\s+higher\s+return\s+to\s+their\s+assets\s+and\s+grow\s+their\s+fortunes\s+more\s+rapidly"),
  ("mrr_slow_transition", None, "mrr-2022/UG.txt", r"it\s+cannot\s+generate\s+rapid\s+transition\s+dynamics\s+of\s+top\s+income\s+inequality"),
  ("moll_saving_considerable_debate", None, "moll-2026/AIDP.txt", r"Wealthy\s+households\s+may\s+also\s+save\s+a\s+larger\s+share\s+of\s+their\s+incomes[\s\S]{0,120}?there\s+is\s+considerable\s+debate\s+about\s+this\s+point"),
+ # what a plan's borrowing costs (compare.py CROWD)
+ ("cbo_crowding_central", 33, "debt-crowding/huntley-2014-cbo.txt", r"15\s+cents\s+to\s+a\s+decrease\s+of\s+50\s+cents,\s+with\s+a\s+central\s+estimate\s+of\s+a\s+decrease\s+of\s+33\s+cents"),
+ ("cbo_crowding_low", 15, "debt-crowding/huntley-2014-cbo.txt", r"15\s+cents\s+to\s+a\s+decrease\s+of\s+50\s+cents,\s+with\s+a\s+central\s+estimate\s+of\s+a\s+decrease\s+of\s+33\s+cents"),
+ ("cbo_crowding_high", 50, "debt-crowding/huntley-2014-cbo.txt", r"15\s+cents\s+to\s+a\s+decrease\s+of\s+50\s+cents,\s+with\s+a\s+central\s+estimate\s+of\s+a\s+decrease\s+of\s+33\s+cents"),
+ ("cbo_crowding_symmetric", None, "debt-crowding/huntley-2014-cbo.txt", r"decreases\s+in\s+federal\s+deficits\s+are\s+approximately\s+symmetric\s+to\s+the\s+effect\s+of\s+increases"),
+ ("cbo_debt_rate_slope_bp", 2, "debt-crowding/neveu-schafer-2024-cbo.txt", r"raises\s+average\s+long-run\s+interest\s+rates\s+by\s+2\s+basis\s+points"),
+ ("laubach_debt_rate_slope_low_bp", 3, "debt-crowding/laubach-2009-abstract.html", r"3\s+to\s+4\s+basis\s+points\s+for\s+the\s+debt/GDP\s+ratio"),
+ ("laubach_debt_rate_slope_high_bp", 4, "debt-crowding/laubach-2009-abstract.html", r"3\s+to\s+4\s+basis\s+points\s+for\s+the\s+debt/GDP\s+ratio"),
+ ("engen_hubbard_debt_rate_slope_bp", 3, "debt-crowding/engen-hubbard-2004-w10681.txt", r"long-term\s+real\s+rate\s+of\s+interest\s+by\s+about\s+three\s+basis\s+points"),
  ("moll_returns_risky_assets", None, "moll-2026/AIDP.txt", r"if\s+capital\s+supply\s+is\s+not\s+perfectly\s+elastic,\s+automation\s+increases\s+returns\s+to\s+wealth\s+more\s+broadly.especially\s+on\s+risky\s+assets.disproportionately\s+benefiting\s+wealthy\s+households\s+that\s+hold\s+these\s+assets"),
 ]

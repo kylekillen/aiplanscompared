@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-18",
- "count": 235,
+ "generated": "2026-12-24",
+ "count": 243,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1883,6 +1883,70 @@
    "found_in_saved_text": true,
    "context": "for capital and poten- tially increasing returns to wealth (Moll et al., 2022). Wealthy households may also save a larger share of their incomes and therefore accumulate wealth more rapidly, further in- creasing wealth inequality, though there is considerable debate about this point (Straub, 2019; Mian et al., 2025; Fagereng et al., 2025). Looking ahead: Ca",
    "saved_sha256": "556a668cd99017e1b04910d9147b39bd6e3abcdb7cd69ae25b3f14775fb1d01f"
+  },
+  "cbo_crowding_central": {
+   "value": 33,
+   "file": "sources/debt-crowding/huntley-2014-cbo.txt",
+   "pattern": "15\\s+cents\\s+to\\s+a\\s+decrease\\s+of\\s+50\\s+cents,\\s+with\\s+a\\s+central\\s+estimate\\s+of\\s+a\\s+decrease\\s+of\\s+33\\s+cents",
+   "found_in_saved_text": true,
+   "context": "ease in the federal deficit, the effect on investment ranges from a decrease of 15 cents to a decrease of 50 cents, with a central estimate of a decrease of 33 cents. Introduction The Congressional Budget Office’s (CBO’s) estimates of the econo",
+   "saved_sha256": "f2deff00f326c1d52e38d6ed8071b16c4463acf8bea99b376018bb2303513fc6"
+  },
+  "cbo_crowding_low": {
+   "value": 15,
+   "file": "sources/debt-crowding/huntley-2014-cbo.txt",
+   "pattern": "15\\s+cents\\s+to\\s+a\\s+decrease\\s+of\\s+50\\s+cents,\\s+with\\s+a\\s+central\\s+estimate\\s+of\\s+a\\s+decrease\\s+of\\s+33\\s+cents",
+   "found_in_saved_text": true,
+   "context": "ease in the federal deficit, the effect on investment ranges from a decrease of 15 cents to a decrease of 50 cents, with a central estimate of a decrease of 33 cents. Introduction The Congressional Budget Office’s (CBO’s) estimates of the econo",
+   "saved_sha256": "f2deff00f326c1d52e38d6ed8071b16c4463acf8bea99b376018bb2303513fc6"
+  },
+  "cbo_crowding_high": {
+   "value": 50,
+   "file": "sources/debt-crowding/huntley-2014-cbo.txt",
+   "pattern": "15\\s+cents\\s+to\\s+a\\s+decrease\\s+of\\s+50\\s+cents,\\s+with\\s+a\\s+central\\s+estimate\\s+of\\s+a\\s+decrease\\s+of\\s+33\\s+cents",
+   "found_in_saved_text": true,
+   "context": "ease in the federal deficit, the effect on investment ranges from a decrease of 15 cents to a decrease of 50 cents, with a central estimate of a decrease of 33 cents. Introduction The Congressional Budget Office’s (CBO’s) estimates of the econo",
+   "saved_sha256": "f2deff00f326c1d52e38d6ed8071b16c4463acf8bea99b376018bb2303513fc6"
+  },
+  "cbo_crowding_symmetric": {
+   "value": null,
+   "file": "sources/debt-crowding/huntley-2014-cbo.txt",
+   "pattern": "decreases\\s+in\\s+federal\\s+deficits\\s+are\\s+approximately\\s+symmetric\\s+to\\s+the\\s+effect\\s+of\\s+increases",
+   "found_in_saved_text": true,
+   "context": "with a central estimate of 33 cents. CBO’s estimates of the long-run effects of decreases in federal deficits are approximately symmetric to the effect of increases, so in CBO’s analysis a dollar’s decrease in federal deficits raises domestic i",
+   "saved_sha256": "f2deff00f326c1d52e38d6ed8071b16c4463acf8bea99b376018bb2303513fc6"
+  },
+  "cbo_debt_rate_slope_bp": {
+   "value": 2,
+   "file": "sources/debt-crowding/neveu-schafer-2024-cbo.txt",
+   "pattern": "raises\\s+average\\s+long-run\\s+interest\\s+rates\\s+by\\s+2\\s+basis\\s+points",
+   "found_in_saved_text": true,
+   "context": "centage-point increase in the projected ratio of debt to gross domestic product raises average long-run interest rates by 2 basis points (bps). The agency refers to that estimated relationship as the debt sensitivity",
+   "saved_sha256": "38b9b1d962512db3cffadc77a149f2d1885132d193288cc691e2068a638ae814"
+  },
+  "laubach_debt_rate_slope_low_bp": {
+   "value": 3,
+   "file": "sources/debt-crowding/laubach-2009-abstract.html",
+   "pattern": "3\\s+to\\s+4\\s+basis\\s+points\\s+for\\s+the\\s+debt/GDP\\s+ratio",
+   "found_in_saved_text": true,
+   "context": "is points per percentage point increase in the projected deficit/GDP ratio, and 3 to 4 basis points for the debt/GDP ratio. Under plausible assumptions the parameter estimates are shown to be consistent",
+   "saved_sha256": "3bf6ab108b0b71b0e6387e2e626990f959daf2d3cd810764b0387deb36c7c10b"
+  },
+  "laubach_debt_rate_slope_high_bp": {
+   "value": 4,
+   "file": "sources/debt-crowding/laubach-2009-abstract.html",
+   "pattern": "3\\s+to\\s+4\\s+basis\\s+points\\s+for\\s+the\\s+debt/GDP\\s+ratio",
+   "found_in_saved_text": true,
+   "context": "is points per percentage point increase in the projected deficit/GDP ratio, and 3 to 4 basis points for the debt/GDP ratio. Under plausible assumptions the parameter estimates are shown to be consistent",
+   "saved_sha256": "3bf6ab108b0b71b0e6387e2e626990f959daf2d3cd810764b0387deb36c7c10b"
+  },
+  "engen_hubbard_debt_rate_slope_bp": {
+   "value": 3,
+   "file": "sources/debt-crowding/engen-hubbard-2004-w10681.txt",
+   "pattern": "long-term\\s+real\\s+rate\\s+of\\s+interest\\s+by\\s+about\\s+three\\s+basis\\s+points",
+   "found_in_saved_text": true,
+   "context": "valent to one percent of GDP, all else equal, would be expected to increase the long-term real rate of interest by about three basis points, though one specification suggests a larger impact, while some estimates are no",
+   "saved_sha256": "7e1460a5037c7f0c4de6598e719ccd64b1a073a5c12294db38e8d0838e11be16"
   }
  }
 }

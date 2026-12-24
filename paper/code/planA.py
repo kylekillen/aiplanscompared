@@ -150,7 +150,8 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         s = min(0.6, (q["s0"] if q.get("s0_path") is None else q["s0_path"][t]) * max(r / r0, 0.05) ** q["s_eta"])
         for k, v in zip(("Y", "K", "N", "r", "sZ", "sK", "sN", "sH", "s"), (Y, K, N, r, sZ, sK, sN, sH, s)):
             out[k].append(v)
-        K = (1 - q["dK"]) * K + s * Y
+        if q.get("crowd_path") is None: K = (1 - q["dK"]) * K + s * Y
+        else: K = (1 - q["dK"]) * K + max(s - q["crowd_path"][t], 0.0) * Y      # this change: a plan's extra borrowing takes this share of output out of investment (never below zero); None in every published run
         N = N * gN_path[t]
         A *= (1 + q["gA"])
         if zf is not None: pass
