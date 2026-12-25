@@ -164,8 +164,8 @@ The source documents themselves are not shipped, for copyright reasons. Without 
 We would rather be corrected than believed.
 
 - **Issues.** Use one of the forms: correct how a plan is described, propose a plan we missed, challenge an assumption, or report a bug. Name the page and the figure; the key in `results.json` is better still.
-- **Pull requests.** Read `CONTRIBUTING.md` first. In short: one claim per pull request, a source for every new number, the right tag, results regenerated with `make`, tests passing and a changelog entry.
+- **Pull requests.** Read `CONTRIBUTING.md` first. In short: one claim per pull request, a source for every new number, the right tag, results regenerated with `make`, tests passing and a changelog note in the pull request description.
 
-Maintainers review every pull request, then merge it, ask for changes or decline it with a reason, and log the outcome in the changelog. Accepted corrections are credited if you want credit.
+Maintainers review every pull request, then accept it, ask for changes or decline it with a reason, and log the outcome in the changelog. This repository is a published copy of the source the maintainers work in, so an accepted change is usually made in that source and arrives here in the next release commit, which links your pull request. The pull request is then closed, not merged. Accepted corrections are credited if you want credit.
 
 Coding agents: see `AGENTS.md`.

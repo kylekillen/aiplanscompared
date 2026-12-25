@@ -534,9 +534,9 @@ FY_EXTRA = {   # said in plain view on the card, because the finder may send a r
 PFR = RESJ["site"].get("personal_finder")
 PF_SITS = [("working", "Working, and I keep my job"), ("lost", "I lost my job, or expect to"), ("never", "I have never had a paid job"), ("retired", "Retired")]
 PF_START = ("Where the switches start is not a forecast or the likeliest case: we do not know the odds. Two of them start at the hopeful end for most readers: "
-            "Congress keeps the program, and today\u2019s owners keep their share of company income. The tax starts at the middle of our three cases for how much "
+            "Congress leaves the plan as passed, and today\u2019s companies keep their share of profits. The tax starts at the middle of our three cases for how much "
             "escapes (every run includes the case where a large share does). Each plan starts in the first version we list for it (Citizens\u2019 Equity at its "
-            "middle size; with the program cut, Altman\u2019s fund stops new share grants); its other versions are shown beside it. Services are spread evenly, "
+            "middle size; if the plan is cut back, Altman’s fund in the version that stops new share grants); its other versions are shown beside it. Services are spread evenly, "
             "someone who never had a job does not take a guaranteed job, and the slow future follows its middle path; every run covers the rest.")
 PF_HOW = ("How to read this. Each figure is what one year of your income in 2040 would feel like: what it would buy, in late-2026 dollars, of the mix of things "
           "households buy now. It is one run of the model for your numbers, with the switches as set: a what-if, not a prediction. Flip a switch to see how much "
@@ -558,6 +558,10 @@ def _pf_radio(name, opts):
     for i, (v, t) in enumerate(opts):
         out += f'<label class="pf-opt"><input type="radio" name="{name}" value="{v}"{" checked" if i == 0 else ""}> <span>{esc(t)}</span></label>'
     return out
+def _pct(key, tag):
+    v = RESJ
+    for k in key.split("/"): v = v[k]
+    return fig(f"{100 * v:.0f}%", key, tag)
 def finder():
     if not PFR: raise SystemExit("results.json: site/personal_finder missing (run the model: paper/code/personal_arm.py)")
     links = "".join(f'<li><a href="#hh-{k}">{esc(META["classes"][k]["label"])}</a></li>' for k in CLASSES)
@@ -568,9 +572,22 @@ def finder():
          f'<div class="fy-q pf-wide"><label for="pf-sav">Savings and home equity, less debts</label><input id="pf-sav" type="text" inputmode="numeric" autocomplete="off" placeholder="dollars">'
          f'<button type="button" id="pf-typ" class="pf-typ">Fill in the median for households of my age and income</button></div>'
          f'<div class="fy-q pf-wide"><label for="pf-home">Of which home equity (optional)</label><input id="pf-home" type="text" inputmode="numeric" autocomplete="off" placeholder="blank: typical for your age and pay"></div>')
-    sw = (f'<fieldset class="pf-sw"><legend>The plan\u2019s program</legend>{_pf_radio("pf-cut", [("0", "Congress keeps it"), ("1", "A later Congress cuts it to a third from 2036")])}</fieldset>'
-          f'<fieldset class="pf-sw"><legend>The plan\u2019s tax, if it has one</legend>{_pf_radio("pf-leak", [("central", "A middling share escapes"), ("none", "None escapes")])}</fieldset>'
-          f'<fieldset class="pf-sw"><legend>Company income</legend>{_pf_radio("pf-take", [("0", "Today\u2019s owners keep their share"), ("1", "New firms take most of it")])}</fieldset>')
+    def note(lead, line, more): return f'<div class="pf-subnote"><p><b>{lead}</b> {line}</p><details><summary>What this covers</summary><p>{more}</p></details></div>'
+    lv = "site/leakage_used/none/central/"
+    sw = (f'<fieldset class="pf-sw"><legend>What the plan pays, and its limit on machines if it has one</legend>{_pf_radio("pf-cut", [("0", "Congress leaves the plan as passed"), ("1", "A later Congress cuts it back from 2036")])}'
+          + note("If it is cut back:", "most of what the plan pays each year falls to a third, and any limit on new chips and robots ends.",
+                 "Checks, services, guaranteed jobs, income floors and pay that replaces lost wages all fall to a third. We assume payouts on shares that belong to people themselves are left alone, including those of Citizens’ Equity, OpenAI’s Public Wealth Fund and "
+                 "Altman’s American Equity Fund. Altman’s fund does stop handing out new shares, and the cash from its land tax falls to a third (its range includes a harsher cut). Some plans limit new chips and robots and sell permits to build them. That limit ends, and so does every payment made from the permit money. "
+                 "Growth then speeds up, which can raise or lower what your work and savings bring in. Other taxes stay, except in one version of a services plan, where the charge falls with the services.") + '</fieldset>'
+          f'<fieldset class="pf-sw"><legend>The plan’s tax or permit fee, if it has one</legend>{_pf_radio("pf-leak", [("central", "Some of it escapes (our middle case)"), ("none", "All of it is collected")])}'
+          + note("If some escapes:", "the plan has less to pay out, and whoever owed the money keeps it.",
+                 f"In our middle case a tax on profits or company shares loses from {_pct(lv + '0.05', 'DERIVED')} at a low rate to {_pct(lv + '0.40', 'DERIVED')} at the highest rate any plan here sets, through exemptions, cheating and profits moved abroad. A land tax loses "
+                 f"{_pct('site/parameters/LAND_LEAK/central', 'ASSUMED')}, through exemptions and land valued too low. Permit fees lose {_pct('site/permit_leakage_used/central', 'DERIVED')}, through exemptions and machines built in secret, even with most countries taking part. "
+                 "Income floors and pay that replaces lost wages do not shrink. Plans with no new tax or fee are not affected.") + '</fieldset>'
+          f'<fieldset class="pf-sw"><legend>Who earns company profits</legend>{_pf_radio("pf-take", [("0", "Today’s companies keep their share"), ("1", "New firms take a growing share")])}'
+          + note("If new firms take over:", "your stocks, your business and most of your retirement savings earn less than they would have.",
+                 "The more work machines can do, the more of today’s companies’ profits go to new firms, up to four fifths. Your home, other property, cash and bonds are not affected. Funds that get their shares just once lose out too, on a schedule of their own. "
+                 "That means both of OpenAI’s proposals, and the one we assume buys its shares with borrowed money can end up with nothing to pay out. Taxes on profits, and levies that take shares in companies, reach the new firms as well.") + '</fieldset>')
     return (f'<section class="fy" id="find-yourself" aria-labelledby="fy-h">'
             f'<h2 id="fy-h" class="fy-h">Find yourself, or someone you care about</h2>'
             f'<p class="fy-lede" hidden data-js-only>Type your own numbers, in today\u2019s dollars. The model works out what each plan would give you in 2040, in each of five futures. Your answers stay in this browser.</p>'

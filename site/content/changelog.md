@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 25, 2026: The home page calculator's switches now say what they do
+
+Version 1.18.
+
+**What changed.** The calculator at the top of the home page has three switches: whether a later Congress cuts the plan back, how much of its tax escapes, and whether new firms take over from today's companies. Their labels were short enough to be a puzzle. Each switch now has a plainer label, a line under it that says what it does, and a fold-out with the exceptions and how much of each tax we assume escapes. No result and no calculation changed. The instructions for contributors now ask for a changelog note in the pull request description instead of an edit to the changelog files, and say how accepted changes reach this repository.
+
+**Why.** A proposed change on the public repository pointed out that a first-time reader could not tell what the switches stood for. We checked each explanation against the model and wrote our own version of it.
+
+**Prompted by.** [A change proposed on the public repository: clearer switches](https://github.com/kylekillen/aiplanscompared/pull/13); [and clearer instructions for contributors](https://github.com/kylekillen/aiplanscompared/pull/12).
+
+**Pages touched.** [the home page](index.md), responses.html, this page.
+
 ## December 24, 2026: What borrowing costs, and hidden machines under a cap
 
 Version 1.17.

@@ -21,7 +21,7 @@ The code is always our current best model, awaiting further improvements from us
 5. **Edit the generator, not the output.** Site pages in `site/content/` are written by `site/build_content.py` from `results.json`. To change wording, change the generator or `site/site.config.json`.
 6. **Tests pass.** `make` runs the verifier and the tests. `make check-clean` must pass after you commit, which means the committed `results.json` is exactly what the code produces.
 7. **Reproducible.** Two consecutive builds must be byte-identical. Do not add randomness without a fixed seed, timestamps or anything that depends on the machine.
-8. **A changelog entry.** Add an entry to `paper/CHANGELOG.md` for model changes, or to `site/changelog.json` for site changes. Say what changed, why, and the source. If figures on the site moved, say which (`tools/diff_results.py` lists the keys).
+8. **A changelog note in the pull request description.** Do not edit `paper/CHANGELOG.md` or `site/changelog.json`: another release may land first, and the two would conflict. Say in the description what changed, why, and the source. If figures on the site moved, say which (`tools/diff_results.py` lists the keys). The maintainers write and number the entry.
 
 ## How review works
 
@@ -30,12 +30,14 @@ Every pull request goes through the same process:
 1. A maintainer runs a **hostile review**: a deliberate attempt to break the change, check its source and find what it moves that the author did not mention.
 2. A maintainer runs an **outside-model review**: the change is read by an AI model from a different developer than the one that built the model, to catch errors the first review shares with the original work.
 3. The maintainers then do one of three things:
-   - **merge** it,
+   - **accept** it (see below for how it lands),
    - **ask for changes**, saying what and why, or
    - **decline** it, with a reason.
 4. The outcome, including declines and their reasons, is logged in the changelog.
 
-A merged change becomes part of the model. The code is always our current best model, awaiting further improvements from users. Being merged does not mean the maintainers endorse every implication of the change; it means the change survived review and is better supported than what it replaced.
+This repository is a published copy of the source the maintainers work in, so an accepted change is usually made in that source and arrives here in the next release commit, which links your pull request. The pull request is then closed, not merged.
+
+An accepted change becomes part of the model. The code is always our current best model, awaiting further improvements from users. Being accepted does not mean the maintainers endorse every implication of the change; it means the change survived review and is better supported than what it replaced.
 
 ## What will be declined
 
@@ -43,7 +45,7 @@ A merged change becomes part of the model. The code is always our current best m
 - **Hand-edited results.** Any change to `paper/results.json`, figures, generated tables or `site/content/` that the build does not reproduce. `make check-clean` catches this.
 - **Edits to generated files** instead of their generators.
 - **Scope creep.** Several unrelated claims in one pull request, reformatting of unrelated code, or new features bundled with a correction.
-- **Weakening the checks.** Changes that loosen the verifier, remove an entry from `site/withdrawn_claims.json` without a changelog entry and a reason, or alter the CI workflow, unless that is the stated purpose of the pull request and it is argued on its own.
+- **Weakening the checks.** Changes that loosen the verifier, remove an entry from `site/withdrawn_claims.json` without a changelog note and a reason, or alter the CI workflow, unless that is the stated purpose of the pull request and it is argued on its own.
 - **Win counts.** Tallies of how many worlds or households a plan "wins." The site does not rank plans that way, because the count depends on which worlds and households we happened to choose.
 - **Advocacy.** Text that argues for a plan beyond what the model shows.
 

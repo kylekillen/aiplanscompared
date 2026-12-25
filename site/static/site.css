@@ -812,11 +812,14 @@ li[data-fam="levy"]{--fam:var(--f-levy)} li[data-fam="stakes"]{--fam:var(--f-sta
 .pf-form .pf-wide{grid-column:1/-1}
 .pf-typ{margin-top:.35rem;align-self:flex-start;font:600 .8rem/1.2 var(--sans);min-height:2.4rem;padding:0 .7rem;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--accent);cursor:pointer}
 .pf-sws{margin:.8rem 0 0}
-.pf-sw{border:0;margin:.35rem 0 .2rem;padding:0;min-width:0}
+.pf-sw{border:0;margin:.35rem 0 1.1rem;padding:0;min-width:0}
 .pf-sw legend{font:700 .68rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem;padding:0}
 .pf-opt{display:flex;align-items:center;gap:.45rem;font:400 .88rem/1.35 var(--sans);min-height:2.2rem;cursor:pointer}
 .pf-opt input{width:1.1rem;height:1.1rem;margin:0;flex:none;accent-color:var(--accent)}
-.pf-start{font:400 .8rem/1.45 var(--sans);color:var(--muted);margin:.45rem 0 0}
+.pf-subnote{font:400 .8rem/1.45 var(--sans);color:var(--muted);margin:.15rem 0 .1rem;width:100%;max-width:44rem}
+.pf-subnote p{margin:0}.pf-subnote summary{cursor:pointer;color:var(--accent);padding:.35rem 0}
+.pf-subnote b{color:var(--ink);font-weight:600}
+.pf-start{font:400 .8rem/1.45 var(--sans);color:var(--muted);margin:.6rem 0 0;padding-top:.5rem;border-top:1px solid var(--rule-soft)}
 .pf-ctx,.pf-today,.pf-one,.pf-warn{font:400 .86rem/1.45 var(--sans);color:var(--muted);margin:.3rem 0 .4rem}
 .pf-today{color:var(--ink);font-weight:600}
 .pf-one{color:var(--ink)}
