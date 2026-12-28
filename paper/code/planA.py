@@ -150,7 +150,11 @@ def run_growth(beta_path, gN_path, p=None, Y0=30.6):
         s = min(0.6, (q["s0"] if q.get("s0_path") is None else q["s0_path"][t]) * max(r / r0, 0.05) ** q["s_eta"])
         for k, v in zip(("Y", "K", "N", "r", "sZ", "sK", "sN", "sH", "s"), (Y, K, N, r, sZ, sK, sN, sH, s)):
             out[k].append(v)
-        if q.get("crowd_path") is None: K = (1 - q["dK"]) * K + s * Y
+        if q.get("mcost") is not None:      # building and running the machines uses up output (compare.MCOST): the same saving rate, applied to what is left; None in every published run
+            wsh_ = (1 - q["mcost_alpha"]) * sH / out["sH"][0]; Mi_ = (1 - wsh_) * sN / (sN + sK + sZ) * Y; c_ = float(q["mcost"](r, gN_path[t], t))
+            if t == 0: mc0_ = c_ * Mi_
+            K = (1 - q["dK"]) * K + s * (Y - max(c_ * Mi_ - mc0_, 0.0))
+        elif q.get("crowd_path") is None: K = (1 - q["dK"]) * K + s * Y
         else: K = (1 - q["dK"]) * K + max(s - q["crowd_path"][t], 0.0) * Y      # this change: a plan's extra borrowing takes this share of output out of investment (never below zero); None in every published run
         N = N * gN_path[t]
         A *= (1 + q["gA"])
@@ -204,7 +208,7 @@ def required_fixed_share(ratio=0.5, a=0.43, eN=0.85, gK_over_gN=0.5):
 #     V_t = sum_{k>=1} q_{t+k} (1-dN)^{k-1} / prod_{j=1..k}(1+r_{t+j})  -  c_t
 #   q = machine rental = sN*Y/N.  Revenue_t = eta * V_t * (N_{t+1} - (1-dN) N_t).
 # ----------------------------------------------------------------------------
-def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_override=None, leak=0.0, lag=1.0, binds=None):
+def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_override=None, leak=0.0, lag=1.0, binds=None, cost_now=None):
     """g = output of run_growth.  dN: 0.25 ASSUMED (explorer: chips 1/3, robots 1/5 READ).
     cost_share: build cost as share of one year's rental (READ supplement: 'comparatively negligible'; ASSUMED 5%).
     leak: share of new units that escape the fee (static evasion).
@@ -226,7 +230,7 @@ def permit_block(g, eta=AUCTION_EFF, dN=0.25, cost_share=0.05, horizon=5, r_over
         pv1, disc = 0.0, 1.0                        # lag 1: first rental next year, discounted
         for k in range(1, horizon + 1):
             disc *= (1 + rx(t + k)); pv1 += qx(t + k) * (1 - dN) ** (k - 1) / disc
-        V0[t] = max(pv0 - cost_share * qx(t), 0.0); V1[t] = max(pv1 - cost_share * qx(t + 1) / (1 + rx(t + 1)), 0.0)
+        V0[t] = max(pv0 - cost_share * qx(t), 0.0); V1[t] = max(pv1 - (cost_share * qx(t + 1) / (1 + rx(t + 1)) if cost_now is None else cost_now * qx(t)), 0.0)      # cost_now: the build cost as a share of the build year's rental (compare.MCOST per_new_machine); None in every published run
     V = (1 - lag) * V0 + lag * V1
     for t in range(T - 1):
         newN = N[t + 1] - (1 - dN) * N[t]

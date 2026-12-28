@@ -183,6 +183,7 @@ Safety, on this site, means lowering the chance that AI systems slip out of huma
 ## Biggest unknowns
 
 - Whether today's labs are where the value ends up.
+- What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[3.36||site/machine_costs/runs/central/explosive/openai_gift/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[4.62||site/machine_costs/runs/off/explosive/openai_gift/households/no_assets||DERIVED]].
 
 ## What would change our mind
 

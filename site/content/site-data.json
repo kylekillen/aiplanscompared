@@ -13291,6 +13291,7 @@
     "How much of the rent of land a real assessment would capture, and whether land and resources keep their share of what scarce things earn.",
     "How much machine income can be moved abroad or hidden.",
     "How much a tax on machine income slows the building of machines.",
+    "What it costs to build and run the machines, which our main runs leave out. In [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, this design loses ground to the land and resource tax. In 2040 it already trails that tax for the middle adult and the entry-level worker, and it falls further behind. Its lead for the adult with no work or savings shrinks from [[7.9%||site/machine_costs/composite_gap_to_land_tax/off/2040/no_assets||DERIVED]] to [[4.3%||site/machine_costs/composite_gap_to_land_tax/central/2040/no_assets||DERIVED]] in the middle setting. That lead is gone once costs other than power take more than [[61%||site/machine_costs/crossing/no_assets_2040||DERIVED]] of what machines earn, or once each new machine costs more than about [[9.4%||site/machine_costs/crossing_build_price/no_assets_2040||DERIVED]] of what a machine earns in a year. Three of the settings we ran go past that point.",
     "Whether Congress would keep the base broad.",
     "How likely each growth world is.",
     "What the right bridge is: how much of a lost wage, up to what wage, and for how long. Ours is an assumption, and it leaves high earners who lose their jobs far below where they were.",
@@ -26379,7 +26380,8 @@
     "The safety value of the cap. Never modeled here.",
     "Whether hidden machines can replicate.",
     "How fast uncapped machines would grow, which sets what the cap costs.",
-    "Whether other countries would sign and keep signing."
+    "Whether other countries would sign and keep signing.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[246||site/machine_costs/runs/central/explosive/safety_pick/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[269||site/machine_costs/runs/off/explosive/safety_pick/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "An independent estimate of what the cap does to the odds of catastrophe, in either direction.",
@@ -39455,7 +39457,8 @@
     "Whether the technology arrives on the authors' calendar.",
     "Whether the auction captures the share of value the authors assume.",
     "Whether the cap can be enforced.",
-    "The safety value of the cap."
+    "The safety value of the cap.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[54.2||site/machine_costs/runs/central/explosive/planA/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[73.1||site/machine_costs/runs/off/explosive/planA/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "The authors publishing the model behind their safety odds.",
@@ -52551,7 +52554,8 @@
     "How much of the rent a real assessment system would capture.",
     "Whether a federal land value tax can be made lawful in the United States.",
     "Whether any country would agree to pay most of its land tax abroad.",
-    "Everything unknown about Plan A's permits."
+    "Everything unknown about Plan A's permits.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[213||site/machine_costs/runs/central/explosive/planG/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[231||site/machine_costs/runs/off/explosive/planG/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "A legal opinion on the direct-tax question.",
@@ -65632,7 +65636,8 @@
    },
    "biggest_unknowns": [
     "Whether courts allow share and land levies.",
-    "How much company value flees the threshold."
+    "How much company value flees the threshold.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[151||site/machine_costs/runs/central/explosive/altman/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[165||site/machine_costs/runs/off/explosive/altman/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "A court ruling, or a credible legal design, that settles those two constitutional questions."
@@ -78714,7 +78719,8 @@
     "note": "We did not model safety for any plan, and we do not rank any plan on it."
    },
    "biggest_unknowns": [
-    "Whether a non-transferable stake survives in court and in Congress."
+    "Whether a non-transferable stake survives in court and in Congress.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[33.2||site/machine_costs/runs/central/explosive/citizens_equity/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[36.5||site/machine_costs/runs/off/explosive/citizens_equity/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "A version at several times the size, with a legal design that holds."
@@ -91788,7 +91794,8 @@
     "note": "We did not model safety for any plan, and we do not rank any plan on it."
    },
    "biggest_unknowns": [
-    "Where the income from AI will actually be booked."
+    "Where the income from AI will actually be booked.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[30.2||site/machine_costs/runs/central/explosive/sanders/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[42.1||site/machine_costs/runs/off/explosive/sanders/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "A broader base, and a payout rule tied to what the stake earns."
@@ -98570,7 +98577,8 @@
     "note": "We did not model safety for any plan, and we do not rank any plan on it."
    },
    "biggest_unknowns": [
-    "The price paid, which is everything."
+    "The price paid, which is everything.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[138||site/machine_costs/runs/central/explosive/wealth_fund/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[152||site/machine_costs/runs/off/explosive/wealth_fund/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "A funded proposal with a size and a date."
@@ -111648,7 +111656,8 @@
     "note": "We did not model safety for any plan, and we do not rank any plan on it."
    },
    "biggest_unknowns": [
-    "Whether today's labs are where the value ends up."
+    "Whether today's labs are where the value ends up.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[3.36||site/machine_costs/runs/central/explosive/openai_gift/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[4.62||site/machine_costs/runs/off/explosive/openai_gift/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "An offer at many times the size, binding on the whole industry."
@@ -118442,7 +118451,8 @@
     "note": "We did not model safety for any plan, and we do not rank any plan on it."
    },
    "biggest_unknowns": [
-    "The benefit levels, which the proposers do not give."
+    "The benefit levels, which the proposers do not give.",
+    "What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[12.2||site/machine_costs/runs/central/explosive/tiers/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[16.8||site/machine_costs/runs/off/explosive/tiers/households/no_assets||DERIVED]]."
    ],
    "what_would_change_our_mind": [
     "Published levels and a funding source."

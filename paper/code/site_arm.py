@@ -847,5 +847,6 @@ exec(open(os.path.join(ROOT, "code", "svc_arm.py")).read())         # the rich's
 exec(open(os.path.join(ROOT, "code", "drift_arm.py")).read())       # wealth drifts to the top as returns rise: a named sensitivity (adds site/wealth_drift only)
 exec(open(os.path.join(ROOT, "code", "borrow_arm.py")).read())      # what a plan's borrowing costs : a named sensitivity (adds site/borrowing_costs only)
 exec(open(os.path.join(ROOT, "code", "hidden_arm.py")).read())      # hidden machines under a cap (same change, GitHub issue 9): a named variant (adds site/hidden_machines only)
+exec(open(os.path.join(ROOT, "code", "runcost_arm.py")).read())     # what building and running the machines costs: a named sensitivity (adds site/machine_costs only)
 # restore the globals this arm touched, so anything exec'd after it sees the earlier state
 RP.clear(); RP.update(_RP_SAVE); ARCH.clear(); ARCH.update(_ARCH_SAVE); CP["Z_MEASURED_BASE"] = _Z_SAVE; _WCACHE.clear(); CONSENSUS = None

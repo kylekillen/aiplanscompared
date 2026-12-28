@@ -184,6 +184,7 @@ Safety, on this site, means lowering the chance that AI systems slip out of huma
 
 - Whether courts allow share and land levies.
 - How much company value flees the threshold.
+- What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[151||site/machine_costs/runs/central/explosive/altman/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[165||site/machine_costs/runs/off/explosive/altman/households/no_assets||DERIVED]].
 
 ## What would change our mind
 

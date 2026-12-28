@@ -188,6 +188,7 @@ Safety, on this site, means lowering the chance that AI systems slip out of huma
 - Whether hidden machines can replicate.
 - How fast uncapped machines would grow, which sets what the cap costs.
 - Whether other countries would sign and keep signing.
+- What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[246||site/machine_costs/runs/central/explosive/safety_pick/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[269||site/machine_costs/runs/off/explosive/safety_pick/households/no_assets||DERIVED]].
 
 ## What would change our mind
 

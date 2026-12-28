@@ -405,6 +405,57 @@ for _w in ("little_happens", "fast"):
     for _cs in ("central", "high"):
         for _pk in ("planA", "planG"): assert _HMD["runs"][_cs]["fixed"][_w][_pk]["permit_money_share_of_income_2032_40"] == 0, "hidden machines: permits no longer worthless under the literal cap"
 
+# What building and running the machines costs: one section before "Do the bottlenecks stay bottlenecks?" (keys from paper/code/runcost_arm.py)
+_RCD = get("site/machine_costs")
+def _rcN(path, f="x", tag="DERIVED"): return N(f"site/machine_costs/{path}", f, tag)
+L["lashkari_2026"] = "https://ideas.repec.org/p/cep/poidwp/152.html"
+_RC_NAMES = (("none", "No plan"), ("pick", "%%Cd%%"), ("safety_pick", "%%Cc%%"), ("altman", "Altman's fund"), ("land_tax", "The land and resource tax"), ("planA", "Plan A"), ("planG", "Plan G"), ("sanders", "The Sanders bill"),
+             ("citizens_equity", "Citizens' Equity"), ("wealth_fund", "The Public Wealth Fund"), ("openai_gift", "OpenAI's equity proposal"), ("tiers", "The triggered tiers"), ("bridge", "The wage bridge on its own"),
+             ("ubs", "Universal basic services"), ("falc", "Bastani's program"), ("nit", "The negative income tax"), ("job_guarantee", "The job guarantee"))
+assert {k for k, _ in _RC_NAMES} == set(_RCD["runs"]["off"]["explosive"]), "machine costs: plan list changed"
+def _rc_table():
+    rows = ["| Plan | Middle adult, main run | Middle setting | Harsh setting | No work or savings, main run | Middle setting | Harsh setting |", "|---|---|---|---|---|---|---|"]
+    for pk, lab in _RC_NAMES:
+        rows.append(f"| {lab} | " + " | ".join(_rcN(f"runs/{n}/explosive/{pk}/households/{c}", "num") for c in ("median_worker", "no_assets") for n in ("off", "central", "high")) + " |")
+    return "\n".join(rows) + "\n"
+# the verdicts the section states
+_RF, _RF35 = _RCD["first_place"], _RCD["first_place_2035"]
+def _rcd(k, n): return {(w, c): _RCD[k][n][w][c] for w in _RCD[k]["off"] for c in _RCD[k]["off"][w] if _RCD[k][n][w][c] != _RCD[k]["off"][w][c]}
+for _n in ("low", "central", "high", "suppliers", "per_new_machine"): assert not _rcd("first_place", _n) and not _rcd("first_place_2035", _n), f"machine costs {_n}: a first place changed"
+_vt = {("very_fast", "entry_worker"): ["land_tax", "planG"]}
+assert _rcd("first_place", "ordinary_return") == _vt and not _rcd("first_place_2035", "ordinary_return"), "machine costs: ordinary return"
+for _n in ("ordinary_return_fast", "model_return"): assert _rcd("first_place", _n) == {**_vt, ("explosive", "no_assets"): ["land_tax"]} and not _rcd("first_place_2035", _n), f"machine costs: {_n}"
+assert _rcd("first_place", "high_with_power") == {("explosive", "no_assets"): ["land_tax"]} and _rcd("first_place_2035", "high_with_power") == {("explosive", "median_worker"): ["land_tax"]}, "machine costs: first places with power left in"
+assert _RF["off"]["explosive"]["no_assets"] == ["pick"] and _RF35["off"]["explosive"]["median_worker"] == ["pick"], "machine costs: the design's first places in the main run"
+assert not any(_RCD["paired_readings_changed"].values()), "machine costs: a paired verdict changed"
+_ON = [n for n in _RCD["runs"] if n != "off"]
+assert all(_RCD["paired"][n]["explosive"]["no_assets"]["in_2040"]["middle"] > _RCD["paired"]["off"]["explosive"]["no_assets"]["in_2040"]["middle"] for n in _ON), "machine costs: the margin over Altman's fund"
+_gp = _RCD["composite_gap_to_land_tax"]
+for _y, _c in (("2040", "no_assets"), ("2040", "median_worker"), ("2040", "entry_worker"), ("2035", "median_worker")): assert _gp["off"][_y][_c] > _gp["central"][_y][_c] > _gp["high"][_y][_c], ("machine costs: the gap to the land tax", _y, _c)
+assert _gp["high"]["2040"]["no_assets"] > 0.005 and _gp["high"]["2035"]["median_worker"] > 0.005 and _gp["off"]["2040"]["median_worker"] < 0 and _gp["off"]["2040"]["entry_worker"] < 0, "machine costs: who is ahead of the land tax"
+_crx = _RCD["crossing"]["no_assets_2040"]
+assert _RCD["settings"]["high"]["value"] < _crx < _RCD["worlds"]["ordinary_return_fast"]["explosive"]["2040"]["cost_share_of_machine_income"] and _RCD["worlds"]["ordinary_return"]["explosive"]["2040"]["cost_share_of_machine_income"] < _crx and _RCD["worlds"]["model_return"]["explosive"]["2040"]["cost_share_of_machine_income"] > _crx and _RCD["settings"]["high_with_power"]["value"] > _RCD["crossing"]["median_worker_2035"] > _crx, "machine costs: the tipping point"
+assert _RCD["settings"]["per_new_machine"]["value"] < _RCD["crossing_build_price"]["no_assets_2040"] < 0.1, "machine costs: the build price at the tipping point"
+assert all(_RF[n]["explosive"][c] == ["land_tax"] for n in ("high_with_power", "ordinary_return_fast", "model_return") for c in ("median_worker", "entry_worker", "no_assets")), "machine costs: past the tipping point the land tax leads for all three"
+def _fy(n, wl, c): return {y: (a, b) for w_, c_, y, a, b in _RCD["first_place_changes_by_year"][n] if (w_, c_) == (wl, c)}
+_fc, _fh = _fy("central", "explosive", "median_worker"), _fy("high", "explosive", "median_worker")
+assert min(_fc) == 2037 and _fc[2037] == (["pick"], ["land_tax", "pick"]) and _fc[2038][0] == ["land_tax", "pick"] and min(_fh) == 2036 and _fh[2036] == (["pick"], ["land_tax"]), ("machine costs: when the land tax catches up", _fc, _fh)
+for _n in ("ordinary_return", "ordinary_return_fast", "model_return"): assert all([y for y, (a, b) in _fy(_n, "very_fast", c).items() if a == ["pick"]] == [2033] for c in ("median_worker", "entry_worker", "no_assets")), "machine costs: the very fast world in 2033"
+assert _RCD["peak_machine_share"]["off"]["explosive"]["with_cap"]["year"] == 2036, "machine costs: peak with a cap"
+_pk, _lw = _RCD["peak_machine_share"]["off"], _RCD["largest_loss_any_year"]
+assert _pk["explosive"]["no_cap"]["year"] == 2035 and _pk["very_fast"]["no_cap"]["year"] == _pk["very_fast"]["with_cap"]["year"] == 2033 and _pk["fast"]["with_cap"]["share"] == max(v["share"] for w_ in ("little_happens", "fast") for v in _pk[w_].values()), "machine costs: peaks"
+for _n in ("central", "high"): assert (_lw[_n]["very_fast"]["year"], _lw[_n]["very_fast"]["plan"], _lw[_n]["very_fast"]["household"]) == (2034, "planA", "entry_worker") and _lw[_n]["fast"]["loss"] > _lw[_n]["little_happens"]["loss"], "machine costs: the largest loss in any year"
+def _rh(n, pk, c, wl="explosive"): return float(_RCD["runs"][n][wl][pk]["households"][c])
+def _rloss(n, pk, c="no_assets"): return _RCD["loss_vs_published"][n]["explosive"][pk][c]
+_rk = [p for p, _ in _RC_NAMES if p not in _RCD["unranked"]]
+assert set(sorted(_rk, key=lambda p: -_rloss("central", p))[:4]) == {"planA", "sanders", "tiers", "openai_gift"}, "machine costs: the four largest losses for the adult with no work or savings"
+for _n in ("central", "high"): assert _rh(_n, "land_tax", "no_assets") > _rh("off", "land_tax", "no_assets") and _rh(_n, "none", "median_worker") > _rh("off", "none", "median_worker"), "machine costs: who ends higher"
+assert max(abs(_rh("suppliers", "pick", c) / _rh("off", "pick", c) - 1) for c in ("median_worker", "entry_worker", "no_assets")) < 0.001 and all(abs(_rloss("suppliers", p) - _rloss("central", p)) < 0.02 for p in ("planA", "sanders")) and all(0.4 < _rloss("suppliers", p) / _rloss("central", p) < 0.6 for p in ("altman", "safety_pick")), "machine costs: the suppliers' way"
+assert all(0.4 < _rloss("per_new_machine", p) / _rloss("central", p) < 0.6 for p in ("planA", "planG", "safety_pick")), "machine costs: a bill for each new machine, plans with a cap"
+# the bullet on the pages of the plans this costs more than five percent (adult with no work or savings, explosive world, middle setting)
+_RC_PAGES = ("safety_pick", "altman", "planA", "planG", "sanders", "citizens_equity", "wealth_fund", "openai_gift", "tiers")
+assert {p for p, _ in _RC_NAMES if _rloss("central", p) > 0.05} == set(_RC_PAGES), "machine costs: which plan pages carry the bullet"
+
 SG_HOW = f"""### How easily can one task stand in for another?
 
 Every world above rests on a number most readers never see: how easily the economy can make do with more of one kind of work when another kind is scarce. Economists call it the elasticity of substitution between tasks. If it is high, machines that do most tasks can carry the economy, and the few tasks left to people hold little back. If it is low, the tasks people still do become bottlenecks: the economy grows only as fast as they allow, and the people who do them keep a large share of income.
@@ -558,6 +609,56 @@ What hidden machines change is Plan G's place. In the very fast world Plan G, ju
 **If the limit does not bend to the world.** In the slower worlds we scale the cap to each world's pace, so that it always holds something back. Plan A as written lets machines multiply four times a year. We ran that too. Where little happens and in the fast world that limit is looser than the pace machines would keep anyway, so it slows nothing and permits sell for nothing. Plan A then has nothing to pay out. Plan G still has its tax, and without a cap slowing growth its middle adult ends level with the land and resource tax: tied for second with a middling amount of cheating, and tied for first with a lot, when %%CD%% also loses more of its tax.
 
 This is a separate run. Every other figure on the site leaves it out.
+
+### What does it cost to build and run the machines?
+
+In our main runs, machines cost their owners nothing. Their number grows on each world's set path, and everything they earn counts as somebody's income. That is too generous. AI systems have to be trained, and chips and robots have to be built, kept up and replaced. We subtract some of this only in the case where jobs go and no boom comes, and in [a long-run test of a claim about Plan G](plans/planG.md). This section subtracts it in the four worlds that end in 2040. The prompt was [a 2026 working paper]({L['lashkari_2026']}), not yet peer reviewed, in which Danial Lashkari, Wensu Li, Christina Qiu and Neil Thompson model what it costs to train an AI system and then to run it.
+
+**What the paper gives us.** Not the number we were looking for. It sizes costs for one technology, software that interprets images, which covers {R('lashkari_vision_task_share')} of the tasks on the government's list of what jobs involve. And the cost it follows is what firms pay for AI. In our model that payment is what machines earn. We need what the machines' owners must spend out of it, for the whole economy, and we have found no source that measures that. The paper does give two estimates of how fast computing gets cheaper, which we use below.
+
+**The charge.** With no measured share to use, we ran three round numbers that span a wide range: costs take {_rcN('headline_share/low', 'pct0', 'ASSUMED')}, {_rcN('headline_share/central', 'pct0', 'ASSUMED')} or {_rcN('headline_share/high', 'pct0', 'ASSUMED')} of what machines earn. They are the numbers our no-boom case uses for something else, the price of a machine against the wage it replaces, so nothing ties them to owners' costs. We assume a fifth of the cost is power and sites. In these worlds the owners of land, energy and materials already earn their own share of income, so we take that fifth off, or power would be charged twice. That leaves {_rcN('settings/low/value', 'pct0')} in the mild setting, {_rcN('settings/central/value', 'pct0')} in the middle one and {_rcN('settings/high/value', 'pct0')} in the harsh one. We charge only what goes beyond the 2025 cost, which is already inside today's incomes. The money is used up: nobody earns it, national income falls by that much, and less is left to invest. A plan's tax or public stake then reaches only what remains, and a permit to build a machine is worth less.
+
+Income in 2040 in the explosive world as a multiple of 2025, for the middle adult and for the adult with no work or savings:
+
+{_rc_table()}
+**It matters most in one world.** In the explosive world with no cap, machines earn up to {_rcN('peak_machine_share/off/explosive/no_cap/share', 'pct0')} of national income, in 2035, and {_rcN('worlds/off/explosive/2040/machine_share', 'pct0')} in 2040. With a cap they earn up to {_rcN('peak_machine_share/off/explosive/with_cap/share', 'pct0')}, in 2036, and still {_rcN('worlds_with_cap/off/explosive/2040/machine_share', 'pct0')} in 2040. So the cost bites hardest before 2040, and longer under a cap. With no cap, the middle setting lowers national income by {_rcN('national_income_lost_2035/central/explosive', 'pct')} in 2035 and {_rcN('national_income_lost_2040/central/explosive', 'pct')} in 2040; the harsh one by {_rcN('national_income_lost_2035/high/explosive', 'pct')} and {_rcN('national_income_lost_2040/high/explosive', 'pct')}. With a cap, the 2040 losses are {_rcN('national_income_lost_with_cap/2040/central/explosive', 'pct')} and {_rcN('national_income_lost_with_cap/2040/high/explosive', 'pct')}.
+
+In the very fast world it matters for a few years. Machines earn {_rcN('peak_machine_share/off/very_fast/no_cap/share', 'pct')} of national income in 2033, or {_rcN('peak_machine_share/off/very_fast/with_cap/share', 'pct')} with a cap, and almost nothing by 2040. The largest loss for any of our eight example households, under any plan, is the entry-level worker's under Plan A in 2034: {_rcN('largest_loss_any_year/central/very_fast/loss', 'pct')} in the middle setting and {_rcN('largest_loss_any_year/high/very_fast/loss', 'pct0')} in the harsh one.
+
+In the other two worlds it matters little. Machines never earn more than about {_rcN('peak_machine_share/off/fast/with_cap/share', 'pct')} of national income there, and often little more than today. Then we charge little or nothing, because we charge only the increase. The largest loss in any year is {_rcN('largest_loss_any_year/central/fast/loss', 'pct')} in the middle setting and {_rcN('largest_loss_any_year/high/fast/loss', 'pct')} in the harsh one.
+
+**Plans that live on what machines earn lose the most.** In the explosive world, in the middle setting, the adult with no work or savings loses {_rcN('loss_vs_published/central/explosive/planA/no_assets', 'pct')} of 2040 income under Plan A, {_rcN('loss_vs_published/central/explosive/sanders/no_assets', 'pct')} under the Sanders bill, {_rcN('loss_vs_published/central/explosive/tiers/no_assets', 'pct')} under the triggered tiers and {_rcN('loss_vs_published/central/explosive/openai_gift/no_assets', 'pct')} under OpenAI's equity proposal. Under %%CD%%, which also taxes other capital and land, the loss is {_rcN('loss_vs_published/central/explosive/pick/no_assets', 'pct')}, and {_rcN('loss_2035/central/explosive/pick/no_assets', 'pct')} in 2035. That broader tax base helps our design against most rivals: its margin over Altman's fund for this adult widens in every setting we ran, though no verdict changes in the run-by-run comparison of the two.
+
+Some people end slightly higher than in our main run, such as this adult under the land and resource tax and the middle adult with no plan. That is not a benefit of costly machines. It comes from one assumption in our model: goods that people compete for cost whatever average income is, and average income is lower.
+
+**Our own design loses ground to the land and resource tax.** That tax does not touch what machines earn, so the cost barely reaches it. At the three shares, the plan in first place in 2035 and in 2040 is the same as in our main runs, in all four worlds, for the three households we rank by. But in the explosive world the gap between the two moves against %%CD%%:
+
+- For the adult with no work or savings in 2040, our design's lead shrinks from {_rcN('composite_gap_to_land_tax/off/2040/no_assets', 'pct')} in our main run to {_rcN('composite_gap_to_land_tax/central/2040/no_assets', 'pct')} in the middle setting and {_rcN('composite_gap_to_land_tax/high/2040/no_assets', 'pct')} in the harsh one.
+- For the middle adult in 2035, its lead shrinks from {_rcN('composite_gap_to_land_tax/off/2035/median_worker', 'pct')} to {_rcN('composite_gap_to_land_tax/central/2035/median_worker', 'pct')} and {_rcN('composite_gap_to_land_tax/high/2035/median_worker', 'pct')}.
+- In 2040 the middle adult and the entry-level worker already do better under the land and resource tax, and our design falls further behind: from {_rcN('composite_behind_land_tax/off/2040/median_worker', 'pct')} to {_rcN('composite_behind_land_tax/central/2040/median_worker', 'pct')} and {_rcN('composite_behind_land_tax/high/2040/median_worker', 'pct')} for the middle adult, and from {_rcN('composite_behind_land_tax/off/2040/entry_worker', 'pct')} to {_rcN('composite_behind_land_tax/central/2040/entry_worker', 'pct')} and {_rcN('composite_behind_land_tax/high/2040/entry_worker', 'pct')} for the entry-level worker.
+
+For the middle adult, the land and resource tax draws level with our design in 2037 in the middle setting, a year sooner than in our main run. In the harsh one it is ahead by 2036.
+
+There is a tipping point. If costs other than power take more than {_rcN('crossing/no_assets_2040', 'pct0')} of what machines earn, the land and resource tax passes our design for the adult with no work or savings in 2040, and then it leads for all three households that year. Above {_rcN('crossing/median_worker_2035', 'pct0')}, it also leads for the middle adult in 2035. We know of nothing that rules such costs out. The harsh share with nothing taken off for power goes past both points.
+
+**Three other ways to count it.**
+
+- **A bill for each new machine.** In the explosive world with no cap, machines multiply eight times a year in the later years, so most of the cost could be in building new ones. Here each new machine costs {_rcN('settings/per_new_machine/value', 'pct0', 'ASSUMED')} of what a machine earns in a year, the small building cost our permit prices already assume, and nothing else is charged. That small price still comes to {_rcN('worlds/per_new_machine/explosive/2040/cost_share_of_machine_income', 'pct0')} of all machine income in 2040. No first place changes in 2035 or 2040. The plans with a cap lose about half as much as in the middle setting, because fewer machines are built under a cap. The tipping point is close, though: if each new machine cost about {_rcN('crossing_build_price/no_assets_2040', 'pct')} of a year's earnings instead, the land and resource tax would pass our design for the adult with no work or savings in 2040.
+- **An ordinary return.** Competition leaves the owners of machines only the return that other capital earns. What they must set aside then depends on how fast a machine loses value. We assume a quarter of the machines wear out each year, and we tried three speeds for the fall in their price. At {R('lashkari_compute_price_fall')} a year, the paper's estimate for computing, no plan loses first place in 2035 or 2040. At {R('lashkari_compute_price_fall_fast')}, its faster estimate, which counts better algorithms too, the land and resource tax takes first place from our design for the adult with no work or savings in 2040. The third speed is the model's own. In the explosive world what each machine earns falls by {_rcN('fall_in_earnings_per_machine_explosive/2035', 'pct0')} from 2035 to 2036 and by {_rcN('fall_in_earnings_per_machine_explosive/2039', 'pct0')} from 2039 to 2040, and we let its price fall as fast. That fits this world best. Costs take {_rcN('worlds/model_return/explosive/2040/cost_share_of_machine_income', 'pct0')} of machine income in 2040, and our design again loses first place for that adult, by {_rcN('composite_behind_land_tax/model_return/2040/no_assets', 'pct')}. At all three speeds Plan G draws level with the land and resource tax for the entry-level worker in the very fast world in 2040. In that world in 2033, and in that year only, the land and resource tax also draws level with our design or passes it by about a percent.
+- **Paid to suppliers.** The money is not used up. It goes to the ordinary companies that build and service the machines. Then %%CD%% loses nothing, because it taxes both kinds of company alike. Plan A and the Sanders bill lose about as much in 2040 as in the middle setting. Altman's fund and our design with a cap lose about half as much.
+
+The ordinary-return runs do not suit the plans with a cap. A cap keeps machines scarce, so they earn more than other capital, and an ordinary return cannot hold at the same time. Those plans' losses are too large there, and we would not lean on them.
+
+**How sure.** Not very, for these reasons.
+
+- The shares are guesses, held the same every year. Cheaper computing could lower them. Machines that go out of date sooner, or a fleet growing so fast that most of the money goes into new ones, could raise them.
+- Counting all the money as used up overstates the loss while the number of machines is growing, because part of the spending leaves the owner with another machine.
+- We do not let the cost slow the building of machines or the loss of jobs, because those define each world. A real cost would probably slow both.
+- We do not subtract the wear on ordinary buildings and equipment either, here or in the main runs.
+- We have not run the slow-adoption world, which goes on to 2060.
+- Each plan is run once per setting, in the version we rank by, with the program kept, today's owners keeping their share and a middling share of tax escaping. Only the comparison with Altman's fund covers every run.
+
+This is a separate run. Our main figures leave it out, and where another page quotes it, the page says so. We have not moved it into the main runs because no source tells us the share, and the answer depends on it.
 
 ### Do the bottlenecks stay bottlenecks?
 

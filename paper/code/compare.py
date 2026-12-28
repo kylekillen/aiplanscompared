@@ -211,6 +211,67 @@ def hidden_growth(spec, g_cap, decay):
     rho = PM["RHO"] * w ** (1.0 / PM["RHO_EXP"])          # the first-year share is proportional to rho ** RHO_EXP, so this scales it by w
     gt, legal, xs = illicit_path(g_cap, g_free, case, "near-global", rho, 2032, CP["DECAY_YEAR"] if decay else None)
     return gt, dict(legal=legal, xs=xs, seed=permit_seed(rho, case))
+# What building and running the machines costs in the main worlds (a named sensitivity, OFF in every published run:
+# MCOST[0] = None).  In the published main worlds the machine stock grows on its set path at no cost, so machine income is gross.  Here a
+# share of it is spent on building, training, replacing and keeping up the machines.
+#   - The share uses the round numbers of AUTO_COST_RANGE (5, 35 and 70 percent, ASSUMED) to span a range.  They are borrowed, not measured:
+#     in the jobs-go-no-boom case they are what a firm pays for a machine against the wage it replaces, which is not an owner's cost
+#     against what the machine earns, and nothing found measures the second for a whole economy.  Less the fifth
+#     of it that is power and sites (AUTO_COST_ENERGY): in the main worlds the owners of energy, land and materials already earn their
+#     own share of income (Zi), so charging power again would count it twice.
+#   - Base: machine income (Mi), as in the georgist arm (GEO["MACHINE_COST_SHARE"], which takes nothing off for power).
+#   - Only costs above their 2025 amount are charged: the 2025 fleet's costs are already inside the 2025 accounts every household starts
+#     from, so 2025 is unchanged for everyone.
+#   - sink "used_up": the spending takes output that nobody then earns as income.  National income falls by it, investment in ordinary
+#     capital falls with it (same saving rate, planA.run_growth), and the debt's interest rate follows the lower growth.  Overstates the
+#     loss where the fleet is growing, since building an extra machine leaves its owner with a machine.
+#   - sink "suppliers": the same amount goes from the owners of machines to ordinary companies (Ki); national income is unchanged.
+#   - kind "ordinary_return": instead of a fixed share, machines earn their owners only the return ordinary capital earns that year, r, on
+#     their price: the cost share is dn / (r + dn), with dn = a machine's yearly loss of value, 1 - (1 - wear)(1 - price fall): wear 0.25
+#     (ASSUMED, the permit block's) and the fall in the price of computing, 0.264 (READ Lashkari, Li, Qiu and Thompson 2026, after Del Sozzo
+#     and others 2025) or 0.74 with better algorithms (READ, the same paper's alternative).  No energy adjustment: dn holds no power.
+#   - kind "per_new_machine": the bill follows the machines built, not what the fleet earns: each new machine costs MCOST value times what
+#     a machine earns in a year (0.05, the permit block's own build cost, after the Plan A authors' "comparatively negligible"), and new
+#     machines are growth plus replacement of the quarter that wears out.  Building only: no training, upkeep or power.
+#   - kind "model_return": as ordinary_return, but a machine's price falls as fast as what a machine earns falls in this very run (its
+#     rental sN Y / N), instead of at today's pace.  Solved by repetition, because the charge moves the path a little.
+#   - A plan's tax or stake reaches machine income after these costs (a business deducts them), and a permit is worth what a machine earns
+#     after them (its published build cost, 5 percent of a year's rental, is then dropped so it is not charged twice; under
+#     per_new_machine the permit takes off the same bill that income is charged, a share of the build year's rental).  A permit covers one machine
+#     over its life; the machine that replaces it needs, and pays for, its own.
+# ASSUMED: the share is the same in every year; the pace of machine building and job losses is each world's premise and does not slow.
+MCOST = [None]            # (kind, value, sink): ("share", 0.28, "used_up"), ("share", 0.28, "suppliers"), ("ordinary_return", dn, "used_up"), ("per_new_machine", 0.05, "used_up")
+MCOST_DECAY, MCOST_PRICE_FALL, MCOST_PRICE_FALL_FAST = 0.25, 0.264, 0.74
+def mcost_share(mc, r, gn):
+    """Cost as a share of machine income.  r: the return on ordinary capital; gn: next year's machines over this year's."""
+    if mc[0] == "share": return mc[1] * np.ones_like(r)
+    if mc[0] == "per_new_machine": return mc[1] * np.maximum(gn - (1.0 - MCOST_DECAY), 0.0)
+    return mc[1] / (np.maximum(r, 0.0) + mc[1])
+def mcost_path(mc, o):
+    if mc[0] == "model_return":
+        q_ = o["sN"] * o["Y"] / o["N"]; f_ = q_[1:] / q_[:-1]; dn = np.maximum(1.0 - (1.0 - MCOST_DECAY) * np.append(f_, f_[-1]), 0.0)
+        return dn / np.maximum(np.maximum(o["r"], 0.0) + dn, 1e-12)
+    gn = o["N"][1:] / o["N"][:-1]; return mcost_share(mc, o["r"], np.append(gn, gn[-1]))
+def mcost_grow(b, g, p, mc):
+    """run_growth with the charge taken out of what is left to save (mc None or paid to suppliers: the published run)."""
+    if mc is None or mc[2] != "used_up": return M.run_growth(b, g, p)
+    p = dict(p, mcost_alpha=ALPHA_CAP)
+    if mc[0] != "model_return": return M.run_growth(b, g, dict(p, mcost=lambda r_, gn_, t_: mcost_share(mc, r_, gn_)))
+    o = M.run_growth(b, g, p)
+    for _ in range(60):
+        c_ = mcost_path(mc, o); o = M.run_growth(b, g, dict(p, mcost=lambda r_, gn_, t_: c_[t_]))
+        if np.max(np.abs(mcost_path(mc, o) - c_)) < 1e-9: return o
+    raise AssertionError("machine costs: the model's own price fall did not settle")
+def mcost_rate(mc, o):
+    """Cost charged as a share of machine income, by year, from a growth run."""
+    wsh = (1 - ALPHA_CAP) * o["sH"] / o["sH"][0]; Mi = (1 - wsh) * o["sN"] / (o["sN"] + o["sK"] + o["sZ"]) * o["Y"]; c = mcost_path(mc, o) * Mi
+    return np.maximum(c - c[0], 0.0) / Mi
+def mcost_charge(wd, mc, o):
+    c = mcost_path(mc, o) * wd["Mi"]; cost = np.maximum(c - c[0], 0.0); wd["mcost"] = cost; wd["Mi_gross"] = wd["Mi"]; wd["Yw_gross"] = wd["Yw"]
+    wd["Mi"] = wd["Mi"] - cost
+    if mc[2] == "suppliers": wd["Ki"] = wd["Ki"] + cost; return
+    wd["Y"] = wd["Y"] * (1.0 - cost / wd["Yw"]); wd["Yw"] = wd["Yw"] - cost
+    Y_ = wd["Y"]; wd["g"] = np.append(Y_[1:], Y_[-1] * Y_[-1] / Y_[-2]) / Y_ - 1      # growth, and so the debt's interest rate, follows the lower income
 _WCACHE = {}
 STAKE_PATH = [None]  # this change (GitHub issue 7): the stake a growing share levy (Altman) holds in each year.  When set, its drag on machine building and saving follows that year's stake; None = one average rate for every year, as in sections 13 to 15
 def altman_stake(sp, stops=False):
@@ -219,7 +280,7 @@ def altman_stake(sp, stops=False):
     return np.array([1 - (1 - rt) ** ((min(y, CP["DECAY_YEAR"]) if stops else y) - (a0 - 1)) if y >= a0 else 0.0 for y in YEARS])
 TM_FROM = [None]     # this change: the first year a plan's tax on machines applies, where that is later than 2032 (the tiers' stake starts only when unemployment triggers it); None = as before
 def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
-    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, None if STAKE_PATH[0] is None else tuple(np.round(STAKE_PATH[0], 6)), TM_FROM[0], PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""), CROWD[0], MSLOW[0], HIDDEN[0])
+    key = (pname, cap, decay, round(tauK, 4), round(tauM, 4), stress, None if STAKE_PATH[0] is None else tuple(np.round(STAKE_PATH[0], 6)), TM_FROM[0], PERMIT_BIND[0], SVC[0], SVC_CAP[0], CP["G_UNCAPPED"], CP["EPS"], tuple(sorted(RP.items(), key=lambda kv: kv[0])), CP["Z_MEASURED_BASE"], GS_DEFL[0], EDU_POS[0], (AUTO_COST[0] if stress else 0.0), (AUTO_SINK[0] if stress else ""), CROWD[0], MSLOW[0], HIDDEN[0], None if stress else MCOST[0])
     if key in _WCACHE: return _WCACHE[key]
     spec = PACE_C[pname]; p = dict(spec["p"])
     if tauK > 0: p["s0"] = M.DEF["s0"] * (1 - tauK) ** CP["EPS"]
@@ -240,7 +301,8 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
     if cap and not decay: g = g_cap
     elif cap and decay: g = np.where(YRS_C < CP["DECAY_YEAR"], g_cap, g_u)
     else: g = g_u
-    o = M.run_growth(b, g, p)
+    mc = None if stress else MCOST[0]                                                    # building and running costs; None in every published run
+    o = mcost_grow(b, g, p, mc)
     Y = o["Y"]; Yn = np.append(Y[1:], Y[-1] * Y[-1] / Y[-2]); Yw = (Yn - Y) / np.log(Yn / Y)
     wsh = (1 - ALPHA_CAP) * o["sH"] / o["sH"][0]; nonw = o["sN"] + o["sK"] + o["sZ"]
     W = wsh * Yw
@@ -254,11 +316,14 @@ def cmp_world(pname, cap, decay, tauK=0.0, tauM=0.0, stress=False):
         wd["Zt"] = wd["Zi"] * ((0.125 / M.DEF["phi"]) if (CP["Z_MEASURED_BASE"] and pname in ("cowen", "middle")) else 1.0)   # fixed-factor income a levy can reach
     R = np.zeros(TC)
     if cap:
-        oh = M.run_growth(b, g_cap, p) if decay else o                              # decay is unanticipated: permits priced on the cap-holds path
-        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"], binds=((g_cap if hid is None else g_cap0) < g_u - 1e-6) if PERMIT_BIND[0] else None)["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
+        oh = mcost_grow(b, g_cap, p, mc) if decay else o                              # decay is unanticipated: permits priced on the cap-holds path
+        bld = mc is not None and mc[0] == "per_new_machine"
+        if mc is not None and not bld: oh = dict(oh, sN=oh["sN"] * (1.0 - mcost_rate(mc, oh)))            # same card: a permit is worth what the machine earns after its costs
+        R = M.permit_block(oh, eta=M.AUCTION_EFF, lag=RP["PERMIT_LAG"], **({} if mc is None else dict(cost_share=mc[1], cost_now=mc[1]) if bld else dict(cost_share=0.0)), binds=((g_cap if hid is None else g_cap0) < g_u - 1e-6) if PERMIT_BIND[0] else None)["R"].copy() * (1 - (CP["AVOID"] if RP["AVOID_PERMIT"] is None else RP["AVOID_PERMIT"]))
         if decay: R[YRS_C >= CP["DECAY_YEAR"]] = 0.0
         if hid is not None: R = R * hid["legal"] * (1 - LV["capture"][HIDDEN[0][0]]); wd["xs"] = hid["xs"]; wd["hid_seed"] = hid["seed"]     # this change: only machines on the books pay, less the permits given away
     wd["R"] = R; wd["sv"] = o["s"]      # the run's own saving rate, after its taxes
+    if mc is not None: mcost_charge(wd, mc, o); Yw = wd["Yw"]
     wd["churn_phase"] = churn_phase(b)
     wd["d"] = D_EARLY.copy() if stress else (spec["d"](b) if spec.get("d") is not None else displaced_share(b))     # round 2: a world may state its own job-loss path
     wd["no_entry"] = bool(spec.get("no_entry")) or bool(stress)      # the jobs-go-no-boom case's premise is that the displaced stay out; free entry: a world whose job-loss path already says who is left without work

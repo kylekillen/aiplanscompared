@@ -2,11 +2,11 @@
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
  "generated": "2026-12-28",
  "counts": {
-  "sources": 86,
-  "sources_with_claims": 80,
-  "claims": 246,
+  "sources": 88,
+  "sources_with_claims": 82,
+  "claims": 260,
   "by_redistribution": {
-   "copyrighted-link-only": 58,
+   "copyrighted-link-only": 60,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -2639,6 +2639,100 @@
     {
      "id": "lashkari_vision_year",
      "value": 2035
+    }
+   ]
+  },
+  {
+   "id": "lashkari-2026-paper",
+   "title": "AI, scale and task-based theories of automation (full paper)",
+   "author": "Danial Lashkari, Wensu Li, Christina Qiu and Neil Thompson, 2026 working paper",
+   "url": "https://poid.lse.ac.uk/textonly/publications/downloads/poidwp152.pdf",
+   "saved_file": "papers-2026-12/poidwp152.txt",
+   "sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5",
+   "bytes": 195879,
+   "original_file": "papers-2026-12/poidwp152.pdf",
+   "original_sha256": "936ec33b84bb2ce0bdff565ce63f4912f8121acb9d5f060c05080d5652b7d454",
+   "retrieved": "2026-12-28",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "pdf",
+   "note": "The saved text is extracted from the PDF. Used by the machine-cost sensitivity (site/machine_costs) and cited on the methods page.",
+   "claims": [
+    {
+     "id": "lashkari_vision_task_share",
+     "value": 3.5
+    },
+    {
+     "id": "lashkari_compute_price_fall",
+     "value": 26.4
+    },
+    {
+     "id": "lashkari_compute_price_fall_fast",
+     "value": 74
+    },
+    {
+     "id": "lashkari_vision_output_2075",
+     "value": 7
+    },
+    {
+     "id": "lashkari_vision_output_year",
+     "value": 2075
+    }
+   ]
+  },
+  {
+   "id": "clancy-incomplete-automation",
+   "title": "Growth with incomplete automation",
+   "author": "M. Clancy, What's New Under the Sun (Substack)",
+   "url": "https://mattsclancy.substack.com/p/growth-with-incomplete-automation",
+   "saved_file": "clancy/substack-growth-with-incomplete-automation.txt",
+   "sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb",
+   "bytes": 13090,
+   "retrieved": "2026-12-12",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "blog post",
+   "redistribution": "copyrighted-link-only",
+   "group": "Growth pace (Clancy, Forecasting Research Institute)",
+   "fetch": "html",
+   "note": "Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "clancy_incomplete_never_share",
+     "value": 3
+    },
+    {
+     "id": "clancy_incomplete_peak_below",
+     "value": 20
+    },
+    {
+     "id": "clancy_incomplete_peak_decade",
+     "value": 2040
+    },
+    {
+     "id": "clancy_incomplete_upper_bound",
+     "value": null
+    },
+    {
+     "id": "clancy_incomplete_explodes_year",
+     "value": 2050
+    },
+    {
+     "id": "clancy_incomplete_not_realistic",
+     "value": null
+    },
+    {
+     "id": "clancy_incomplete_upper_bound_on_growth",
+     "value": null
+    },
+    {
+     "id": "clancy_incomplete_jt_substitution",
+     "value": null
+    },
+    {
+     "id": "clancy_incomplete_typical_rate",
+     "value": null
     }
    ]
   }

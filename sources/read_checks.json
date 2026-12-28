@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
  "generated": "2026-12-28",
- "count": 246,
+ "count": 260,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1971,6 +1971,118 @@
    "found_in_saved_text": true,
    "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from",
    "saved_sha256": "10e57a2c77dbde5f8672cd742b405b15319a5eb28c92e2696b61d8bec27093dd"
+  },
+  "lashkari_vision_task_share": {
+   "value": 3.5,
+   "file": "sources/papers-2026-12/poidwp152.txt",
+   "pattern": "constituting\\s+3\\.5%\\s+of\\s+total\\s+tasks",
+   "found_in_saved_text": true,
+   "context": "weight to computer vision (Appendix Section B.3); this yields 659 vision tasks, constituting 3.5% of total tasks in the economy. We map the tasks to 4-digit NAICS industries using O*NET me",
+   "saved_sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5"
+  },
+  "lashkari_compute_price_fall": {
+   "value": 26.4,
+   "file": "sources/papers-2026-12/poidwp152.txt",
+   "pattern": "decline\\s+of\\s+26\\.4%\\s+in\\s+the\\s+dollar\\s+cost\\s+per\\s+FLOP",
+   "found_in_saved_text": true,
+   "context": "ne, we use recent estimates from Del Sozzo et al. (2025), which imply an annual decline of 26.4% in the dollar cost per FLOP. We also consider an alternative decline in the price of machines corresponding",
+   "saved_sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5"
+  },
+  "lashkari_compute_price_fall_fast": {
+   "value": 74,
+   "file": "sources/papers-2026-12/poidwp152.txt",
+   "pattern": "price\\s+of\\s+machines\\s+corresponding\\s+to\\s+74\\.0%",
+   "found_in_saved_text": true,
+   "context": ".4% in the dollar cost per FLOP. We also consider an alternative decline in the price of machines corresponding to 74.0%, which combines the baseline estimate with a rate of decline that accounts for",
+   "saved_sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5"
+  },
+  "lashkari_vision_output_2075": {
+   "value": 7,
+   "file": "sources/papers-2026-12/poidwp152.txt",
+   "pattern": "output\\s+rises\\s+by\\s+about\\s+7%\\s+by\\s+2075",
+   "found_in_saved_text": true,
+   "context": "35 (60% in employment-weighted terms as larger firms automate first). Aggregate output rises by about 7% by 2075, and real wages increase throughout. The labor share, however, traces a U-shape",
+   "saved_sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5"
+  },
+  "lashkari_vision_output_year": {
+   "value": 2075,
+   "file": "sources/papers-2026-12/poidwp152.txt",
+   "pattern": "output\\s+rises\\s+by\\s+about\\s+7%\\s+by\\s+2075",
+   "found_in_saved_text": true,
+   "context": "35 (60% in employment-weighted terms as larger firms automate first). Aggregate output rises by about 7% by 2075, and real wages increase throughout. The labor share, however, traces a U-shape",
+   "saved_sha256": "5c68c3a48a4ad5a3e4e70a9ba725e35642bc6ad66ccee55fafe45d0ed26977d5"
+  },
+  "clancy_incomplete_never_share": {
+   "value": 3,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "assume\\s+that\\s+3%\\s+of\\s+tasks\\s+can\\s+never\\s+be\\s+automated",
+   "found_in_saved_text": true,
+   "context": "lation shows the growth rate explodes by the year 2050. However, if you instead assume that 3% of tasks can never be automated - see this post for some discussion on why some share of tasks might permanentl",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_peak_below": {
+   "value": 20,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "peaks\\s+a\\s+bit\\s+below\\s+20%\\s+in\\s+the\\s+early\\s+2040s",
+   "found_in_saved_text": true,
+   "context": "ins. Growth initially accelerates, but instead of blowing past 20% per year, it peaks a bit below 20% in the early 2040s. After that, it begins to decline, bottlenecked on the remaining set of tasks t",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_peak_decade": {
+   "value": 2040,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "peaks\\s+a\\s+bit\\s+below\\s+20%\\s+in\\s+the\\s+early\\s+2040s",
+   "found_in_saved_text": true,
+   "context": "ins. Growth initially accelerates, but instead of blowing past 20% per year, it peaks a bit below 20% in the early 2040s. After that, it begins to decline, bottlenecked on the remaining set of tasks t",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_upper_bound": {
+   "value": null,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "illustrative\\s+upper\\s+bound",
+   "found_in_saved_text": true,
+   "context": "s. That’s about as fast as technology has ever progressed, and it’s meant as an illustrative upper bound exercise, not a realistic one - for example, this scenario would predict growth",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_explodes_year": {
+   "value": 2050,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "growth\\s+rate\\s+explodes\\s+by\\s+the\\s+year\\s+2050",
+   "found_in_saved_text": true,
+   "context": "an do, once they become sufficiently productive, then this simulation shows the growth rate explodes by the year 2050. However, if you instead assume that 3% of tasks can never be automated - see t",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_not_realistic": {
+   "value": null,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "illustrative\\s+upper\\s+bound\\s+exercise,\\s+not\\s+a\\s+realistic\\s+one",
+   "found_in_saved_text": true,
+   "context": "s. That’s about as fast as technology has ever progressed, and it’s meant as an illustrative upper bound exercise, not a realistic one - for example, this scenario would predict growth today is 4.5%, which is more",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_upper_bound_on_growth": {
+   "value": null,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "an\\s+illustrative\\s+upper\\s+bound\\s+on\\s+growth",
+   "found_in_saved_text": true,
+   "context": "of tasks that must be done by human labor. And as noted above, this scenario is an illustrative upper bound on growth: it assumes the productivity of machines in any part of the economy grows as ra",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_jt_substitution": {
+   "value": null,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "Jones\\s+and\\s+Tonetti\\s+assume\\s+-4",
+   "found_in_saved_text": true,
+   "context": "ticity of substitution. Hermle et al. (2026) use an elasticity parameter of -1; Jones and Tonetti assume -4, which implies it is harder for automated tasks to substitute for non-automated",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
+  },
+  "clancy_incomplete_typical_rate": {
+   "value": null,
+   "file": "sources/clancy/substack-growth-with-incomplete-automation.txt",
+   "pattern": "growth\\s+only\\s+ever\\s+gets\\s+slightly\\s+faster",
+   "found_in_saved_text": true,
+   "context": "ive scenario, where the productivity of machines follows the typical rate, then growth only ever gets slightly faster. Reconciling Differences Hermle et al. (2026) seems to imply that if we could a",
+   "saved_sha256": "439e30db7a00bc365917f063af51738479bed8dceabe1f1891d11496bc6932cb"
   }
  }
 }

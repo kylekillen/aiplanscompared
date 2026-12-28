@@ -174,6 +174,7 @@ Safety, on this site, means lowering the chance that AI systems slip out of huma
 ## Biggest unknowns
 
 - The benefit levels, which the proposers do not give.
+- What it costs to build and run the machines, which our main runs leave out. In the middle setting of [a separate run](../how-we-tested.md#what-does-it-cost-to-build-and-run-the-machines), in the explosive world, the adult with no work or savings ends 2040 at [[12.2||site/machine_costs/runs/central/explosive/tiers/households/no_assets||DERIVED]] times today's income under the version of this plan we rank by, instead of [[16.8||site/machine_costs/runs/off/explosive/tiers/households/no_assets||DERIVED]].
 
 ## What would change our mind
 
