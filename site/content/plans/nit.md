@@ -182,6 +182,7 @@ Safety, on this site, means lowering the chance that AI systems slip out of huma
 ## Biggest unknowns
 
 - The level of the floor, how fast it is withdrawn, and what funds it once wages fall. One of the two sources leaves all three open.
+- Which tax pays for it, and whether a floor is the best use of the money. In [a 2026 working paper](https://ideas.repec.org/p/grz/wpaper/2026-30.html) that has not yet been peer reviewed, the economist Alexander Hansak asks what a higher tax on consumption should pay for, in a model of working lives fitted to American data. Paying for an income guarantee with that tax, and not with a tax on earnings, leaves people entering working life better off in his model, and at the same guarantee it supports more productive capital. But using the money to cut the tax on earnings, with unemployment insurance kept, delivers about four fifths of that advantage, or more than half of it when benefits and pensions are indexed, meaning raised regularly by a set rule. Replacing unemployment insurance with the guarantee raises the gain further, chiefly because people work shorter weeks, though it moves support away from people who have just lost a job, and joblessness lasts longer. MOSAIC's sales tax is a tax on consumption. Our runs raise no tax for this plan, so its cost shows up as public debt, and our model has no consumption tax; they cannot test any of this. We have read only the abstract.
 
 ## What would change our mind
 

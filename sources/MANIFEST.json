@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "counts": {
-  "sources": 85,
-  "sources_with_claims": 79,
-  "claims": 243,
+  "sources": 86,
+  "sources_with_claims": 80,
+  "claims": 246,
   "by_redistribution": {
-   "copyrighted-link-only": 57,
+   "copyrighted-link-only": 58,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -2609,6 +2609,36 @@
     {
      "id": "engen_hubbard_debt_rate_slope_bp",
      "value": 3
+    }
+   ]
+  },
+  {
+   "id": "lashkari-2026-abstract",
+   "title": "AI, scale and task-based theories of automation (abstract)",
+   "author": "Danial Lashkari, Wensu Li, Christina Qiu and Neil Thompson, 2026 working paper",
+   "url": "https://ideas.repec.org/p/cep/poidwp/152.html",
+   "saved_file": "papers-2026-12/lashkari-abstract.txt",
+   "sha256": "10e57a2c77dbde5f8672cd742b405b15319a5eb28c92e2696b61d8bec27093dd",
+   "bytes": 6000,
+   "retrieved": "2026-12-28",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "lashkari_vision_firms_2035",
+     "value": 23
+    },
+    {
+     "id": "lashkari_vision_employment_2035",
+     "value": 60
+    },
+    {
+     "id": "lashkari_vision_year",
+     "value": 2035
     }
    ]
   }

@@ -134076,6 +134076,27 @@
     "found_in_saved_text": true,
     "context": "perience, has concluded, \u201cIn the end, land value taxation was the scapegoat for infrequent and inaccurate assessments and clumsy rate-setting procedures [in Pittsburgh]\u2026.\u201d Despite this reversal, si"
    },
+   "lashkari_vision_firms_2035": {
+    "value": 23,
+    "file": "sources/papers-2026-12/lashkari-abstract.txt",
+    "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+    "found_in_saved_text": true,
+    "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from"
+   },
+   "lashkari_vision_employment_2035": {
+    "value": 60,
+    "file": "sources/papers-2026-12/lashkari-abstract.txt",
+    "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+    "found_in_saved_text": true,
+    "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from"
+   },
+   "lashkari_vision_year": {
+    "value": 2035,
+    "file": "sources/papers-2026-12/lashkari-abstract.txt",
+    "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+    "found_in_saved_text": true,
+    "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from"
+   },
    "worldbank_us_resource_rents_2020": {
     "value": 0.33,
     "file": "sources/land/worldbank-us-natural-resource-rents.json",

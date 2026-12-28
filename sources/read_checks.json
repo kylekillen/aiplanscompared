@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-24",
- "count": 243,
+ "generated": "2026-12-28",
+ "count": 246,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -1947,6 +1947,30 @@
    "found_in_saved_text": true,
    "context": "valent to one percent of GDP, all else equal, would be expected to increase the long-term real rate of interest by about three basis points, though one specification suggests a larger impact, while some estimates are no",
    "saved_sha256": "7e1460a5037c7f0c4de6598e719ccd64b1a073a5c12294db38e8d0838e11be16"
+  },
+  "lashkari_vision_firms_2035": {
+   "value": 23,
+   "file": "sources/papers-2026-12/lashkari-abstract.txt",
+   "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+   "found_in_saved_text": true,
+   "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from",
+   "saved_sha256": "10e57a2c77dbde5f8672cd742b405b15319a5eb28c92e2696b61d8bec27093dd"
+  },
+  "lashkari_vision_employment_2035": {
+   "value": 60,
+   "file": "sources/papers-2026-12/lashkari-abstract.txt",
+   "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+   "found_in_saved_text": true,
+   "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from",
+   "saved_sha256": "10e57a2c77dbde5f8672cd742b405b15319a5eb28c92e2696b61d8bec27093dd"
+  },
+  "lashkari_vision_year": {
+   "value": 2035,
+   "file": "sources/papers-2026-12/lashkari-abstract.txt",
+   "pattern": "reaching\\s+23%\\s+of\\s+firms\\s+\\(60%\\s+of\\s+employment\\)\\s+by\\s+2035",
+   "found_in_saved_text": true,
+   "context": "stimates of the decline in compute prices, the model projects rapid automation, reaching 23% of firms (60% of employment) by 2035. The labor share traces a U-shape as the substitution elasticity declines from",
+   "saved_sha256": "10e57a2c77dbde5f8672cd742b405b15319a5eb28c92e2696b61d8bec27093dd"
   }
  }
 }

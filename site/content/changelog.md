@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 28, 2026: Four new papers on AI, jobs and who pays
+
+Version 1.19.
+
+**What changed.** Four papers from this month's search are now on the site. The methods page cites a projection of how fast one kind of AI, software that interprets images, could spread, beside the other evidence on how likely each future is. It also lists two more proposals we looked at and did not test: a tax on data centers paid in computing power, and a dividend from highly automated firms joined to wage insurance and a shorter week. The negative income tax (Jacobs and Imas; Schreiber and Shapira) page now lists, as an open question, which tax should pay for a floor and whether a floor is the best use of the money. No result changed.
+
+**Why.** Our daily search now covers research papers. For these four we have read only the abstract, because our software could not open the full papers. That was enough to say what each one reports and not enough to run anything from it, and the pages say so.
+
+**Prompted by.** [Lashkari, Li, Qiu and Thompson](https://ideas.repec.org/p/cep/poidwp/152.html); [Alexander Hansak](https://ideas.repec.org/p/grz/wpaper/2026-30.html); [William Leung](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7828021); [Tanmay Bhardwaj](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818858).
+
+**Pages touched.** [how we tested](how-we-tested.md), [the negative income tax](plans/nit.md), this page.
+
 ## December 25, 2026: The home page calculator's switches now say what they do
 
 Version 1.18.
@@ -24,7 +36,7 @@ Version 1.17.
 
 **Prompted by.** [Reports filed on the public repository: plans paid for by borrowing](https://github.com/kylekillen/aiplanscompared/issues/8); [how much tax escapes](https://github.com/kylekillen/aiplanscompared/issues/9).
 
-**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), [the negative income tax (Jacobs and Imas; Schreiber and Shapira)](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)](plans/composite.md), [for experts](for-experts.md), this page.
+**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), [the negative income tax](plans/nit.md), [Pressley's federal job guarantee](plans/job-guarantee.md), [the composite design (a tax on capital income, a tax on land and resource rents, an equal check and a wage bridge)](plans/composite.md), [for experts](for-experts.md), this page.
 
 ## December 23, 2026: Fixes from an outside reading of our code
 
