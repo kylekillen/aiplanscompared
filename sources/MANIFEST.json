@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "counts": {
-  "sources": 88,
-  "sources_with_claims": 82,
-  "claims": 260,
+  "sources": 90,
+  "sources_with_claims": 84,
+  "claims": 270,
   "by_redistribution": {
-   "copyrighted-link-only": 60,
+   "copyrighted-link-only": 62,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -2733,6 +2733,82 @@
     {
      "id": "clancy_incomplete_typical_rate",
      "value": null
+    }
+   ]
+  },
+  {
+   "id": "oecd-ai-survey-2026",
+   "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI (abstract page)",
+   "author": "F. Filippucci, P. Gal, T. Kozluk, M. Schief, F. Unsal and A. Cancellieri, OECD, 2026",
+   "url": "https://ideas.repec.org/p/oec/comaaa/71-en.html",
+   "saved_file": "papers-2026-12/oecd-survey-abstract.txt",
+   "sha256": "77acb2d07cf020bc544c9dcd1dc5ed99d6a5740a85cf124d59fb4a4b2d2d21d9",
+   "bytes": 7794,
+   "retrieved": "2026-12-29",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "oecd_ai_survey_countries",
+     "value": 62
+    },
+    {
+     "id": "oecd_ai_any_use_low",
+     "value": 60
+    },
+    {
+     "id": "oecd_ai_any_use_high",
+     "value": 75
+    },
+    {
+     "id": "oecd_ai_daily_work_use",
+     "value": 6
+    },
+    {
+     "id": "oecd_ai_core_tasks",
+     "value": 20
+    },
+    {
+     "id": "oecd_ai_mfp_low",
+     "value": 0.2
+    },
+    {
+     "id": "oecd_ai_mfp_high",
+     "value": 0.6
+    }
+   ]
+  },
+  {
+   "id": "jang-yun-2026",
+   "title": "The Impact of AI Diffusion on the Labor Market: Task Shifts in Occupational Labor Demand (abstract page)",
+   "author": "Youngsoo Jang and Jinyeong Yun, 2026 working paper",
+   "url": "https://ideas.repec.org/p/yon/wpaper/2026rwp-300.html",
+   "saved_file": "papers-2026-12/jang-yun-abstract.txt",
+   "sha256": "f9ef06f0a5bdc7d9f4f5ca51d91b0d7b4b172b5006f071eda4e5a866c2044b03",
+   "bytes": 7793,
+   "retrieved": "2026-12-29",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "korea_ai_wage_gain",
+     "value": 2.1
+    },
+    {
+     "id": "korea_ai_welfare_gain",
+     "value": 1.7
+    },
+    {
+     "id": "korea_ai_losers",
+     "value": 43
     }
    ]
   }

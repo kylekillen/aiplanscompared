@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 29, 2026: What AI has done so far, and why that may not settle it
+
+Version 1.21.
+
+**What changed.** The methods page now cites four more research papers beside the other evidence on how likely each future is. Three look at AI already in use: a survey of many countries by economists at the OECD, a Bank of Spain paper on Spanish firms, and a study of workers in Korea. The OECD survey finds AI used widely, but not deeply at work, with room for productivity gains. The Spanish paper finds use rising and little effect on jobs so far. The Korean study, which feeds its estimates into a model, puts the average gain in wages at a small amount and a large minority of workers worse off. The fourth is a theory by the economist Oded Galor of how steady growth could hide a coming jump. No result changed.
+
+**Why.** The page had forecasts and theory but little on what AI has done so far. In all five of our worlds few jobs are lost in the first years, so a small effect on jobs today cannot say which one we are in. Growth would tell sooner, because our two fastest worlds pull away before the decade ends. The page now says both, and names two things our model leaves out: new tasks that AI creates for people, and AI that does its own research. None of these papers has been through a journal's peer review as far as we know, and we have read only their abstracts. The page says so for each.
+
+**Prompted by.** [Filippucci, Gal, Kozluk, Schief, Unsal and Cancellieri (OECD)](https://ideas.repec.org/p/oec/comaaa/71-en.html); [Jacob Hess and Diana Posada Restrepo (Bank of Spain)](https://ideas.repec.org/p/bde/opaper/2624e.html); [Youngsoo Jang and Jinyeong Yun](https://ideas.repec.org/p/yon/wpaper/2026rwp-300.html); [Oded Galor](https://ideas.repec.org/p/ces/ceswps/_13163.html).
+
+**Pages touched.** [how we tested](how-we-tested.md), this page.
+
 ## December 28, 2026: What it costs to build and run the machines
 
 Version 1.20.

@@ -134195,6 +134195,76 @@
     "found_in_saved_text": true,
     "context": "35 (60% in employment-weighted terms as larger firms automate first). Aggregate output rises by about 7% by 2075, and real wages increase throughout. The labor share, however, traces a U-shape"
    },
+   "oecd_ai_survey_countries": {
+    "value": 62,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "covering\\s+62\\s+countries\\s+in\\s+2026",
+    "found_in_saved_text": true,
+    "context": "bstract This paper presents evidence from the new Global Economic Survey on AI, covering 62 countries in 2026 and providing harmonised measures of generative Artificial Intelligence (AI) us"
+   },
+   "oecd_ai_any_use_low": {
+    "value": 60,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "with\\s+60.75%\\s+of\\s+adults\\s+reporting\\s+use\\s+in\\s+most\\s+OECD\\s+countries",
+    "found_in_saved_text": true,
+    "context": "adoption barriers and sentiment regarding AI. Generative AI use is widespread, with 60\u201375% of adults reporting use in most OECD countries. Workplace adoption, however, remains lower and shallow: daily work use average"
+   },
+   "oecd_ai_any_use_high": {
+    "value": 75,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "with\\s+60.75%\\s+of\\s+adults\\s+reporting\\s+use\\s+in\\s+most\\s+OECD\\s+countries",
+    "found_in_saved_text": true,
+    "context": "adoption barriers and sentiment regarding AI. Generative AI use is widespread, with 60\u201375% of adults reporting use in most OECD countries. Workplace adoption, however, remains lower and shallow: daily work use average"
+   },
+   "oecd_ai_daily_work_use": {
+    "value": 6,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "daily\\s+work\\s+use\\s+averages\\s+6%\\s+of\\s+adults\\s+across\\s+OECD\\s+countries",
+    "found_in_saved_text": true,
+    "context": "in most OECD countries. Workplace adoption, however, remains lower and shallow: daily work use averages 6% of adults across OECD countries, and only 20% of employed respondents use AI for core tasks. Despite this, adop"
+   },
+   "oecd_ai_core_tasks": {
+    "value": 20,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "only\\s+20%\\s+of\\s+employed\\s+respondents\\s+use\\s+AI\\s+for\\s+core\\s+tasks",
+    "found_in_saved_text": true,
+    "context": "er and shallow: daily work use averages 6% of adults across OECD countries, and only 20% of employed respondents use AI for core tasks. Despite this, adoption has already created scope for gains equivalent to 0.2\u20130"
+   },
+   "oecd_ai_mfp_low": {
+    "value": 0.2,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "gains\\s+equivalent\\s+to\\s+0\\.2.0\\.6\\s+percentage\\s+points\\s+of\\s+annual\\s+multifactor",
+    "found_in_saved_text": true,
+    "context": "nts use AI for core tasks. Despite this, adoption has already created scope for gains equivalent to 0.2\u20130.6 percentage points of annual multifactor productivity growth in the OECD. Adoption is lower in lower-income developing a"
+   },
+   "oecd_ai_mfp_high": {
+    "value": 0.6,
+    "file": "sources/papers-2026-12/oecd-survey-abstract.txt",
+    "pattern": "gains\\s+equivalent\\s+to\\s+0\\.2.0\\.6\\s+percentage\\s+points\\s+of\\s+annual\\s+multifactor",
+    "found_in_saved_text": true,
+    "context": "nts use AI for core tasks. Despite this, adoption has already created scope for gains equivalent to 0.2\u20130.6 percentage points of annual multifactor productivity growth in the OECD. Adoption is lower in lower-income developing a"
+   },
+   "korea_ai_wage_gain": {
+    "value": 2.1,
+    "file": "sources/papers-2026-12/jang-yun-abstract.txt",
+    "pattern": "wages\\s+rise\\s+by\\s+2\\.1\\s+percent\\s+and\\s+welfare\\s+by\\s+1\\.7\\s+percent\\s+on\\s+average",
+    "found_in_saved_text": true,
+    "context": "task shift favors labor. The overall effect is accordingly a mild improvement: wages rise by 2.1 percent and welfare by 1.7 percent on average. The effects are far from uniform, however. The dispersion of wage changes acro"
+   },
+   "korea_ai_welfare_gain": {
+    "value": 1.7,
+    "file": "sources/papers-2026-12/jang-yun-abstract.txt",
+    "pattern": "wages\\s+rise\\s+by\\s+2\\.1\\s+percent\\s+and\\s+welfare\\s+by\\s+1\\.7\\s+percent\\s+on\\s+average",
+    "found_in_saved_text": true,
+    "context": "task shift favors labor. The overall effect is accordingly a mild improvement: wages rise by 2.1 percent and welfare by 1.7 percent on average. The effects are far from uniform, however. The dispersion of wage changes acro"
+   },
+   "korea_ai_losers": {
+    "value": 43,
+    "file": "sources/papers-2026-12/jang-yun-abstract.txt",
+    "pattern": "43\\s+percent\\s+of\\s+workers\\s+experience\\s+welfare\\s+losses",
+    "found_in_saved_text": true,
+    "context": "attainment gain the least. Although every age-education group gains on average, 43 percent of workers experience welfare losses, and whether a worker loses depends mainly on the occupation in which the worke"
+   },
    "worldbank_us_resource_rents_2020": {
     "value": 0.33,
     "file": "sources/land/worldbank-us-natural-resource-rents.json",

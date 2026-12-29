@@ -29,5 +29,16 @@ _READ += [
  ("lashkari_compute_price_fall_fast", 74, "papers-2026-12/poidwp152.txt", r"price\s+of\s+machines\s+corresponding\s+to\s+74\.0%"),
  ("lashkari_vision_output_2075", 7, "papers-2026-12/poidwp152.txt", r"output\s+rises\s+by\s+about\s+7%\s+by\s+2075"),
  ("lashkari_vision_output_year", 2075, "papers-2026-12/poidwp152.txt", r"output\s+rises\s+by\s+about\s+7%\s+by\s+2075"),
+ # Daily batch 2026-12-29: the OECD survey and the Korean paper, abstracts only.
+ ("oecd_ai_survey_countries", 62, "papers-2026-12/oecd-survey-abstract.txt", r"covering\s+62\s+countries\s+in\s+2026"),
+ ("oecd_ai_any_use_low", 60, "papers-2026-12/oecd-survey-abstract.txt", r"with\s+60.75%\s+of\s+adults\s+reporting\s+use\s+in\s+most\s+OECD\s+countries"),
+ ("oecd_ai_any_use_high", 75, "papers-2026-12/oecd-survey-abstract.txt", r"with\s+60.75%\s+of\s+adults\s+reporting\s+use\s+in\s+most\s+OECD\s+countries"),
+ ("oecd_ai_daily_work_use", 6, "papers-2026-12/oecd-survey-abstract.txt", r"daily\s+work\s+use\s+averages\s+6%\s+of\s+adults\s+across\s+OECD\s+countries"),
+ ("oecd_ai_core_tasks", 20, "papers-2026-12/oecd-survey-abstract.txt", r"only\s+20%\s+of\s+employed\s+respondents\s+use\s+AI\s+for\s+core\s+tasks"),
+ ("oecd_ai_mfp_low", 0.2, "papers-2026-12/oecd-survey-abstract.txt", r"gains\s+equivalent\s+to\s+0\.2.0\.6\s+percentage\s+points\s+of\s+annual\s+multifactor"),
+ ("oecd_ai_mfp_high", 0.6, "papers-2026-12/oecd-survey-abstract.txt", r"gains\s+equivalent\s+to\s+0\.2.0\.6\s+percentage\s+points\s+of\s+annual\s+multifactor"),
+ ("korea_ai_wage_gain", 2.1, "papers-2026-12/jang-yun-abstract.txt", r"wages\s+rise\s+by\s+2\.1\s+percent\s+and\s+welfare\s+by\s+1\.7\s+percent\s+on\s+average"),
+ ("korea_ai_welfare_gain", 1.7, "papers-2026-12/jang-yun-abstract.txt", r"wages\s+rise\s+by\s+2\.1\s+percent\s+and\s+welfare\s+by\s+1\.7\s+percent\s+on\s+average"),
+ ("korea_ai_losers", 43, "papers-2026-12/jang-yun-abstract.txt", r"43\s+percent\s+of\s+workers\s+experience\s+welfare\s+losses"),
  ("worldbank_us_resource_rents_2020", 0.33, "land/worldbank-us-natural-resource-rents.json", r'"date":"2020","value":0\.3295'),
 ]
