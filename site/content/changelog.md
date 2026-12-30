@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 30, 2026: How big a pay cut do people take after losing a job?
+
+Version 1.22.
+
+**What changed.** Our model assumes that someone who loses a job and moves into the work that remains earns a quarter less than the old job would now pay. A new paper reports survey figures in which workers under their mid-fifties who were back at work earned nearly as much as they used to. That is not the same comparison, and it leaves out people who were not back at work, so we used it as a test. We ran every plan again with two smaller cuts and one larger one, in every future except slow adoption. Where little happens and in the fast future, a smaller cut leaves people who lose a job better off under most plans. In the very fast future it changes almost nothing. In the explosive future it lowers the middle adult's income. One first place changes, and it favors the design we chose: where little happens, our design moves ahead of a guaranteed public job for the young worker who loses a first job, if the guaranteed wage rises only with prices. If it rises with average income, the guarantee stays ahead. The main figures still use a quarter, and the page says why. The methods page also cites three more new papers: interviews with American workers on which of their key tasks they use AI for, a study of young workers in the occupations that use AI most, and a theory of who gains when machines take only part of a job.
+
+**Why.** The quarter came from a study of long-serving workers, and we had said it might be too harsh for a young one. These figures gave us smaller cuts to test. None of the four papers has been through a journal's peer review as far as we know, and the page says how much of each one we have read.
+
+**Prompted by.** [Eduardo Levy Yeyati and Danilo Trupkin](https://arxiv.org/abs/2612.44049); [Dita Eckardt and Friedrich Geiecke](https://arxiv.org/abs/2612.42986); [Leonardo Camacho Peláez](https://arxiv.org/abs/2612.39375); [Tianyu Fan and Pascual Restrepo](https://www.nber.org/papers/w36136).
+
+**Pages touched.** [how we tested](how-we-tested.md), [the technical write-up](technical.md), this page.
+
 ## December 29, 2026: What AI has done so far, and why that may not settle it
 
 Version 1.21.

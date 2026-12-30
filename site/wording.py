@@ -11,7 +11,7 @@ import re
 
 # ---- 1. strings from results.json: spelling, and labels that only made sense inside the modeling
 US = [
-    ("programme", "program"), ("cheque", "check"), ("favour", "favor"), ("judgement", "judgment"),
+    ("cheque", "check"), ("favour", "favor"), ("judgement", "judgment"),
     ("none / low / central / high leakage from the collectability arm", "nothing, a little, a middling share or a large share escapes the tax"),
     ("collectability arm", "study of how much tax escapes"),
     ("as rendered in section 13", "with the benefit levels we chose"),
@@ -21,6 +21,7 @@ US = [
     ("annual share-and-land levy rate", "yearly rate of the share and land levy"),
 ]
 def us(text):
+    text = re.sub(r"\b([Pp])rogramme(s?)\b", r"\1rogram\2", text)      # whole word: programmers keep their letters
     for a, b in US:
         text = text.replace(a, b).replace(a.capitalize(), b.capitalize())
     return text

@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "counts": {
-  "sources": 90,
-  "sources_with_claims": 84,
-  "claims": 270,
+  "sources": 93,
+  "sources_with_claims": 87,
+  "claims": 284,
   "by_redistribution": {
-   "copyrighted-link-only": 62,
+   "copyrighted-link-only": 65,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -2809,6 +2809,116 @@
     {
      "id": "korea_ai_losers",
      "value": 43
+    }
+   ]
+  },
+  {
+   "id": "eckardt-geiecke-2026",
+   "title": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews",
+   "author": "Dita Eckardt and Friedrich Geiecke, 2026 preprint",
+   "url": "https://arxiv.org/html/2612.42986",
+   "saved_file": "papers-2026-12/eckardt-geiecke-full.txt",
+   "sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c",
+   "bytes": 60560,
+   "retrieved": "2026-12-30",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Saved text stops after the results on automation. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "us_interviews_workers",
+     "value": 769
+    },
+    {
+     "id": "us_interviews_any_use",
+     "value": 51
+    },
+    {
+     "id": "us_interviews_task_share",
+     "value": 14
+    },
+    {
+     "id": "us_interviews_at_most_tenth",
+     "value": 57
+    },
+    {
+     "id": "us_interviews_full_automation",
+     "value": 3.5
+    }
+   ]
+  },
+  {
+   "id": "camacho-pelaez-2026",
+   "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+   "author": "Leonardo Camacho Peláez, 2026 preprint",
+   "url": "https://arxiv.org/html/2612.39375",
+   "saved_file": "papers-2026-12/camacho-pelaez-full.txt",
+   "sha256": "96652fa13cde700eb4ff8f07cf178cfb3e5f3a995d22b830ee56b669af55cfeb",
+   "bytes": 26238,
+   "retrieved": "2026-12-30",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Cited beside the hiring-freeze run; no run uses it.",
+   "claims": [
+    {
+     "id": "first_rung_occupations",
+     "value": 294
+    },
+    {
+     "id": "first_rung_gap_2025",
+     "value": 20
+    },
+    {
+     "id": "first_rung_gap_2022",
+     "value": 15
+    },
+    {
+     "id": "first_rung_no_use",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "id": "levy-yeyati-trupkin-2026",
+   "title": "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation",
+   "author": "Eduardo Levy Yeyati and Danilo Trupkin, 2026 preprint",
+   "url": "https://arxiv.org/html/2612.44049",
+   "saved_file": "papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c",
+   "bytes": 60609,
+   "retrieved": "2026-12-30",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Saved text stops in the calibration section. Its shares of old pay kept by displaced workers set two of the cuts in paper/code/reentry_arm.py.",
+   "claims": [
+    {
+     "id": "displaced_keep_young",
+     "value": 95
+    },
+    {
+     "id": "displaced_keep_prime",
+     "value": 91.7
+    },
+    {
+     "id": "displaced_keep_older",
+     "value": 74
+    },
+    {
+     "id": "displaced_exit_young",
+     "value": 3.9
+    },
+    {
+     "id": "displaced_exit_older",
+     "value": 18.3
     }
    ]
   }

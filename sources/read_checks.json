@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-29",
- "count": 270,
+ "generated": "2026-12-30",
+ "count": 284,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -2163,6 +2163,118 @@
    "found_in_saved_text": true,
    "context": "attainment gain the least. Although every age-education group gains on average, 43 percent of workers experience welfare losses, and whether a worker loses depends mainly on the occupation in which the worke",
    "saved_sha256": "f9ef06f0a5bdc7d9f4f5ca51d91b0d7b4b172b5006f071eda4e5a866c2044b03"
+  },
+  "us_interviews_workers": {
+   "value": 769,
+   "file": "sources/papers-2026-12/eckardt-geiecke-full.txt",
+   "pattern": "We\\s+interview\\s+769\\s+US\\s+workers",
+   "found_in_saved_text": true,
+   "context": "ks and reasons. It also guards against automated survey responses by text bots. We interview 769 US workers recruited on Prolific in September and October 2026. As broad occupational cove",
+   "saved_sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c"
+  },
+  "us_interviews_any_use": {
+   "value": 51,
+   "file": "sources/papers-2026-12/eckardt-geiecke-full.txt",
+   "pattern": "51%\\s+of\\s+workers\\s+use\\s+AI\\s+for\\s+at\\s+least\\s+one\\s+key\\s+task",
+   "found_in_saved_text": true,
+   "context": "rkers use AI for at most one tenth of their key tasks. At the extensive margin, 51% of workers use AI for at least one key task. At the intensive margin, these AI users use it for only 27% of their key tasks",
+   "saved_sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c"
+  },
+  "us_interviews_task_share": {
+   "value": 14,
+   "file": "sources/papers-2026-12/eckardt-geiecke-full.txt",
+   "pattern": "On\\s+average,\\s+AI\\s+is\\s+used\\s+for\\s+14%\\s+of\\s+a\\s+worker.s\\s+key\\s+tasks",
+   "found_in_saved_text": true,
+   "context": "ive margins, 57% of US workers use AI for at most one tenth of their key tasks. On average, AI is used for 14% of a worker’s key tasks, 17% in cognitive occupations and 7% in manual occupations. Across all workers,",
+   "saved_sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c"
+  },
+  "us_interviews_at_most_tenth": {
+   "value": 57,
+   "file": "sources/papers-2026-12/eckardt-geiecke-full.txt",
+   "pattern": "57%\\s+of\\s+US\\s+workers\\s+use\\s+AI\\s+for\\s+at\\s+most\\s+one\\s+tenth",
+   "found_in_saved_text": true,
+   "context": "(see Table C1 in Appendix C ). Combining the extensive and intensive margins, 57% of US workers use AI for at most one tenth of their key tasks. On average, AI is used for 14% of a worker’s key tasks, 17%",
+   "saved_sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c"
+  },
+  "us_interviews_full_automation": {
+   "value": 3.5,
+   "file": "sources/papers-2026-12/eckardt-geiecke-full.txt",
+   "pattern": "only\\s+3\\.5%\\s+of\\s+respondents\\s+who\\s+use\\s+AI\\s+report",
+   "found_in_saved_text": true,
+   "context": "gments tasks and rarely automates them. When asked about end-to-end automation, only 3.5% of respondents who use AI report a key task that AI now handles entirely on its own. Saving time or effort is th",
+   "saved_sha256": "62a74ceecc58b370358545e9414ce297b0cb61553f89134a19affcc94f7a5f0c"
+  },
+  "first_rung_occupations": {
+   "value": 294,
+   "file": "sources/papers-2026-12/camacho-pelaez-full.txt",
+   "pattern": "public\\s+data\\s+on\\s+294\\s+occupations",
+   "found_in_saved_text": true,
+   "context": "t was in 2014–19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind, and when. Only one age group shows a",
+   "saved_sha256": "96652fa13cde700eb4ff8f07cf178cfb3e5f3a995d22b830ee56b669af55cfeb"
+  },
+  "first_rung_gap_2025": {
+   "value": 20,
+   "file": "sources/papers-2026-12/camacho-pelaez-full.txt",
+   "pattern": "stood\\s+20%\\s+below\\s+its\\s+2014.19\\s+average\\s+in\\s+2025",
+   "found_in_saved_text": true,
+   "context": "sed fifth of occupations, the ratio of workers aged 20–24 to workers aged 35–44 stood 20% below its 2014–19 average in 2025. It was already 15% below in 2022 (Figure 2 ). ChatGPT was released in the las",
+   "saved_sha256": "96652fa13cde700eb4ff8f07cf178cfb3e5f3a995d22b830ee56b669af55cfeb"
+  },
+  "first_rung_gap_2022": {
+   "value": 15,
+   "file": "sources/papers-2026-12/camacho-pelaez-full.txt",
+   "pattern": "already\\s+15%\\s+below\\s+in\\s+2022",
+   "found_in_saved_text": true,
+   "context": "20–24 to workers aged 35–44 stood 20% below its 2014–19 average in 2025. It was already 15% below in 2022 (Figure 2 ). ChatGPT was released in the last weeks of that year. Any account",
+   "saved_sha256": "96652fa13cde700eb4ff8f07cf178cfb3e5f3a995d22b830ee56b669af55cfeb"
+  },
+  "first_rung_no_use": {
+   "value": 6,
+   "file": "sources/papers-2026-12/camacho-pelaez-full.txt",
+   "pattern": "no\\s+measured\\s+AI\\s+use,\\s+it\\s+is\\s+6%\\s+lower",
+   "found_in_saved_text": true,
+   "context": "worker aged 35–44 is a fifth lower than it was in 2014–19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind,",
+   "saved_sha256": "96652fa13cde700eb4ff8f07cf178cfb3e5f3a995d22b830ee56b669af55cfeb"
+  },
+  "displaced_keep_young": {
+   "value": 95,
+   "file": "sources/papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "pattern": "0\\.950\\s+0\\.917\\s+0\\.740",
+   "found_in_saved_text": true,
+   "context": "tive value w j w_{j} 0.781 1.301 1.401 Retained share γ j \\gamma_{j} 0.950 0.917 0.740 Reference exit x ̄ j \\bar{x}_{j} 0.039 0.064 0.183 Mean age 27.6",
+   "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
+  },
+  "displaced_keep_prime": {
+   "value": 91.7,
+   "file": "sources/papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "pattern": "0\\.950\\s+0\\.917\\s+0\\.740",
+   "found_in_saved_text": true,
+   "context": "tive value w j w_{j} 0.781 1.301 1.401 Retained share γ j \\gamma_{j} 0.950 0.917 0.740 Reference exit x ̄ j \\bar{x}_{j} 0.039 0.064 0.183 Mean age 27.6",
+   "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
+  },
+  "displaced_keep_older": {
+   "value": 74,
+   "file": "sources/papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "pattern": "0\\.950\\s+0\\.917\\s+0\\.740",
+   "found_in_saved_text": true,
+   "context": "tive value w j w_{j} 0.781 1.301 1.401 Retained share γ j \\gamma_{j} 0.950 0.917 0.740 Reference exit x ̄ j \\bar{x}_{j} 0.039 0.064 0.183 Mean age 27.6",
+   "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
+  },
+  "displaced_exit_young": {
+   "value": 3.9,
+   "file": "sources/papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "pattern": "0\\.039\\s+for\\s+young,\\s+0\\.064\\s+for\\s+prime-age,\\s+and\\s+0\\.183\\s+for\\s+older",
+   "found_in_saved_text": true,
+   "context": "t q = 0 q=0 , the exit probability equals the CPS reference rate of each group: 0.039 for young, 0.064 for prime-age, and 0.183 for older workers. At q = 1 q=1 , it rises to 0.061, 0.097, and 0.261. The increase is la",
+   "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
+  },
+  "displaced_exit_older": {
+   "value": 18.3,
+   "file": "sources/papers-2026-12/levy-yeyati-trupkin-full.txt",
+   "pattern": "0\\.039\\s+for\\s+young,\\s+0\\.064\\s+for\\s+prime-age,\\s+and\\s+0\\.183\\s+for\\s+older",
+   "found_in_saved_text": true,
+   "context": "t q = 0 q=0 , the exit probability equals the CPS reference rate of each group: 0.039 for young, 0.064 for prime-age, and 0.183 for older workers. At q = 1 q=1 , it rises to 0.061, 0.097, and 0.261. The increase is la",
+   "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
   }
  }
 }
