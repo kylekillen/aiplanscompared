@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2026-12-30",
- "count": 284,
+ "generated": "2026-12-31",
+ "count": 300,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -2275,6 +2275,134 @@
    "found_in_saved_text": true,
    "context": "t q = 0 q=0 , the exit probability equals the CPS reference rate of each group: 0.039 for young, 0.064 for prime-age, and 0.183 for older workers. At q = 1 q=1 , it rises to 0.061, 0.097, and 0.261. The increase is la",
    "saved_sha256": "4808da3279cd7567603003e40d58d39844a25e2ace6476df29dacff981faec3c"
+  },
+  "inspection_plants": {
+   "value": 14,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "across\\s+14\\s+plants\\s+over\\s+60\\s+weeks",
+   "found_in_saved_text": true,
+   "context": "he deployment of a machine-learning visual inspection tool in quality assurance across 14 plants over 60 weeks. We separate where the tool is enabled (extensive margin) from the share of dec",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "inspection_weeks": {
+   "value": 60,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "across\\s+14\\s+plants\\s+over\\s+60\\s+weeks",
+   "found_in_saved_text": true,
+   "context": "he deployment of a machine-learning visual inspection tool in quality assurance across 14 plants over 60 weeks. We separate where the tool is enabled (extensive margin) from the share of dec",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "inspection_enabled_start": {
+   "value": 30,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "AI-enabled\\s+components\\s+rises\\s+from\\s+30%\\s+to\\s+70%",
+   "found_in_saved_text": true,
+   "context": "lmost entirely along the extensive margin: the share of inspection decisions on AI-enabled components rises from 30% to 70%, whereas the AI automates only about one third of decisions where enabled, with",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "inspection_enabled_end": {
+   "value": 70,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "AI-enabled\\s+components\\s+rises\\s+from\\s+30%\\s+to\\s+70%",
+   "found_in_saved_text": true,
+   "context": "lmost entirely along the extensive margin: the share of inspection decisions on AI-enabled components rises from 30% to 70%, whereas the AI automates only about one third of decisions where enabled, with",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "inspection_ai_start": {
+   "value": 16,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "rises\\s+only\\s+from\\s+16%\\s+to\\s+27%",
+   "found_in_saved_text": true,
+   "context": "h no systematic growth. The share of all decisions executed by the AI therefore rises only from 16% to 27%. In first-difference plant-week regressions, increases in automation are unrela",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "inspection_ai_end": {
+   "value": 27,
+   "file": "sources/papers-2026-12/fouarge-abstract.txt",
+   "pattern": "rises\\s+only\\s+from\\s+16%\\s+to\\s+27%",
+   "found_in_saved_text": true,
+   "context": "h no systematic growth. The share of all decisions executed by the AI therefore rises only from 16% to 27%. In first-difference plant-week regressions, increases in automation are unrela",
+   "saved_sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa"
+  },
+  "python_ai_share": {
+   "value": 29,
+   "file": "sources/papers-2026-12/daniotti-part.txt",
+   "pattern": "AI\\s+writes\\s+an\\s+estimated\\s+29%\\s+of\\s+Python\\s+functions\\s+in\\s+the\\s+US",
+   "found_in_saved_text": true,
+   "context": "170,000 developers, tracking how fast —and where— these tools take hold. Today, AI writes an estimated 29% of Python functions in the US, a modest and shrinking lead over other countries. We estimate that quarterly o",
+   "saved_sha256": "11e3c06ca8ace81bac4bcfa1d1914fa5de599f30430a76c34deb987910f0d9ab"
+  },
+  "python_output_gain": {
+   "value": 3.6,
+   "file": "sources/papers-2026-12/daniotti-part.txt",
+   "pattern": "has\\s+increased\\s+by\\s+3\\.6%\\s+because\\s+of\\s+this",
+   "found_in_saved_text": true,
+   "context": "ries. We estimate that quarterly output, measured in online code contributions, has increased by 3.6% because of this. Our evidence suggests that programmers using AI may also more readily expand i",
+   "saved_sha256": "11e3c06ca8ace81bac4bcfa1d1914fa5de599f30430a76c34deb987910f0d9ab"
+  },
+  "python_output_gain_experienced": {
+   "value": 6.2,
+   "file": "sources/papers-2026-12/daniotti-part.txt",
+   "pattern": "would\\s+imply\\s+a\\s+6\\.2%\\s+increase\\s+in\\s+commit\\s+rates",
+   "found_in_saved_text": true,
+   "context": "roductivity are fully driven by experienced users, for whom a 29% adoption rate would imply a 6.2% increase in commit rates (Fig. 3 D). In contrast, we observe no statistically significant effects among",
+   "saved_sha256": "11e3c06ca8ace81bac4bcfa1d1914fa5de599f30430a76c34deb987910f0d9ab"
+  },
+  "korea_youth_share_fall": {
+   "value": 1.08,
+   "file": "sources/papers-2026-12/heo-jang-abstract.txt",
+   "pattern": "saw\\s+a\\s+1\\.08\\s+percentage\\s+point\\s+larger\\s+decline",
+   "found_in_saved_text": true,
+   "context": "26, occupations one standard deviation higher on our baseline AI exposure index saw a 1.08 percentage point larger decline in the youth share. Exact symmetric decomposition shows that changes in prime-a",
+   "saved_sha256": "10c4bc4eeb7693ee545342a96d4f1905d77d3f0da09db45237544220c3fb2d6b"
+  },
+  "korea_degrees_explain": {
+   "value": 71,
+   "file": "sources/papers-2026-12/heo-jang-abstract.txt",
+   "pattern": "reproduces\\s+71%\\s+of\\s+the\\s+observed\\s+prime-age\\s+gradient",
+   "found_in_saved_text": true,
+   "context": "(-0.33 log points). Including attained education reverses its sign (+5.66) and reproduces 71% of the observed prime-age gradient under the baseline index. With teleworkability included, this fraction ranges f",
+   "saved_sha256": "10c4bc4eeb7693ee545342a96d4f1905d77d3f0da09db45237544220c3fb2d6b"
+  },
+  "korea_degrees_explain_low": {
+   "value": 12,
+   "file": "sources/papers-2026-12/heo-jang-abstract.txt",
+   "pattern": "ranges\\s+from\\s+12%\\s+to\\s+53%\\s+across\\s+measures",
+   "found_in_saved_text": true,
+   "context": "gradient under the baseline index. With teleworkability included, this fraction ranges from 12% to 53% across measures. Korea's experience shows how changes in the educational profile of established",
+   "saved_sha256": "10c4bc4eeb7693ee545342a96d4f1905d77d3f0da09db45237544220c3fb2d6b"
+  },
+  "korea_degrees_explain_high": {
+   "value": 53,
+   "file": "sources/papers-2026-12/heo-jang-abstract.txt",
+   "pattern": "ranges\\s+from\\s+12%\\s+to\\s+53%\\s+across\\s+measures",
+   "found_in_saved_text": true,
+   "context": "gradient under the baseline index. With teleworkability included, this fraction ranges from 12% to 53% across measures. Korea's experience shows how changes in the educational profile of established",
+   "saved_sha256": "10c4bc4eeb7693ee545342a96d4f1905d77d3f0da09db45237544220c3fb2d6b"
+  },
+  "hiring_workforce_share": {
+   "value": 12,
+   "file": "sources/papers-2026-12/ramani-zhang-part.txt",
+   "pattern": "collectively\\s+employ\\s+at\\s+least\\s+12%\\s+of\\s+the\\s+US\\s+workforce",
+   "found_in_saved_text": true,
+   "context": "text of 700,000 Glassdoor interview reports across nearly 10,000 firms---which collectively employ at least 12% of the US workforce---that allow us to measure how firms source, assess, and interview workers. 3 3",
+   "saved_sha256": "3149976b24a474c2e31dbe4f108f46198550edf9a2a0985d8174202c2e53b49c"
+  },
+  "hiring_entry_fall": {
+   "value": 5.7,
+   "file": "sources/papers-2026-12/ramani-zhang-part.txt",
+   "pattern": "associated\\s+with\\s+a\\s+5\\.7%\\s+fall\\s+in\\s+hiring\\s+for\\s+entry-level\\s+roles",
+   "found_in_saved_text": true,
+   "context": "tion that hiring falls. We find that one standard deviation lower legibility is associated with a 5.7% fall in hiring for entry-level roles. Our model makes opposing predictions for firm responses when signals are en",
+   "saved_sha256": "3149976b24a474c2e31dbe4f108f46198550edf9a2a0985d8174202c2e53b49c"
+  },
+  "hiring_slowdown_share": {
+   "value": 20,
+   "file": "sources/papers-2026-12/ramani-zhang-part.txt",
+   "pattern": "can\\s+explain\\s+20%\\s+of\\s+the\\s+relative\\s+decline\\s+in\\s+entry-level",
+   "found_in_saved_text": true,
+   "context": "remote work exposure. Our counterfactual exercises suggest that signal erosion can explain 20% of the relative decline in entry-level versus more experienced hiring and 4.7% of the total decline in job switching r",
+   "saved_sha256": "3149976b24a474c2e31dbe4f108f46198550edf9a2a0985d8174202c2e53b49c"
   }
  }
 }

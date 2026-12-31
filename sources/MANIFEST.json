@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "counts": {
-  "sources": 93,
-  "sources_with_claims": 87,
-  "claims": 284,
+  "sources": 97,
+  "sources_with_claims": 91,
+  "claims": 300,
   "by_redistribution": {
-   "copyrighted-link-only": 65,
+   "copyrighted-link-only": 69,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -2919,6 +2919,142 @@
     {
      "id": "displaced_exit_older",
      "value": 18.3
+    }
+   ]
+  },
+  {
+   "id": "fouarge-2026",
+   "title": "AI in High-Tech Manufacturing: Firm-Level Evidence from a Multi-Plant Rollout (abstract page)",
+   "author": "Didier Fouarge, Marie-Christine Fregin, Pelin Özgül and Nick Rounding, IZA Discussion Paper 19120, 2026",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19120.html",
+   "saved_file": "papers-2026-12/fouarge-abstract.txt",
+   "sha256": "c2544bb11598da0436abcb79b58352860b874a487a8341af5492f593930d34fa",
+   "bytes": 7291,
+   "retrieved": "2026-12-31",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "inspection_plants",
+     "value": 14
+    },
+    {
+     "id": "inspection_weeks",
+     "value": 60
+    },
+    {
+     "id": "inspection_enabled_start",
+     "value": 30
+    },
+    {
+     "id": "inspection_enabled_end",
+     "value": 70
+    },
+    {
+     "id": "inspection_ai_start",
+     "value": 16
+    },
+    {
+     "id": "inspection_ai_end",
+     "value": 27
+    }
+   ]
+  },
+  {
+   "id": "daniotti-2025",
+   "title": "Who is using AI to code? Global diffusion and impact of generative AI",
+   "author": "Simone Daniotti, Johannes Wachs, Xiangnan Feng and Frank Neffke, November 2025 version; published in Science, 2026",
+   "url": "https://arxiv.org/html/2506.08945",
+   "saved_file": "papers-2026-12/daniotti-part.txt",
+   "sha256": "11e3c06ca8ace81bac4bcfa1d1914fa5de599f30430a76c34deb987910f0d9ab",
+   "bytes": 60477,
+   "retrieved": "2026-12-31",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Saved text stops inside the supplement. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "python_ai_share",
+     "value": 29
+    },
+    {
+     "id": "python_output_gain",
+     "value": 3.6
+    },
+    {
+     "id": "python_output_gain_experienced",
+     "value": 6.2
+    }
+   ]
+  },
+  {
+   "id": "heo-jang-2026",
+   "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea (abstract page)",
+   "author": "Jiseon Heo and Myeonghyeon Jang, 2026 preprint",
+   "url": "https://arxiv.org/abs/2612.40114",
+   "saved_file": "papers-2026-12/heo-jang-abstract.txt",
+   "sha256": "10c4bc4eeb7693ee545342a96d4f1905d77d3f0da09db45237544220c3fb2d6b",
+   "bytes": 6102,
+   "retrieved": "2026-12-31",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the hiring-freeze run; no run uses it.",
+   "claims": [
+    {
+     "id": "korea_youth_share_fall",
+     "value": 1.08
+    },
+    {
+     "id": "korea_degrees_explain",
+     "value": 71
+    },
+    {
+     "id": "korea_degrees_explain_low",
+     "value": 12
+    },
+    {
+     "id": "korea_degrees_explain_high",
+     "value": 53
+    }
+   ]
+  },
+  {
+   "id": "ramani-zhang-2026",
+   "title": "Adversarial Hiring",
+   "author": "Arjun Ramani and Whitney Zhang, 2026 preprint",
+   "url": "https://arxiv.org/html/2612.38607",
+   "saved_file": "papers-2026-12/ramani-zhang-part.txt",
+   "sha256": "3149976b24a474c2e31dbe4f108f46198550edf9a2a0985d8174202c2e53b49c",
+   "bytes": 60750,
+   "retrieved": "2026-12-31",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Saved text stops in the data section. Cited beside the hiring-freeze run; no run uses it.",
+   "claims": [
+    {
+     "id": "hiring_workforce_share",
+     "value": 12
+    },
+    {
+     "id": "hiring_entry_fall",
+     "value": 5.7
+    },
+    {
+     "id": "hiring_slowdown_share",
+     "value": 20
     }
    ]
   }

@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## December 31, 2026: Using AI is not the same as handing it the work
+
+Version 1.23.
+
+**What changed.** The methods page now cites four more research papers. Two sit beside the other evidence on how likely each future is. One follows an AI inspection tool through the plants of a car-electronics maker: the tool was switched on for many more parts, but the authors say that where it was on it made only about a third of the decisions itself. The other, published in the journal Science, estimates how much of the open-source Python code written by American programmers came from AI two years ago, and links that use to a small rise in their contributions. The rise is clear only for experienced programmers, and the authors think the true gain is larger. The other two sit beside our run in which firms stop hiring instead of laying people off. A study of Korea finds that young people's share of jobs fell more where exposure to AI is higher. Its best estimate puts that down to mid-career workers, whose numbers rose in those jobs compared with others, and not to a loss of young ones, though it is too uncertain to rule out a loss or a gain. Rising education among mid-career workers may explain part of it. A study of American firms argues that AI has cut hiring of beginners without doing their work, by making applications harder to judge, and estimates that this explains a minority of the extra fall for beginners, compared with experienced workers. No result changed.
+
+**Why.** Two numbers often quoted about AI are easy to misread: how widely it is used, and how few young people are in the jobs it touches. Wide use does not show how much work has been handed over, or how much more gets done. Fewer young workers does not show that machines took their jobs. The page now says so, with the limits of each study. The Science paper is peer reviewed, though we read the authors' earlier version of it, not the published one. The other three are not yet peer reviewed, as far as we know. The page says how much of each one we have read.
+
+**Prompted by.** [Didier Fouarge, Marie-Christine Fregin, Pelin Özgül and Nick Rounding](https://ideas.repec.org/p/iza/izadps/dp19120.html); [Simone Daniotti, Johannes Wachs, Xiangnan Feng and Frank Neffke](https://arxiv.org/abs/2506.08945); [Jiseon Heo and Myeonghyeon Jang](https://arxiv.org/abs/2612.40114); [Arjun Ramani and Whitney Zhang](https://arxiv.org/abs/2612.38607).
+
+**Pages touched.** [how we tested](how-we-tested.md), this page.
+
 ## December 30, 2026: How big a pay cut do people take after losing a job?
 
 Version 1.22.
