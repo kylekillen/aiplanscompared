@@ -134475,6 +134475,69 @@
     "found_in_saved_text": true,
     "context": "remote work exposure. Our counterfactual exercises suggest that signal erosion can explain 20% of the relative decline in entry-level versus more experienced hiring and 4.7% of the total decline in job switching r"
    },
+   "firminfo_error_fall": {
+    "value": 1.62,
+    "file": "sources/papers-2027-01/jovanovic-ma-abstract.txt",
+    "pattern": "show\\s+a\\s+1\\.62-percentage-point\\s+larger\\s+decline",
+    "found_in_saved_text": true,
+    "context": "23 to 2025, firms one standard deviation higher in information channel exposure show a 1.62-percentage-point larger decline in management revenue-guidance error, about 20% of its pre-2023 mean. Disagreem"
+   },
+   "firminfo_error_share": {
+    "value": 20,
+    "file": "sources/papers-2027-01/jovanovic-ma-abstract.txt",
+    "pattern": "about\\s+20%\\s+of\\s+its\\s+pre-2023\\s+mean",
+    "found_in_saved_text": true,
+    "context": "ow a 1.62-percentage-point larger decline in management revenue-guidance error, about 20% of its pre-2023 mean. Disagreement among analysts about future earnings also declines more for these"
+   },
+   "firminfo_sales_growth": {
+    "value": 2.1,
+    "file": "sources/papers-2027-01/jovanovic-ma-abstract.txt",
+    "pattern": "sales-per-worker\\s+growth\\s+is\\s+2\\.1\\s+percentage\\s+points\\s+higher",
+    "found_in_saved_text": true,
+    "context": ", and offer higher wages for these positions on H-1B applications. Their annual sales-per-worker growth is 2.1 percentage points higher. Greater production channel exposure also predicts faster growth in sales per w"
+   },
+   "firminfo_model_share": {
+    "value": 57,
+    "file": "sources/papers-2027-01/jovanovic-ma-abstract.txt",
+    "pattern": "accounts\\s+for\\s+57\\s+percent\\s+of\\s+the\\s+model-implied\\s+increase",
+    "found_in_saved_text": true,
+    "context": "geting either response. Under the baseline calibration, the information channel accounts for 57 percent of the model-implied increase in sales per worker by the end of 2025. Keywords: Artificial intelligence, Si"
+   },
+   "sciuse_sessions": {
+    "value": 207000,
+    "file": "sources/papers-2027-01/hermle-abstract.txt",
+    "pattern": "drawing\\s+on\\s+207,000\\s+research\\s+sessions",
+    "found_in_saved_text": true,
+    "context": "ce is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and suppleme"
+   },
+   "sciuse_survey": {
+    "value": 528,
+    "file": "sources/papers-2027-01/hermle-abstract.txt",
+    "pattern": "a\\s+survey\\s+of\\s+528\\s+scientists",
+    "found_in_saved_text": true,
+    "context": "and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: re"
+   },
+   "sciuse_top_tasks": {
+    "value": 20,
+    "file": "sources/papers-2027-01/hermle-abstract.txt",
+    "pattern": "the\\s+20%\\s+of\\s+tasks\\s+that\\s+AI\\s+performs\\s+best",
+    "found_in_saved_text": true,
+    "context": "k and find that scientists' Claude usage follows estimated performance closely: the 20% of tasks that AI performs best receive two to four times as much usage as researchers' time on them predicts."
+   },
+   "sciuse_full_projects": {
+    "value": 40,
+    "file": "sources/papers-2027-01/hermle-abstract.txt",
+    "pattern": "about\\s+40%\\s+expect\\s+AI\\s+models\\s+to\\s+carry\\s+out\\s+full\\s+research\\s+projects",
+    "found_in_saved_text": true,
+    "context": "al work remains a bottleneck. In our survey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030. Acknowledgements and Disclosures Hermle, Jones, and A"
+   },
+   "sciuse_full_projects_year": {
+    "value": 2030,
+    "file": "sources/papers-2027-01/hermle-abstract.txt",
+    "pattern": "full\\s+research\\s+projects\\s+on\\s+their\\s+own\\s+by\\s+2030",
+    "found_in_saved_text": true,
+    "context": "vey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030. Acknowledgements and Disclosures Hermle, Jones, and Althoff are the main a"
+   },
    "worldbank_us_resource_rents_2020": {
     "value": 0.33,
     "file": "sources/land/worldbank-us-natural-resource-rents.json",

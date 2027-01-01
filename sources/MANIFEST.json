@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "counts": {
-  "sources": 97,
-  "sources_with_claims": 91,
-  "claims": 300,
+  "sources": 99,
+  "sources_with_claims": 93,
+  "claims": 309,
   "by_redistribution": {
-   "copyrighted-link-only": 69,
+   "copyrighted-link-only": 71,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -3055,6 +3055,78 @@
     {
      "id": "hiring_slowdown_share",
      "value": 20
+    }
+   ]
+  },
+  {
+   "id": "jovanovic-ma-2026",
+   "title": "The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation (abstract page)",
+   "author": "Boyan Jovanovic and Sai Ma, International Finance Discussion Paper 1453, Federal Reserve Board, December 2026",
+   "url": "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm",
+   "saved_file": "papers-2027-01/jovanovic-ma-abstract.txt",
+   "sha256": "026d7cdd3a1f2aaf4466ca69ddc32ecf5cc86cf366f8ad6281b4f79418df4d43",
+   "bytes": 13711,
+   "retrieved": "2027-01-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "firminfo_error_fall",
+     "value": 1.62
+    },
+    {
+     "id": "firminfo_error_share",
+     "value": 20
+    },
+    {
+     "id": "firminfo_sales_growth",
+     "value": 2.1
+    },
+    {
+     "id": "firminfo_model_share",
+     "value": 57
+    }
+   ]
+  },
+  {
+   "id": "hermle-2026",
+   "title": "AI for Scientific Discovery: How Researchers Use Claude (abstract page)",
+   "author": "Johannes Hermle, Benjamin Jones, Lukas Althoff and co-authors, NBER Working Paper 36184, December 2026",
+   "url": "https://www.nber.org/papers/w36184",
+   "saved_file": "papers-2027-01/hermle-abstract.txt",
+   "sha256": "435556ff6cf0bff201888cb760fe687cb2ae7e6a06b4e5cc6c0de029f29a9b6a",
+   "bytes": 8701,
+   "retrieved": "2027-01-01",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the evidence on how likely each world is; no run uses it.",
+   "claims": [
+    {
+     "id": "sciuse_sessions",
+     "value": 207000
+    },
+    {
+     "id": "sciuse_survey",
+     "value": 528
+    },
+    {
+     "id": "sciuse_top_tasks",
+     "value": 20
+    },
+    {
+     "id": "sciuse_full_projects",
+     "value": 40
+    },
+    {
+     "id": "sciuse_full_projects_year",
+     "value": 2030
     }
    ]
   }

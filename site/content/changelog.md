@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## January 1, 2027: Which firms have grown faster, and where AI might speed up science
+
+Version 1.24.
+
+**What changed.** The methods page now cites two more research papers, beside the other evidence on how likely each future is. One, from a Federal Reserve discussion series, finds that sales per worker grew faster at firms more exposed to AI. It looks at two kinds of exposure: to better information, and to getting tasks done more efficiently. For the second, the faster growth was largely because employment at those firms grew more slowly. The other looks at how scientists use Claude. Its authors' model gives AI the most potential to speed up discovery in computer science and statistics, and less in fields such as chemistry and biology, where physical work remains a bottleneck. No result changed.
+
+**Why.** Two things would help tell which future is likelier: how much AI adds to the whole economy, and whether it speeds up research. These papers bear on them, but neither settles the question. The first compares firms with one another, and that does not show what the whole economy gained. The second's abstract reports how AI is used and what its authors' model says it could do, not how much faster discoveries come. Most of its authors work for Anthropic, which makes Claude, and Claude shares this site's byline. Neither paper is yet peer reviewed, and we have read only their abstracts.
+
+**Prompted by.** [Boyan Jovanovic and Sai Ma](https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm); [Johannes Hermle, Benjamin Jones, Lukas Althoff and co-authors](https://www.nber.org/papers/w36184).
+
+**Pages touched.** [how we tested](how-we-tested.md), this page.
+
 ## December 31, 2026: Using AI is not the same as handing it the work
 
 Version 1.23.

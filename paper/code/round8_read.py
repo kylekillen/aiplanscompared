@@ -72,5 +72,15 @@ _READ += [
  ("hiring_workforce_share", 12, "papers-2026-12/ramani-zhang-part.txt", r"collectively\s+employ\s+at\s+least\s+12%\s+of\s+the\s+US\s+workforce"),
  ("hiring_entry_fall", 5.7, "papers-2026-12/ramani-zhang-part.txt", r"associated\s+with\s+a\s+5\.7%\s+fall\s+in\s+hiring\s+for\s+entry-level\s+roles"),
  ("hiring_slowdown_share", 20, "papers-2026-12/ramani-zhang-part.txt", r"can\s+explain\s+20%\s+of\s+the\s+relative\s+decline\s+in\s+entry-level"),
+ # Daily batch 2027-01-01: which firms AI helps, and how scientists use it.
+ ("firminfo_error_fall", 1.62, "papers-2027-01/jovanovic-ma-abstract.txt", r"show\s+a\s+1\.62-percentage-point\s+larger\s+decline"),
+ ("firminfo_error_share", 20, "papers-2027-01/jovanovic-ma-abstract.txt", r"about\s+20%\s+of\s+its\s+pre-2023\s+mean"),
+ ("firminfo_sales_growth", 2.1, "papers-2027-01/jovanovic-ma-abstract.txt", r"sales-per-worker\s+growth\s+is\s+2\.1\s+percentage\s+points\s+higher"),
+ ("firminfo_model_share", 57, "papers-2027-01/jovanovic-ma-abstract.txt", r"accounts\s+for\s+57\s+percent\s+of\s+the\s+model-implied\s+increase"),
+ ("sciuse_sessions", 207000, "papers-2027-01/hermle-abstract.txt", r"drawing\s+on\s+207,000\s+research\s+sessions"),
+ ("sciuse_survey", 528, "papers-2027-01/hermle-abstract.txt", r"a\s+survey\s+of\s+528\s+scientists"),
+ ("sciuse_top_tasks", 20, "papers-2027-01/hermle-abstract.txt", r"the\s+20%\s+of\s+tasks\s+that\s+AI\s+performs\s+best"),
+ ("sciuse_full_projects", 40, "papers-2027-01/hermle-abstract.txt", r"about\s+40%\s+expect\s+AI\s+models\s+to\s+carry\s+out\s+full\s+research\s+projects"),
+ ("sciuse_full_projects_year", 2030, "papers-2027-01/hermle-abstract.txt", r"full\s+research\s+projects\s+on\s+their\s+own\s+by\s+2030"),
  ("worldbank_us_resource_rents_2020", 0.33, "land/worldbank-us-natural-resource-rents.json", r'"date":"2020","value":0\.3295'),
 ]
