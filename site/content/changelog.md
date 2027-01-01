@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## January 1, 2027: An open copy and a video of a paper we use
+
+Version 1.25.
+
+**What changed.** The methods page now links two more ways into AI and the Distribution of Prosperity, a working paper it already quotes: the copy on arXiv, a free public archive of research papers, and a short video the authors made to sum it up. We compared the full text of the first version on arXiv with the copy we worked from. The wording is the same throughout, so no quotation and no result changed. The page also now says that the paper has not yet been peer reviewed. On the responses page, our entry on the arXiv copy was first marked declined, because the paper was already in use; it is now marked integrated in part.
+
+**Why.** The paper asks who gains from AI, and two of our sensitivity runs come from questions it raises. Readers should be able to check our quotations against a lasting public copy, and the video is a shorter way into the argument.
+
+**Prompted by.** [Guy Lichtinger, Seyed Hosseini, Alex Imas and Benjamin Moll](https://arxiv.org/abs/2612.29597).
+
+**Pages touched.** [how we tested](how-we-tested.md), this page.
+
 ## January 1, 2027: Which firms have grown faster, and where AI might speed up science
 
 Version 1.24.
