@@ -134538,6 +134538,20 @@
     "found_in_saved_text": true,
     "context": "vey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030. Acknowledgements and Disclosures Hermle, Jones, and Althoff are the main a"
    },
+   "tournament_fiber_waste_cents": {
+    "value": 23,
+    "file": "sources/papers-2027-01/benmelech-abstract.txt",
+    "pattern": "each\\s+excess\\s+dollar\\s+of\\s+investment\\s+wastes\\s+only\\s+23\\s+cents",
+    "found_in_saved_text": true,
+    "context": "ld in a fire sale, fiber, a highly durable asset, is eventually put to use, and each excess dollar of investment wastes only 23 cents. AI hardware depreciates about seven times faster and is less prone to fire sal"
+   },
+   "tournament_ai_waste_cents": {
+    "value": 61,
+    "file": "sources/papers-2027-01/benmelech-abstract.txt",
+    "pattern": "each\\s+excess\\s+dollar\\s+wastes\\s+61\\s+cents",
+    "found_in_saved_text": true,
+    "context": "is less prone to fire sales. But more of it wears out before the race ends, and each excess dollar wastes 61 cents. Acknowledgements and Disclosures We thank participants at the Federal Rese"
+   },
    "worldbank_us_resource_rents_2020": {
     "value": 0.33,
     "file": "sources/land/worldbank-us-natural-resource-rents.json",

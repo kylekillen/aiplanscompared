@@ -2,6 +2,18 @@
 
 Every change to this site, dated, newest first. The pages themselves always give the current finding; this is where the history is kept. Corrections made before the site was first built, with what we said and what replaced it, are on the page called [what we got wrong](what-we-got-wrong.md).
 
+## January 2, 2027: Who gains from AI and the pace of invention, and the waste in a race to build
+
+Version 1.26.
+
+**What changed.** The methods page now cites two more working papers, each beside a side run it bears on. One finds that firms that get an unusually large share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. In its authors' model, when income gains from AI are concentrated at the top, that can offset or reverse the economic growth that comes from AI making research more productive, and households outside the top group can be worse off even when growth rises. The other models firms racing to build. It estimates that they build far more than is efficient, and that each excess dollar wastes more in AI than it did in the fiber-optic boom, because more AI hardware wears out before the race ends. No result changed.
+
+**Why.** Both describe something our model leaves out. In our main runs, who ends up with the money does not change growth, and machines cost their owners nothing. Our model has no research sector, so we cannot say whether the first paper's effect would change our results. The second paper's figures for waste are shares of excess spending, which our model does not have, so they cannot set a cost for us. Neither paper is yet peer reviewed, and we have read only their abstracts.
+
+**Prompted by.** [Vasco Carvalho, Nir Jaimovich and Sergio Rebelo](https://ideas.repec.org/p/cam/camdae/2686.html); [Efraim Benmelech, Nicolas Crouzet and Janice Eberly](https://www.nber.org/papers/w36195).
+
+**Pages touched.** [how we tested](how-we-tested.md), this page.
+
 ## January 1, 2027: An open copy and a video of a paper we use
 
 Version 1.25.

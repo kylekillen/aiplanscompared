@@ -82,5 +82,8 @@ _READ += [
  ("sciuse_top_tasks", 20, "papers-2027-01/hermle-abstract.txt", r"the\s+20%\s+of\s+tasks\s+that\s+AI\s+performs\s+best"),
  ("sciuse_full_projects", 40, "papers-2027-01/hermle-abstract.txt", r"about\s+40%\s+expect\s+AI\s+models\s+to\s+carry\s+out\s+full\s+research\s+projects"),
  ("sciuse_full_projects_year", 2030, "papers-2027-01/hermle-abstract.txt", r"full\s+research\s+projects\s+on\s+their\s+own\s+by\s+2030"),
+ # Daily batch 2027-01-02: what a race to build AI capacity wastes.
+ ("tournament_fiber_waste_cents", 23, "papers-2027-01/benmelech-abstract.txt", r"each\s+excess\s+dollar\s+of\s+investment\s+wastes\s+only\s+23\s+cents"),
+ ("tournament_ai_waste_cents", 61, "papers-2027-01/benmelech-abstract.txt", r"each\s+excess\s+dollar\s+wastes\s+61\s+cents"),
  ("worldbank_us_resource_rents_2020", 0.33, "land/worldbank-us-natural-resource-rents.json", r'"date":"2020","value":0\.3295'),
 ]

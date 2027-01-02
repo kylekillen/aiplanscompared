@@ -1,12 +1,12 @@
 {
  "about": "Saved source documents behind the model's quote checks (site/sources_read in paper/results.json). The documents themselves are not in this repository; each entry gives the original URL and the sha256 of the text file the check ran on. See README.md.",
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "counts": {
-  "sources": 99,
-  "sources_with_claims": 93,
-  "claims": 309,
+  "sources": 100,
+  "sources_with_claims": 94,
+  "claims": 311,
   "by_redistribution": {
-   "copyrighted-link-only": 71,
+   "copyrighted-link-only": 72,
    "open-license": 7,
    "unclear-link-only": 2,
    "public-domain-us-gov": 19
@@ -3127,6 +3127,32 @@
     {
      "id": "sciuse_full_projects_year",
      "value": 2030
+    }
+   ]
+  },
+  {
+   "id": "benmelech-2026",
+   "title": "Investment Tournaments (abstract page)",
+   "author": "Efraim Benmelech, Nicolas Crouzet and Janice C. Eberly, NBER Working Paper 36195, December 2026",
+   "url": "https://www.nber.org/papers/w36195",
+   "saved_file": "papers-2027-01/benmelech-abstract.txt",
+   "sha256": "dac1a7c81776ec05dde6269f2d7a60ab77cbbd58d4ad29ad115eb066d0cf5d8c",
+   "bytes": 6758,
+   "retrieved": "2027-01-02",
+   "retrieved_basis": "date the saved file was written",
+   "kind": "paper",
+   "redistribution": "copyrighted-link-only",
+   "group": "How fast AI spreads",
+   "fetch": "html",
+   "note": "Abstract only. Cited beside the run on what machines cost to build and run; no run uses it.",
+   "claims": [
+    {
+     "id": "tournament_fiber_waste_cents",
+     "value": 23
+    },
+    {
+     "id": "tournament_ai_waste_cents",
+     "value": 61
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "about": "Last verified result of every quote check (paper/results.json site/sources_read/<id>), plus the sha256 of the saved file it was found in. The build reuses a record when the saved file is absent; drop the saved_sha256 key when copying a record into results.json.",
- "generated": "2027-01-01",
- "count": 309,
+ "generated": "2027-01-02",
+ "count": 311,
  "all_found": true,
  "checks": {
   "ubs_igp_share_of_gdp": {
@@ -2475,6 +2475,22 @@
    "found_in_saved_text": true,
    "context": "vey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030. Acknowledgements and Disclosures Hermle, Jones, and Althoff are the main a",
    "saved_sha256": "435556ff6cf0bff201888cb760fe687cb2ae7e6a06b4e5cc6c0de029f29a9b6a"
+  },
+  "tournament_fiber_waste_cents": {
+   "value": 23,
+   "file": "sources/papers-2027-01/benmelech-abstract.txt",
+   "pattern": "each\\s+excess\\s+dollar\\s+of\\s+investment\\s+wastes\\s+only\\s+23\\s+cents",
+   "found_in_saved_text": true,
+   "context": "ld in a fire sale, fiber, a highly durable asset, is eventually put to use, and each excess dollar of investment wastes only 23 cents. AI hardware depreciates about seven times faster and is less prone to fire sal",
+   "saved_sha256": "dac1a7c81776ec05dde6269f2d7a60ab77cbbd58d4ad29ad115eb066d0cf5d8c"
+  },
+  "tournament_ai_waste_cents": {
+   "value": 61,
+   "file": "sources/papers-2027-01/benmelech-abstract.txt",
+   "pattern": "each\\s+excess\\s+dollar\\s+wastes\\s+61\\s+cents",
+   "found_in_saved_text": true,
+   "context": "is less prone to fire sales. But more of it wears out before the race ends, and each excess dollar wastes 61 cents. Acknowledgements and Disclosures We thank participants at the Federal Rese",
+   "saved_sha256": "dac1a7c81776ec05dde6269f2d7a60ab77cbbd58d4ad29ad115eb066d0cf5d8c"
   }
  }
 }
